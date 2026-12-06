@@ -20,7 +20,7 @@
 
 빌드 없는 HTML/JS입니다. dist/index.html을 열거나 정적 서버로 dist를 제공합니다.
 검색 검사: `node search-checks.cjs`.
-main에 반영하면 GitHub Pages 워크플로가 dist를 배포합니다. 저장소와 Pages 설정은 먼저 사용자가 연결해야 합니다.
+수정 후 node sync-pages.cjs로 dist를 docs에 동기화하고 커밋합니다. main에 push하면 GitHub Pages가 /docs를 자동 배포합니다. 저장소와 Pages 연결은 완료했습니다.
 기존 ChatGPT Sites 주소는 별개입니다. 사용자가 요청하지 않은 주소 변경/기존 사이트 삭제는 하지 않습니다.
 
 ## 다음 개선 맥락
@@ -28,3 +28,4 @@ main에 반영하면 GitHub Pages 워크플로가 dist를 배포합니다. 저�
 사용자가 '게시물 수는 많은데 왜 목록엔 안 보이냐'고 지적했습니다.
 통계의 '게시물 수'를 '플랫폼 전체 표시량 — 전체 기간·참고값', 실제 목록을 '확인해 등록한 게시물'로 구분하면 혼동을 줄일 수 있습니다.
 이 패키지는 기존 배포 데이터의 복사본이며 위 표시 개선은 아직 미적용입니다.
+
