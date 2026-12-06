@@ -52,7 +52,7 @@ details.note{margin:12px 24px 0;color:var(--muted);font-size:13px}details.note s
 </style>
 <div class="app">
 <aside><header><h1>2026 밈 게시물 모음</h1>
-<p>밈 48개 · 목록에 모은 게시물 14,526개 · 기존 2026-11-26 / 추가 2026-11-30 · 키워드 조사 2026-12-07</p>
+<p>밈 48개 · 목록에 모은 게시물 18,298개 · 기존 2026-11-26 / 추가 2026-11-30 · 키워드 조사·치이카와 확장 2026-12-07</p>
 <input id="find" type="search" placeholder="밈 이름 찾기" aria-label="밈 이름 찾기">
 <div class="sortbar"><button data-nav="rank" aria-pressed="true">순번</button><button data-nav="posts" aria-pressed="false">게시물순</button><button data-nav="views" aria-pressed="false">조회수순</button></div>
 </header><nav id="nav" aria-label="밈 목록"></nav></aside>
@@ -96,9 +96,9 @@ function drawNav() {
   const sum = m => ['YouTube','Instagram','TikTok'].reduce((s, k) => s + (((m.totals || {})[k] || {}).sum || 0), 0);
   if (state.navSort === 'posts') list.sort((a, b) => sum(b[0]) - sum(a[0]));
   if (state.navSort === 'views') list.sort((a, b) => b[0].c.views - a[0].c.views);
-  const max = Math.max(1, ...DATA.memes.map(m => m.posts.length));
+  const max = Math.max(1, ...DATA.memes.filter(m => !m.verified).map(m => m.posts.length));
   nav.innerHTML = list.map(([m, i]) => {
-    const w = k => (m.c[k] / max * 100).toFixed(1) + '%';
+    const w = k => (m.c[k] / Math.max(max, m.posts.length) * 100).toFixed(1) + '%';
     const T = m.totals || {}, all = ['YouTube','Instagram','TikTok'].reduce((s, k) => s + ((T[k] || {}).sum || 0), 0);
     return `<button class="meme" data-i="${i}" aria-current="${i === state.meme}"><span class="no">${m.rank}</span>
       <span><span class="nm">${esc(m.name)}</span>${m.month ? `<span class="mo" title="유행 시기">${esc(m.month)}</span>` : ''}<span class="bar"><i class="y" style="width:${w('YouTube')}"></i><i class="i" style="width:${w('Instagram')}"></i><i class="t" style="width:${w('TikTok')}"></i></span></span>
@@ -138,7 +138,7 @@ function drawMain() {
     '<br>음원 사용 게시물 수 ' + (snd('YouTube') + snd('Instagram') + snd('TikTok') || '<span>찾은 고유 음원 없음</span>');
   if (m.verified) {
     document.getElementById('stats').innerHTML = renderVerifiedMetrics(m, state.platform);
-    document.getElementById('tags').innerHTML = m.posts.map(p => `<span><a href="${esc(p.source)}" target="_blank" rel="noopener noreferrer">${esc(p.platform)} ${esc(p.author)} 수치 출처</a></span>`).join('') + (m.soundObservation ? `<br>개별 음원 사용: <a href="${esc(m.soundObservation.url)}" target="_blank" rel="noopener noreferrer">${esc(m.soundObservation.label)} · ${m.soundObservation.posts}개</a> (리듬세상 전체 음원 사용량이 아님)` : '');
+    document.getElementById('tags').innerHTML = (m.posts.length > 40 ? `<span>수치 출처는 아래 각 게시물 링크와 같습니다 · ${m.posts.length.toLocaleString('ko-KR')}개</span>` : m.posts.map(p => `<span><a href="${esc(p.source)}" target="_blank" rel="noopener noreferrer">${esc(p.platform)} ${esc(p.author)} 수치 출처</a></span>`).join('')) + (m.soundObservation ? `<br>개별 음원 사용: <a href="${esc(m.soundObservation.url)}" target="_blank" rel="noopener noreferrer">${esc(m.soundObservation.label)} · ${m.soundObservation.posts}개</a> (리듬세상 전체 음원 사용량이 아님)` : '');
   }
   if (m.pending) {
     document.getElementById('stats').innerHTML = m.researchHtml || '<div class="verified-summary"><p><strong>2026-12-07 키워드 추가 · 수집 대기</strong></p><p>유튜브·인스타그램·틱톡 게시물 수, 조회수, 좋아요 및 원본 출처는 미확인입니다.</p></div>';
