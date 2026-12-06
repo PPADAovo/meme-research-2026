@@ -1,0 +1,62 @@
+window.RESEARCH={checked:'2026-11-25',period:'2026-01-01 — 2026-11-25',keywords:[
+{id:'cookie',name:'두쫀쿠',alias:'두바이 쫀득쿠키 · 두쫀쏭',category:'푸드',note:'두쫀쿠 제목·해시태그를 확인했습니다. 두쫀쏭 사용 영상은 별도 경로로 기록했습니다. 연관 태그와 음원은 같은 게시물이 겹칠 수 있습니다.'},
+{id:'spine',name:'척추송',alias:'回春丹 · 丘丘 · Qiu Qiu',category:'음원',note:'확인한 음원은 回春丹(Young Drug)의 丘丘입니다. 자세 교정 동요처럼 이름만 비슷한 콘텐츠는 제외합니다. 플랫폼별 원곡·편집 음원 사용량은 전체 기간 수치입니다.'},
+{id:'naoya',name:'나오야 머리 넘기기',alias:'Naoya hair flip',category:'동작',note:'나오야 일반 태그에는 다른 편집 영상과 동명이인이 섞입니다. AIZO 음원 전체를 이 동작 밈의 수치로 더하지 않습니다.'},
+{id:'speaki',name:'스피키 네르지 마세요',alias:'스피키 · 트릭컬',category:'캐릭터',note:'정확한 해시태그를 사용한 파생 콘텐츠도 포함했습니다. 대표 원본 중 2025년 게시물이 있어 원본 조회수를 2026년 합계에 넣지 않았습니다.'},
+{id:'king',name:'난 오늘 네가 킹받으면 좋겠어',alias:'행복한피자빵',category:'음원',note:'원곡 게시물은 2025-11-21로 확인되어 제외했습니다. 2026년에 게시된 음원 사용 영상은 포함 대상입니다. 아래 음원 전체 사용량에는 이전 연도 게시물도 섞입니다.'},
+{id:'color',name:'색깔 섞기 밈',alias:'마제타라 · Mazetara · 색섞기',category:'챌린지',note:'마제타라 색깔 섞기 챌린지를 조사했습니다. 일반 색 혼합 교육 영상은 밈과의 관련성 검토가 필요합니다. 원본과 파생 음원의 총사용량을 구분했습니다.'}
+],posts:[
+{keyword:'cookie',platform:'YouTube',title:'두쫀쿠 만들기 레시피 | 실패 없는 두바이 쫀득쿠키 만들기',author:'올댓스위츠',date:'2026-01-02',views:444510,likes:4327,url:'https://www.youtube.com/watch?v=9q7arOGau0E',note:'동영상 상세 화면에서 정확한 날짜·조회수·좋아요 확인.'},
+{keyword:'cookie',platform:'Instagram',title:'두쫀쿠 50만원어치 우유에 말먹',author:'mukpresident',date:'2026-02-04',views:null,likes:149000,rounded:true,url:'https://www.instagram.com/p/DUVuIIiD6bs/',note:'좋아요 14.9만 표시. 두쫀쏭 사용. 게시일 datetime 확인.'},
+{keyword:'cookie',platform:'TikTok',title:'피스타치오 용량 별 카다이프 계량법',author:'twojjon',date:'2026-01-12',inferredYear:true,views:null,likes:5374,url:'https://www.tiktok.com/@twojjon/video/7594382876943371527',note:'게시물 화면 좋아요 확인. 날짜는 1-12 표시, 연도는 현재 연도 표시 관례에 따라 해석.'},
+{keyword:'spine',platform:'YouTube',title:'척추송을 개사해봄',author:'IveFlow',date:'2026-01-19',views:130035,likes:1361,url:'https://www.youtube.com/watch?v=ZpuWYnvZcO0',note:'동영상 상세 화면에서 정확한 날짜·조회수·좋아요 확인.'},
+{keyword:'spine',platform:'Instagram',title:'척추송을 개사했더니...',author:'iveflow',date:'2026-01-19',views:null,likes:1025,url:'https://www.instagram.com/p/DTr7akRiHei/',note:'좋아요 및 게시일 datetime 확인.'},
+{keyword:'spine',platform:'TikTok',title:'허리피기 운덩시작!!',author:'gagumi_sister',date:'2026-05-06',inferredYear:true,views:null,likes:25,url:'https://www.tiktok.com/@gagumi_sister/video/7636733473008454919',note:'丘丘 편집 음원 사용. 날짜는 5-6 표시, 연도 해석 포함.'},
+{keyword:'naoya',platform:'TikTok',title:'naoya hair flip meme part13',author:'itoyoji246',date:'2026-01-20',inferredYear:true,views:null,likes:2477,url:'https://www.tiktok.com/@itoyoji246/video/7597401646741622023',note:'AIZO 사용. 날짜는 1-20 표시, 연도 해석 포함. 이 동작과 무관한 AIZO 영상은 제외.'},
+{keyword:'speaki',platform:'YouTube',title:'[트릭컬 팬게임] Tricky Shaky Speaki',author:'mata_',date:'2026-01-13',views:53067,likes:2709,url:'https://www.youtube.com/watch?v=EomrnPYRqaA',note:'정확한 해시태그 결과에서 발견. 동영상 상세 날짜·조회수·좋아요 확인.'},
+{keyword:'speaki',platform:'Instagram',title:'스피키 - 너 (Not AI cover)',author:'d4ydr3m_',date:'2026-01-25',views:107000,likes:5873,rounded:true,url:'https://www.instagram.com/p/DT70iQuDLiV/',note:'정확한 해시태그 사용 파생 영상. 음원 그리드 조회수 10.7만, 게시물 좋아요 0.5873만 확인.'},
+{keyword:'speaki',platform:'TikTok',title:'으에엥스피키네르지마세요!!',author:'find_dongsim',date:'2026-02-13',inferredYear:true,views:null,likes:7592,url:'https://www.tiktok.com/@find_dongsim/video/7606173786785844488',note:'날짜는 2-13 표시, 연도 해석 포함. 파생 오리지널 사운드 사용.'},
+{keyword:'king',platform:'Instagram',title:'킹받게하는 고양이 등장이요',author:'i_am_pazzi',date:'2026-01-10',views:null,likes:21000,rounded:true,url:'https://www.instagram.com/p/DTUurLwj5m_/',note:'좋아요 2.1만 표시. 게시일 datetime 확인.'},
+{keyword:'king',platform:'TikTok',title:'난 네가 킹받으면 좋겠어 | I want you to get a KING today',author:'friendsoul0813',date:'2026-01-23',inferredYear:true,views:null,likes:4144,url:'https://www.tiktok.com/@friendsoul0813/video/7598455085265390856',note:'날짜는 1-23 표시, 연도 해석 포함.'},
+{keyword:'color',platform:'Instagram',title:'마제타라 마제타라',author:'tteoknyangs',date:'2026-01-06',views:468000,likes:null,rounded:true,url:'https://www.instagram.com/p/DTK1bJ5D2sc/',note:'파생 음원 그리드 조회수 46.8만. 좋아요 숨김: 0으로 해석하지 않음. 게시일 datetime 확인.'},
+{keyword:'color',platform:'Instagram',title:'흰색 + 빨강 = 태순언니?',author:'wangsimni_couple',date:'2026-01-26',views:null,likes:14000,rounded:true,url:'https://www.instagram.com/p/DT8iIVhE-ZX/',note:'좋아요 1.4만. datetime 2026-01-25T19:45:51Z를 한국 시간으로 환산.'},
+{keyword:'color',platform:'TikTok',title:'파랑 + 빨강 색깔 섞기 메이크업',author:'_oomisoo_',date:'2026-01-06',inferredYear:true,views:null,likes:319200,rounded:true,url:'https://www.tiktok.com/@_oomisoo_/video/7591900492989500692',note:'좋아요 31.92만 표시. 날짜 1-6, 연도 해석 포함. 원본 どこでもジャンボリー 음원 사용.'}
+],references:[
+{keyword:'cookie',platform:'YouTube',kind:'태그',label:'#두쫀쿠',count:40000,qualifier:'약',url:'https://www.youtube.com/hashtag/두쫀쿠',note:'화면 4만 동영상. 2025년 영상 포함.'},
+{keyword:'cookie',platform:'Instagram',kind:'태그',label:'#두쫀쿠',count:191000,qualifier:'약',url:'https://www.instagram.com/explore/tags/두쫀쿠/',note:'검색 제안 화면 19.1만 게시물.'},
+{keyword:'cookie',platform:'Instagram',kind:'태그',label:'#두쫀쿠맛집',count:16000,qualifier:'약',url:'https://www.instagram.com/explore/tags/두쫀쿠맛집/',note:'검색 제안 화면 1.6만. 기본 태그와 중복 가능.'},
+{keyword:'cookie',platform:'Instagram',kind:'태그',label:'#두쫀쿠만들기',count:5000,qualifier:'이상',url:'https://www.instagram.com/explore/tags/두쫀쿠만들기/',note:'검색 제안 화면 0.5만 이상. 중복 합산 금지.'},
+{keyword:'cookie',platform:'Instagram',kind:'태그',label:'#두쫀쿠먹방',count:1000,qualifier:'이상',url:'https://www.instagram.com/explore/tags/두쫀쿠먹방/',note:'검색 제안 화면 0.1만 이상.'},
+{keyword:'cookie',platform:'Instagram',kind:'음원',label:'두쫀쏭 · macawoooo',count:7200,qualifier:'약',url:'https://www.instagram.com/reels/audio/26044815015123894/',note:'릴스 0.72만. 전체 기간 사용량.'},
+{keyword:'cookie',platform:'TikTok',kind:'태그',label:'#두쫀쿠',count:null,url:'https://www.tiktok.com/tag/두쫀쿠',note:'관련 영상은 확인했으나 총량 미표시.'},
+{keyword:'spine',platform:'YouTube',kind:'태그',label:'#척추송',count:null,url:'https://www.youtube.com/hashtag/척추송',note:'동영상 및 채널 0.01만 미만: 게시물 수 단독 수치가 아니므로 미확인 처리.'},
+{keyword:'spine',platform:'Instagram',kind:'태그',label:'#척추송',count:100,qualifier:'미만',url:'https://www.instagram.com/explore/tags/척추송/',note:'검색 제안 화면 0.01만 미만.'},
+{keyword:'spine',platform:'YouTube',kind:'음원',label:'丘丘 · 回春丹',count:21000,qualifier:'약',url:'https://www.youtube.com/shorts/ZpuWYnvZcO0',note:'이 사운드를 사용하는 동영상 더보기 패널: Shorts 2.1만. 링크는 패널을 연 영상.'},
+{keyword:'spine',platform:'Instagram',kind:'음원',label:'丘丘 · 回春丹',count:130000,qualifier:'약',url:'https://www.instagram.com/reels/audio/542633574458904/',note:'릴스 13만. 전체 기간 사용량.'},
+{keyword:'spine',platform:'TikTok',kind:'음원',label:'丘丘-回春丹 (前奏剪辑)',count:3538,url:'https://www.tiktok.com/music/丘丘-回春丹-前奏剪辑-7140874100292978689',note:'편집 음원 한 버전의 사용 영상 0.3538만.'},
+{keyword:'naoya',platform:'Instagram',kind:'태그',label:'#나오야',count:500,qualifier:'이상',url:'https://www.instagram.com/explore/tags/나오야/',note:'머리 넘기기 외 다른 콘텐츠 포함. 특정 밈 총량으로 사용 불가.'},
+{keyword:'naoya',platform:'Instagram',kind:'태그',label:'#나오야머리넘기기',count:null,url:'https://www.instagram.com/explore/tags/나오야머리넘기기/',note:'검색 제안 결과 없음. 관련 게시물 0이라는 의미는 아님.'},
+{keyword:'speaki',platform:'YouTube',kind:'태그',label:'#스피키네르지마세요',count:null,url:'https://www.youtube.com/hashtag/스피키네르지마세요',note:'동영상 및 채널 0.01만 미만: 게시물 수 단독 수치 아님.'},
+{keyword:'speaki',platform:'Instagram',kind:'태그',label:'#스피키네르지마세요',count:100,qualifier:'미만',url:'https://www.instagram.com/explore/tags/스피키네르지마세요/',note:'검색 제안 화면 0.01만 미만.'},
+{keyword:'speaki',platform:'Instagram',kind:'태그',label:'#스피키',count:1000,qualifier:'이상',url:'https://www.instagram.com/explore/tags/스피키/',note:'다른 스피키 콘텐츠 포함.'},
+{keyword:'speaki',platform:'Instagram',kind:'음원',label:'스피키 - 너 · 파생 음원',count:1,url:'https://www.instagram.com/reels/audio/33613706818273073/',note:'원본 네르지 마세요 음원 전체를 대표하지 않는 파생 음원.'},
+{keyword:'speaki',platform:'TikTok',kind:'음원',label:'오리지널 사운드 · 초든학꾜2학년3반',count:6,url:'https://www.tiktok.com/music/오리지널-사운드-초든학꾜2학년3반-7606173839701822228',note:'파생 음원 한 버전의 사용량.'},
+{keyword:'king',platform:'YouTube',kind:'태그',label:'#난오늘네가킹받으면좋겠어',count:256,url:'https://www.youtube.com/hashtag/난오늘네가킹받으면좋겠어',note:'동영상 0.0256만, 채널 0.0212만 표시. 게시물 집계에는 동영상만 기록.'},
+{keyword:'king',platform:'Instagram',kind:'태그',label:'#난오늘네가킹받으면좋겠어',count:100,qualifier:'이상',url:'https://www.instagram.com/explore/tags/난오늘네가킹받으면좋겠어/',note:'검색 제안 화면 0.01만 이상.'},
+{keyword:'king',platform:'YouTube',kind:'음원',label:'난 오늘 네가 킹받으면 좋겠어',count:21000,qualifier:'약',url:'https://www.youtube.com/shorts/1qonsKsOsp4',note:'원본 영상의 음원 패널: Shorts 2.1만. 원본은 2025년이므로 2026 합계 제외.'},
+{keyword:'king',platform:'Instagram',kind:'음원',label:'난 오늘 네가 킹받으면 좋겠어',count:6400,qualifier:'약',url:'https://www.instagram.com/reels/audio/1391424522534845/',note:'릴스 0.64만. 전체 기간 사용량.'},
+{keyword:'king',platform:'TikTok',kind:'음원',label:'난 오늘 네가 킹받으면 좋겠어',count:6280,url:'https://www.tiktok.com/music/난-오늘-네가-킹받으면-좋겠어-7571393561352390672',note:'사용 영상 0.628만. 2025년 원본과 이전 연도 사용 영상 포함.'},
+{keyword:'color',platform:'YouTube',kind:'태그',label:'#색깔섞기',count:5400,qualifier:'약',url:'https://www.youtube.com/hashtag/색깔섞기',note:'0.54만 동영상. 일반 색 혼합 콘텐츠도 포함.'},
+{keyword:'color',platform:'Instagram',kind:'태그',label:'#색깔섞기',count:1000,qualifier:'이상',url:'https://www.instagram.com/explore/tags/색깔섞기/',note:'일반 색 혼합 콘텐츠 포함 가능.'},
+{keyword:'color',platform:'Instagram',kind:'태그',label:'#색깔섞기챌린지',count:100,qualifier:'이상',url:'https://www.instagram.com/explore/tags/색깔섞기챌린지/',note:'검색 제안 화면 0.01만 이상.'},
+{keyword:'color',platform:'Instagram',kind:'태그',label:'#색깔섞기밈',count:100,qualifier:'미만',url:'https://www.instagram.com/explore/tags/색깔섞기밈/',note:'검색 제안 화면 0.01만 미만.'},
+{keyword:'color',platform:'Instagram',kind:'태그',label:'#마제타라',count:100,qualifier:'이상',url:'https://www.instagram.com/explore/tags/마제타라/',note:'검색 제안 화면 0.01만 이상.'},
+{keyword:'color',platform:'Instagram',kind:'음원',label:'마제타라 · tteoknyangs 파생 음원',count:979,url:'https://www.instagram.com/reels/audio/25657708263887097/',note:'원본 전체 사용량이 아닌 파생 음원 사용량.'},
+{keyword:'color',platform:'TikTok',kind:'음원',label:'オリジナル楽曲 · どこでもジャンボリー',count:786800,qualifier:'약',url:'https://www.tiktok.com/music/オリジナル楽曲-どこでもジャンボリー-7571371099867450130',note:'78.68만 사용 영상 표시. 2025년 콘텐츠가 섞여 있어 2026년 총량으로 사용 불가.'}
+],candidates:[
+{keyword:'naoya',platform:'YouTube',title:'나오야 머리넘기기 밈 · 콩끼리',url:'https://www.youtube.com/shorts/f8RlKqe_fjM',note:'좋아요 0.001만, 조회수 약 0.19만 관찰. 정확한 게시일을 검증하지 못해 합계 제외.'},
+{keyword:'king',platform:'YouTube',title:'자! 난 오늘 네가 킹받으면 좋겠어~ NMIXX · W Korea',url:'https://www.youtube.com/shorts/2zwz6G48XEk',note:'조회수 약 181만, 좋아요 약 2.7만 관찰. 게시일 미확인으로 합계 제외.'},
+{keyword:'color',platform:'YouTube',title:'🔴+⚪=💖 #타요 #색깔섞기',url:'https://www.youtube.com/shorts/KFJX2DT6ECU',note:'조회수 163.6682만 및 좋아요 약 0.73만 관찰. 정확한 게시일과 밈 관련성을 최종 검증하지 않아 합계 제외.'}
+]};
+
+window.RESEARCH.posts.forEach(p=>{p.roundedViews=Boolean(p.rounded&&p.views!=null);p.roundedLikes=Boolean(p.rounded&&p.likes!=null&&p.url!=="https://www.instagram.com/p/DT70iQuDLiV/");});

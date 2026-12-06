@@ -1,0 +1,323 @@
+{
+  "observedAt": "2026-11-25",
+  "attemptedRowIds": [
+    "old-140",
+    "old-65",
+    "old-70",
+    "old-73",
+    "old-75",
+    "old-142",
+    "old-79",
+    "old-80",
+    "old-148",
+    "old-81"
+  ],
+  "posts": [
+    {
+      "rowId": "old-140",
+      "url": "https://www.youtube.com/watch?v=bMhDJ0S0OBA",
+      "title": "ILLIT (아일릿) ‘It’s Me’ Official MV",
+      "author": "HYBE LABELS",
+      "platform": "YouTube",
+      "date": "2026-04-30",
+      "views": 202940936,
+      "likes": null,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "indexCrawledLabel": "3 weeks ago",
+      "note": "공식 원곡 영상. 검색 색인에 좋아요는 없으며 다른 날짜의 외부 수치와 혼합하지 않음. 유튜브 원문 검색 색인의 관측 수치이며 2026-11-25 실시간 수치는 아님.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=bMhDJ0S0OBA",
+      "evidenceText": "Published: 2026-04-30; 202940936 views; likes not included"
+    },
+    {
+      "rowId": "old-140",
+      "url": "https://www.youtube.com/watch?v=we0iGfysR8M",
+      "title": "ILLIT (아일릿) 'It’s Me’ Official MV (WONHEE ver.)",
+      "author": "HYBE LABELS",
+      "platform": "YouTube",
+      "date": "2026-05-01",
+      "views": 8535083,
+      "likes": 352000,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "indexCrawledLabel": "4 weeks ago",
+      "note": "동일 음원 사용 원희 버전. 유튜브 원문 검색 색인의 관측 수치이며 2026-11-25 실시간 수치는 아님.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=we0iGfysR8M",
+      "evidenceText": "Published: 2026-05-01; 8535083 views; 352000 likes"
+    },
+    {
+      "rowId": "old-140",
+      "url": "https://www.youtube.com/watch?v=LsHJodrt-Nw",
+      "title": "ILLIT (아일릿) ‘It’s Me’ Official MV",
+      "author": "HYBE LABELS",
+      "platform": "YouTube",
+      "date": "2026-04-30",
+      "views": 1714797,
+      "likes": 95000,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "indexCrawledLabel": "3 weeks ago",
+      "note": "같은 곡을 사용한 별도 유튜브 게시물 ID. 유튜브 원문 검색 색인의 관측 수치이며 2026-11-25 실시간 수치는 아님.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=LsHJodrt-Nw",
+      "evidenceText": "Published: 2026-04-30; 1714797 views; 95000 likes"
+    },
+    {
+      "rowId": "old-140",
+      "url": "https://www.youtube.com/watch?v=XQajS2bDHL4",
+      "title": "It’s Me (SpedUp)",
+      "author": "ILLIT",
+      "platform": "YouTube",
+      "date": "2026-04-30",
+      "views": 2644982,
+      "likes": 41000,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "indexCrawledLabel": "3 weeks ago",
+      "note": "BELIFT LAB이 배급한 빠른 버전 음원. 유튜브 원문 검색 색인의 관측 수치이며 2026-11-25 실시간 수치는 아님.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=XQajS2bDHL4",
+      "evidenceText": "Published: 2026-04-30; 2644982 views; 41000 likes"
+    },
+    {
+      "rowId": "old-142",
+      "url": "https://www.youtube.com/watch?v=VJDV7Zq2iAw",
+      "title": "라을라~~~ #shorts",
+      "author": "한태수",
+      "platform": "YouTube",
+      "date": "2026-06-07",
+      "views": 35314,
+      "likes": 405,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "indexCrawledLabel": "3 months ago",
+      "note": "키워드 일치 숏폼. 유튜브 원문 검색 색인의 관측 수치이며 2026-11-25 실시간 수치는 아님.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=VJDV7Zq2iAw",
+      "evidenceText": "Published: 2026-06-07; 35314 views; 405 likes"
+    },
+    {
+      "rowId": "old-142",
+      "url": "https://www.youtube.com/watch?v=Xxme9spfSb4",
+      "title": "어떻게 가사가 라을라",
+      "author": "zxmxnin",
+      "platform": "YouTube",
+      "date": "2026-08-04",
+      "views": 24344,
+      "likes": 180,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "indexCrawledLabel": "3 months ago",
+      "note": "라을라 표기를 활용한 파생 제목. 유튜브 원문 검색 색인의 관측 수치이며 2026-11-25 실시간 수치는 아님.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=Xxme9spfSb4",
+      "evidenceText": "Published: 2026-08-04; 24344 views; 180 likes"
+    },
+    {
+      "rowId": "old-81",
+      "url": "https://www.youtube.com/watch?v=_YShE6reM_w",
+      "title": "HALCALI - おつかれSUMMER / THE FIRST TAKE",
+      "author": "THE FIRST TAKE",
+      "platform": "YouTube",
+      "date": "2026-05-22",
+      "views": 7969706,
+      "likes": null,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "indexCrawledLabel": "last month",
+      "note": "2026년 공식 라이브. 2003년 음원 발매일과 영상 게시일을 구분. 유튜브 원문 검색 색인의 관측 수치이며 2026-11-25 실시간 수치는 아님.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=_YShE6reM_w",
+      "evidenceText": "Published: 2026-05-22; 7969706 views; likes not included"
+    },
+    {
+      "rowId": "old-81",
+      "url": "https://www.youtube.com/watch?v=5qjjbPWNf8A",
+      "title": "HALCALI - おつかれSUMMER / THE FIRST TAKE",
+      "author": "HALCALI",
+      "platform": "YouTube",
+      "date": "2026-06-11",
+      "views": 1078120,
+      "likes": 22000,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "indexCrawledLabel": "4 months ago",
+      "note": "같은 노래를 사용한 별도 공식 게시물. 유튜브 원문 검색 색인의 관측 수치이며 2026-11-25 실시간 수치는 아님.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=5qjjbPWNf8A",
+      "evidenceText": "Published: 2026-06-11; 1078120 views; 22000 likes"
+    },
+    {
+      "rowId": "old-81",
+      "url": "https://www.youtube.com/watch?v=CgzqnJixFQg",
+      "title": "HALCALI - おつかれSUMMER / THE FIRST TAKE",
+      "author": "THE FIRST TAKE",
+      "platform": "YouTube",
+      "date": "2026-05-22",
+      "views": 4541537,
+      "likes": 71000,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "indexCrawledLabel": "3 months ago",
+      "note": "같은 노래를 사용한 별도 게시물 ID. 유튜브 원문 검색 색인의 관측 수치이며 2026-11-25 실시간 수치는 아님.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=CgzqnJixFQg",
+      "evidenceText": "Published: 2026-05-22; 4541537 views; 71000 likes"
+    },
+    {
+      "rowId": "old-81",
+      "url": "https://www.youtube.com/watch?v=FcTnesqSzwM",
+      "title": "HALCALI - おつかれSUMMER / THE FIRST TAKE",
+      "author": "HALCALI",
+      "platform": "YouTube",
+      "date": "2026-05-30",
+      "views": 4128642,
+      "likes": 74000,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "indexCrawledLabel": "3 months ago",
+      "note": "HALCALI 채널의 관련 공연 클립. 유튜브 원문 검색 색인의 관측 수치이며 2026-11-25 실시간 수치는 아님.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=FcTnesqSzwM",
+      "evidenceText": "Published: 2026-05-30; 4128642 views; 74000 likes"
+    }
+  ],
+  "aggregates": [
+    {
+      "rowId": "old-81",
+      "platform": "TikTok",
+      "kind": "audio_usage_views",
+      "metric": "views",
+      "value": 10000000000,
+      "relation": "gt",
+      "periodStart": "2026-01-01",
+      "periodEnd": "2026-08",
+      "periodEndPrecision": "month",
+      "asOf": "2026-08",
+      "sourceUrl": "https://newsroom.tiktok.com/tiktok2026tiktok-songs-of-the-summer-2026?lang=ja-JP",
+      "evidenceText": "2026年に同楽曲を使用して投稿された動画の総再生回数が2026年8月時点で100億回を突破",
+      "title": "2026년 업로드된 HALCALI おつかれSUMMER 사용 영상",
+      "views": 10000000000,
+      "viewsQualifier": "greater_than",
+      "likes": null,
+      "posts": null,
+      "sourceType": "official_aggregate",
+      "observedAt": "2026-11-25",
+      "metricAsOf": "2026-08",
+      "metricAsOfPrecision": "month",
+      "publishedAt": "2026-09-02",
+      "uploadYear": 2026,
+      "uploadYearExplicit": true,
+      "scope": "2026년에 해당 곡을 사용하여 TikTok에 게시된 영상의 합계. 2026년8월 기준 100억 초과.",
+      "evidenceUrl": "https://newsroom.tiktok.com/tiktok2026tiktok-songs-of-the-summer-2026?lang=ja-JP",
+      "corroboratingUrl": "https://prtimes.jp/main/html/rd/p/000001344.000030435.html",
+      "note": "틱톡 공식 원문 L11과 TikTok Japan 보도자료 L36에서 업로드 연도 조건을 직접 명시한다. 누적 전체 연도 수치가 아님. 틱톡 개별 게시물 합계에 다시 더하면 중복될 수 있으므로 별도 공식 집계로 취급. '100억 초과'를 정확히 100억으로 표시하지 말 것."
+    }
+  ],
+  "references": [
+    {
+      "rowId": "old-65",
+      "url": "https://hsad.tistory.com/m/3736",
+      "title": "[월간 2026밈] 05월 편 - 날도 따뜻해졌는데 우리 여기 가자!",
+      "date": "2026-05-04",
+      "sourceType": "secondary_context",
+      "note": "색로그는 셋로그에서 매시간 정한 색의 사물을 찍는 변형이라고 설명한다. 일반 셋로그 영상 전체를 색로그로 자동 합산하면 안 됨.",
+      "metricsEligible": false,
+      "observedAt": "2026-11-25"
+    },
+    {
+      "rowId": "old-70",
+      "url": "https://www.instablank.com/meme?q=%ED%94%BC%EA%B7%9C%EC%96%B4&year=2026",
+      "title": "피규어 그림자 밈",
+      "date": null,
+      "sourceType": "secondary_context",
+      "note": "조명 앞 피규어로 거대한 그림자를 만드는 인증사진 밈이라는 식별 참고. 개별 게시일과 지표 제공 없음.",
+      "metricsEligible": false,
+      "observedAt": "2026-11-25"
+    },
+    {
+      "rowId": "old-73",
+      "url": "https://www.i-boss.co.kr/ab-74668-5705",
+      "title": "과자 사진 꾸미기 활용법 궁금한 사람들 당장 클릭하세요",
+      "date": "2026-05-18",
+      "sourceType": "secondary_context",
+      "note": "인스타그램 @7elevenkorea, @mcdonalds.ehmann, @minumsa_tv, @miraebook, @raccoon_cheeze_, @omuk.official 사례 소개. 원본 게시일·좋아요·조회수가 없어 개별 통계에는 미합산.",
+      "metricsEligible": false,
+      "observedAt": "2026-11-25"
+    },
+    {
+      "rowId": "old-75",
+      "url": "https://gogumafarm.kr/rt%EB%A5%BC-%EB%B6%80%EB%A5%B4%EB%8A%94-%EC%9A%94%EC%A6%98-%ED%95%AB%ED%95%9C-%EC%97%91%EC%8A%A4-%EB%B0%88-3%EA%B0%80%EC%A7%80-%EC%95%8C%EB%A0%A4%EB%93%9C%EB%A6%BC/",
+      "title": "RT를 부르는 요즘 핫한 엑스 밈 3가지 알려드림",
+      "date": "2026-05-26",
+      "sourceType": "secondary_context",
+      "note": "X에서 이모지를 눌러 타래 이미지로 이동하는 놀이를 설명하며 @lenssis_, 도미노피자, 레진코믹스 사례를 제시. X는 요청 플랫폼에 포함되지 않아 합산 제외.",
+      "metricsEligible": false,
+      "observedAt": "2026-11-25"
+    },
+    {
+      "rowId": "old-80",
+      "url": "https://maily.so/trendaword/posts/xyowyyg8z28",
+      "title": "[Trend A Word #657] 한국인 보다 꿀템을 많이 아는 일본인 등장",
+      "date": "2026-11-16",
+      "sourceType": "secondary_context",
+      "note": "소야 @soya_kr_beauty의 한한미일 콘셉트와 Instagram 릴스 원본 URL을 확인. 뉴스레터 게시일을 릴스 게시일로 대신 쓰지 않음.",
+      "metricsEligible": false,
+      "candidateUrls": [
+        "https://www.instagram.com/reel/DZKfsQ6RJ2S/",
+        "https://www.instagram.com/reel/DbDAzlvxXF_/",
+        "https://www.instagram.com/reel/Dbfd7_ghKP4/",
+        "https://www.instagram.com/reel/DcVpgbwBC5W/",
+        "https://www.instagram.com/reel/Dd_HQdAhmY5/",
+        "https://www.instagram.com/reel/DdwQUE4xXrs/"
+      ],
+      "observedAt": "2026-11-25"
+    },
+    {
+      "rowId": "old-148",
+      "url": "https://namu.moe/w/%ED%91%B8%EB%B0%94%EC%98%A4%20%EB%8F%8C%EC%95%84%EC%98%A4%EB%8A%94%20%EC%A3%BC%ED%8C%8C%EC%88%98",
+      "title": "푸바오 돌아오는 주파수",
+      "date": null,
+      "sourceType": "secondary_context",
+      "note": "푸바오 주파수와 말함부로하지마세요, 주파수좌가 같은 밈 계열임을 찾는 단서. 위키에서 통계는 취하지 않음.",
+      "metricsEligible": false,
+      "observedAt": "2026-11-25"
+    }
+  ],
+  "blockers": [
+    {
+      "rowId": "old-65",
+      "reason": "색로그·셋로그·빨주노초파남보, YouTube 및 Instagram 변형 검색에도 해당 색 찾기 변형의 2026 게시일·지표가 있는 개별 게시물 미확보."
+    },
+    {
+      "rowId": "old-70",
+      "reason": "피규어 그림자·실루엣·사진 및 YouTube/Instagram 검색. X 사진 밈 식별 자료만 확보. AI 피규어 생성과 무관한 일반 상품을 제외."
+    },
+    {
+      "rowId": "old-73",
+      "reason": "과자 사꾸·과자 사진 꾸미기·포장지 글자 및 후보 M8ELPFKVv80 검색. 브랜드 인스타 사례는 있으나 개별 URL·날짜·수치 미확보."
+    },
+    {
+      "rowId": "old-75",
+      "reason": "정확 문구와 이모지 터치·탭 변형 검색. X 원형 설명만 확보하여 요청 3개 플랫폼 수치에는 미합산."
+    },
+    {
+      "rowId": "old-79",
+      "reason": "AI 관중 난입·AI 난입 챌린지 및 영어 crowd invade 검색에서 해당 밈 식별 불가. 실제 경기 관중 난입 영상 xKlj4Ay0Nlw,V_PAgLV_Cj4는 AI 밈이 아니므로 제외."
+    },
+    {
+      "rowId": "old-80",
+      "reason": "한한미일·소야·soya_kr_beauty·후보 IDs로 원계정 릴스 URL은 확보. Instagram 원문 DZKfsQ6RJ2S 온라인 fetch throttled, Dd_HQdAhmY5 DisabledError로 원 게시일과 수치 미확보."
+    },
+    {
+      "rowId": "old-148",
+      "reason": "푸바오 돌아오는 주파수·말함부로하지마세요 및 기존 후보 IDs 0pEFB8wchC4,K7OXBwwLeGA 검색. 일반 푸바오 먹방은 밈 불일치 또는 2025 게시일로 제외."
+    },
+    {
+      "platform": "YouTube",
+      "reason": "직접 영상 열기 _YShE6reM_w는 HTTP429; Eg55jg-7npk,a2AvaSdqN28은 Online fetch throttled. 검색 색인의 게시일·수치만 기록."
+    }
+  ]
+}

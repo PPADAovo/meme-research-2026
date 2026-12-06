@@ -1,0 +1,187 @@
+{
+  "researchedAt": "2026-11-25",
+  "computerUsePerformed": false,
+  "scope": {
+    "rowIds": [
+      "new-16",
+      "old-28"
+    ],
+    "labelsPreserved": true,
+    "canonicalSong": "사랑이 잘 (With 오혁)",
+    "artist": "아이유 (IU), 오혁 (OHHYUK)",
+    "englishTitle": "Can't Love You Anymore",
+    "userClarification": "거울 듀엣은 아이유의 사랑이 잘 안돼 가사를 쓰는 밈. 같은 노래를 사용한 2026 콘텐츠를 포함하라는 사용자 범위를 적용.",
+    "inclusion": "2026 업로드인 이 곡의 원곡 사용 영상, 커버, 편곡, 패러디. 거울 촬영 형식과 일치한다고 확인하지 못한 자료는 관련곡 사용으로 분류.",
+    "originalReleaseYear": 2017,
+    "excludeOriginal2017Uploads": true,
+    "sharedSongScope": true,
+    "deduplication": "두 표시 키워드의 관련곡 집합은 공유한다. 각 행에는 같은 게시물이 속할 수 있지만 사이트 전역 합계에서는 플랫폼+URL로 한 번만 센다.",
+    "coverage": "관련곡 2026 게시물 4개 확인분. 태그·오디오 전체 전수 집계 완료 아님."
+  },
+  "aliases": [
+    "거울 듀엣",
+    "사랑이 잘",
+    "사랑이잘",
+    "사랑이 잘 (With 오혁)",
+    "아이유 오혁 사랑이 잘",
+    "사랑이 잘 안돼",
+    "어디야 넌 어디야 집이야 난 택시야",
+    "Can't Love You Anymore",
+    "IU OHHYUK"
+  ],
+  "songIdentityEvidence": [
+    {
+      "url": "https://www.genie.co.kr/detail/songInfo?xgnm=87068197",
+      "sourceType": "official_music_catalog",
+      "title": "지니뮤직: 사랑이 잘 (With 오혁) — 아이유 (IU)",
+      "note": "공식 음원 서비스 곡명, 아티스트, 작사·작곡 참여자 및 사용자 제공 가사의 일치를 확인. 지니 자체 재생·좋아요 수는 대상 플랫폼이 아니므로 집계 제외."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=fF8iOeFtV7I",
+      "sourceType": "official_channel_search_index",
+      "title": "M2 공식 라이브 원곡 표기",
+      "note": "공식 채널 설명이 한국어 곡명과 영어 Can't Love You Anymore, 원곡 IU를 함께 명시."
+    }
+  ],
+  "posts": [
+    {
+      "rowId": "new-16",
+      "url": "https://www.youtube.com/watch?v=N3HxhJ-T2s4",
+      "title": "아이유 & 오혁 - 사랑이 잘 (Ai Cover)",
+      "author": "AIGO Music",
+      "date": "2026-02-06",
+      "views": 4553,
+      "likes": 47,
+      "matchType": "song_arrangement_cover",
+      "note": "제목과 설명에서 아이유·오혁의 같은 곡을 Late-night R&B로 편곡한 AI 커버임을 명시. 거울 촬영 형식을 확인한 것은 아니며 사용자 지시의 관련 노래 사용 범위로 포함. 조회·좋아요는 YouTube 검색 색인에 표시된 수치이며 조사일 실시간 수치가 아님.",
+      "platform": "youtube",
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=N3HxhJ-T2s4"
+    },
+    {
+      "rowId": "new-16",
+      "url": "https://www.youtube.com/watch?v=ksRWcvnn-5U",
+      "title": "[Cover🎤] 사랑이 잘 - 아이유 (with 오혁) | covered by Dorado x 재민",
+      "author": "ImDorado",
+      "date": "2026-06-28",
+      "views": 44932,
+      "likes": 3300,
+      "matchType": "song_cover",
+      "note": "공식 아티스트 채널 제목에서 원곡 아이유·오혁 ‘사랑이 잘’ 커버를 명시. 동일 곡 사용 범위로 포함. 조회·좋아요는 YouTube 검색 색인에 표시된 수치이며 조사일 실시간 수치가 아님.",
+      "platform": "youtube",
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=ksRWcvnn-5U"
+    },
+    {
+      "rowId": "new-16",
+      "url": "https://www.youtube.com/watch?v=fF8iOeFtV7I",
+      "title": "[LIVE] LE SSERAFIM 김채원&카즈하 - 사랑이 잘 (With 오혁) (원곡: 아이유 (IU)) | 우쥬레코드 르세라핌 편",
+      "author": "M2",
+      "date": "2026-05-24",
+      "views": 495997,
+      "likes": 19000,
+      "matchType": "official_live_cover",
+      "note": "M2 인증 채널의 공식 라이브. 제목과 설명에서 원곡 아이유의 사랑이 잘(With 오혁), 영문 Can't Love You Anymore를 명시. 조회·좋아요는 YouTube 검색 색인에 표시된 수치이며 조사일 실시간 수치가 아님.",
+      "platform": "youtube",
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=fF8iOeFtV7I"
+    },
+    {
+      "rowId": "new-16",
+      "url": "https://www.youtube.com/watch?v=onibYqslFvY",
+      "title": "아이유, 오혁 사랑이 잘 노래제목으로가사",
+      "author": "노래제목가사",
+      "date": "2026-02-01",
+      "views": 1982254,
+      "likes": 13000,
+      "matchType": "song_parody",
+      "note": "제목과 해시태그에서 아이유·오혁의 같은 곡을 확인한 노래제목 가사 패러디. 다른 집계 사이트의 더 큰 수치와 혼합하지 않고 이 YouTube 색인 스냅샷을 채택. 조회·좋아요는 YouTube 검색 색인에 표시된 수치이며 조사일 실시간 수치가 아님.",
+      "platform": "youtube",
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=onibYqslFvY"
+    },
+    {
+      "rowId": "old-28",
+      "url": "https://www.youtube.com/watch?v=N3HxhJ-T2s4",
+      "title": "아이유 & 오혁 - 사랑이 잘 (Ai Cover)",
+      "author": "AIGO Music",
+      "date": "2026-02-06",
+      "views": 4553,
+      "likes": 47,
+      "matchType": "song_arrangement_cover",
+      "note": "제목과 설명에서 아이유·오혁의 같은 곡을 Late-night R&B로 편곡한 AI 커버임을 명시. 거울 촬영 형식을 확인한 것은 아니며 사용자 지시의 관련 노래 사용 범위로 포함. 조회·좋아요는 YouTube 검색 색인에 표시된 수치이며 조사일 실시간 수치가 아님.",
+      "platform": "youtube",
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=N3HxhJ-T2s4"
+    },
+    {
+      "rowId": "old-28",
+      "url": "https://www.youtube.com/watch?v=ksRWcvnn-5U",
+      "title": "[Cover🎤] 사랑이 잘 - 아이유 (with 오혁) | covered by Dorado x 재민",
+      "author": "ImDorado",
+      "date": "2026-06-28",
+      "views": 44932,
+      "likes": 3300,
+      "matchType": "song_cover",
+      "note": "공식 아티스트 채널 제목에서 원곡 아이유·오혁 ‘사랑이 잘’ 커버를 명시. 동일 곡 사용 범위로 포함. 조회·좋아요는 YouTube 검색 색인에 표시된 수치이며 조사일 실시간 수치가 아님.",
+      "platform": "youtube",
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=ksRWcvnn-5U"
+    },
+    {
+      "rowId": "old-28",
+      "url": "https://www.youtube.com/watch?v=fF8iOeFtV7I",
+      "title": "[LIVE] LE SSERAFIM 김채원&카즈하 - 사랑이 잘 (With 오혁) (원곡: 아이유 (IU)) | 우쥬레코드 르세라핌 편",
+      "author": "M2",
+      "date": "2026-05-24",
+      "views": 495997,
+      "likes": 19000,
+      "matchType": "official_live_cover",
+      "note": "M2 인증 채널의 공식 라이브. 제목과 설명에서 원곡 아이유의 사랑이 잘(With 오혁), 영문 Can't Love You Anymore를 명시. 조회·좋아요는 YouTube 검색 색인에 표시된 수치이며 조사일 실시간 수치가 아님.",
+      "platform": "youtube",
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=fF8iOeFtV7I"
+    },
+    {
+      "rowId": "old-28",
+      "url": "https://www.youtube.com/watch?v=onibYqslFvY",
+      "title": "아이유, 오혁 사랑이 잘 노래제목으로가사",
+      "author": "노래제목가사",
+      "date": "2026-02-01",
+      "views": 1982254,
+      "likes": 13000,
+      "matchType": "song_parody",
+      "note": "제목과 해시태그에서 아이유·오혁의 같은 곡을 확인한 노래제목 가사 패러디. 다른 집계 사이트의 더 큰 수치와 혼합하지 않고 이 YouTube 색인 스냅샷을 채택. 조회·좋아요는 YouTube 검색 색인에 표시된 수치이며 조사일 실시간 수치가 아님.",
+      "platform": "youtube",
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=onibYqslFvY"
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "rowId": "new-16",
+      "url": "https://www.tiktok.com/@davide.dalmonte_/video/7687715440209956128",
+      "reason": "기존 거울/욕실 고저음 듀엣 후보. 사용자 곡 식별 뒤 이 곡과 관련 있다는 근거가 없어 집계 제외."
+    }
+  ],
+  "attemptedRowIds": [
+    "new-16",
+    "old-28"
+  ]
+}

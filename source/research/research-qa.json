@@ -1,0 +1,292 @@
+{
+  "observedAt": "2026-11-25",
+  "posts": [
+    {
+      "rowId": "old-63",
+      "url": "https://www.youtube.com/watch?v=D54StAZFUrc",
+      "title": "AKMU - 'Paradise of Rumors' M/V",
+      "platform": "YouTube",
+      "date": "2026-04-02",
+      "views": 23390624,
+      "likes": null,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=D54StAZFUrc",
+      "aggregationEligible": true,
+      "note": "공식 AKMU 채널의 소문의 낙원 뮤직비디오. 원문 가사가 해당 곡과 일치. 색인 게시일은 4월2일, 한국시간 공개 보도는 4월3일 0시이며 같은 업로드의 시간대 차이. YouTube 원문 검색 색인의 날짜·수치이며 실시간 측정값이 아님."
+    },
+    {
+      "rowId": "old-63",
+      "url": "https://www.youtube.com/watch?v=MePc3CCGX-s",
+      "title": "AKMU (악뮤) - 소문의 낙원 [가사/Lyrics]",
+      "platform": "YouTube",
+      "date": "2026-04-07",
+      "views": 2878613,
+      "likes": 13000,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=MePc3CCGX-s",
+      "aggregationEligible": true,
+      "note": "웅키 채널의 해당 곡 가사영상. 설명에 AKMU, 개화 앨범, 작사·작곡 이찬혁이 명시되어 동명 콘서트와 구별. YouTube 원문 검색 색인의 날짜·수치이며 실시간 측정값이 아님."
+    },
+    {
+      "rowId": "old-63",
+      "url": "https://www.youtube.com/watch?v=OB8tiDObZ1I",
+      "title": "AKMU - 'Paradise of Rumors' M/V | Music Video | Class 3, Grade 4 (2026)",
+      "platform": "YouTube",
+      "date": "2026-05-06",
+      "views": 215468,
+      "likes": 1700,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=OB8tiDObZ1I",
+      "aggregationEligible": true,
+      "note": "옥쌤TV 학급 그림 뮤직비디오. 설명의 AKMU 곡명·가사가 소문의 낙원과 일치해 노래 사용 변형으로 포함. YouTube 원문 검색 색인의 날짜·수치이며 실시간 측정값이 아님."
+    },
+    {
+      "rowId": "old-69",
+      "url": "https://www.youtube.com/watch?v=adjXKjRMMkg",
+      "title": "한국인이 최초로 시작한 GPT 하찮은 이미지 열풍 ㅋㅋㅋ",
+      "platform": "YouTube",
+      "date": "2026-05-07",
+      "views": 295241,
+      "likes": 3316,
+      "sourceType": "dated_secondary",
+      "collectionMethod": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": "2026-11-09",
+      "evidenceUrl": "https://ranktube.co.kr/video/adjXKjRMMkg",
+      "aggregationEligible": true,
+      "note": "RankTube 검색 색인의 2026-11-09 일별 표에 조회295241·좋아요3316. 게시일5월7일과 하찮은프롬프트·대충그려줘·낙서풍·밈 태그를 확인. 직접 연 페이지는 더 오래된 10월6일 스냅샷(조회29.5만·좋아요3328)이므로 혼합하지 않았다. 플랫폼 실시간 측정값이 아님."
+    },
+    {
+      "rowId": "old-61",
+      "url": "https://www.youtube.com/watch?v=tL7hO6MEeLY",
+      "title": "mosi mosi 덴파 덴파 전파 맞은 리액션 챌린지 #shorts",
+      "platform": "YouTube",
+      "date": "2026-06-07",
+      "views": 68100,
+      "likes": 1400,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=tL7hO6MEeLY",
+      "aggregationEligible": true,
+      "note": "제목과 태그가 모시모시·덴파·전파 챌린지 관계를 직접 명시. 원문 검색 색인의 게시일·수치로 실시간 측정값이 아님."
+    },
+    {
+      "rowId": "old-61",
+      "url": "https://www.youtube.com/watch?v=Jk0bVDuBHU8",
+      "title": "계속 보게 되는 전파 챌린지 #챌린지 #dance #jpop #일본노래 #모시모시",
+      "platform": "YouTube",
+      "date": "2026-05-15",
+      "views": 21783,
+      "likes": 303,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=Jk0bVDuBHU8",
+      "aggregationEligible": true,
+      "note": "제목과 태그가 모시모시·덴파·전파 챌린지 관계를 직접 명시. 원문 검색 색인의 게시일·수치로 실시간 측정값이 아님."
+    }
+  ],
+  "excluded": [
+    {
+      "rowId": "old-48",
+      "url": "https://www.youtube.com/watch?v=_QuY5855GKc",
+      "title": "한 번 들으면 못 빠져나오는 냐냐냥 파트 | 릴레이댄스",
+      "reason": "노래의 냐냐냥 파트 릴레이댄스이며, 다음 이야기를 요구하며 냐냐냥을 입력하는 커뮤니티 이야기 밈과의 관계가 입증되지 않음."
+    },
+    {
+      "rowId": "old-63",
+      "url": "https://www.youtube.com/watch?v=d-mhXzbEMJg",
+      "title": "AKMU 단독 콘서트 2026 [소문의 낙원] IN KSPO DOME",
+      "reason": "소문의 낙원이라는 동일 제목의 콘서트 안내. 설명에는 행사 정보만 있으며 해당 노래의 실제 음원 사용은 확인되지 않아 합계에서 보류."
+    },
+    {
+      "rowId": "old-69",
+      "url": "https://www.youtube.com/watch?v=hTqnT40htv4",
+      "title": "I Made AI Finish My Sketch (GONE WRONG)",
+      "reason": "일반 AI 스케치 완성 영상으로, 2026년 4월 말 사진을 일부러 서툰 그림판 낙서로 바꾸는 프롬프트 밈과의 직접 관계가 확인되지 않음."
+    },
+    {
+      "rowId": "old-69",
+      "url": "https://www.youtube.com/watch?v=KQcBD4dECQs",
+      "title": "그림판 VS AI 🤜🤛딸기 케이크 그리기 대결",
+      "reason": "그림판과 AI의 딸기 케이크 그리기 대결로, 사진을 일부러 하찮은 그림판 낙서로 바꾸는 프롬프트 밈과의 직접 관계가 확인되지 않음."
+    },
+    {
+      "rowId": "new-23",
+      "url": "https://www.youtube.com/watch?v=X5wR1UFKSEM",
+      "title": "ASMR For Low Cortisol (and deep sleep) Fast Paced",
+      "reason": "일반 ASMR 수면 영상으로 로우 코르티솔 밈과의 직접 관련성이 입증되지 않음. 기존 quality-review 제외 판정을 URL로 명시."
+    }
+  ],
+  "candidates": [
+    {
+      "rowId": "old-48",
+      "url": "https://www.youtube.com/watch?v=_QuY5855GKc",
+      "title": "한 번 들으면 못 빠져나오는 냐냐냥 파트 | 릴레이댄스",
+      "platform": "YouTube",
+      "date": "2026-03-30",
+      "views": 226539,
+      "likes": 5000,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=_QuY5855GKc",
+      "crawledText": "5 months ago",
+      "note": "YouTube 원문 검색 색인에서 게시일·수치 확인. 실시간 수치가 아니며 수치 기준일은 제공되지 않았음.",
+      "aggregationEligible": false,
+      "reason": "노래의 냐냐냥 파트 릴레이댄스이며, 다음 이야기를 요구하며 냐냐냥을 입력하는 커뮤니티 이야기 밈과의 관계가 입증되지 않음.",
+      "reviewStatus": "relevance_unproven"
+    },
+    {
+      "rowId": "old-63",
+      "url": "https://www.youtube.com/watch?v=d-mhXzbEMJg",
+      "title": "AKMU 단독 콘서트 2026 [소문의 낙원] IN KSPO DOME",
+      "platform": "YouTube",
+      "date": "2026-06-29",
+      "views": 149106,
+      "likes": 5500,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=d-mhXzbEMJg",
+      "crawledText": "last week",
+      "note": "YouTube 원문 검색 색인에서 게시일·수치 확인. 실시간 수치가 아니며 수치 기준일은 제공되지 않았음.",
+      "aggregationEligible": false,
+      "reason": "소문의 낙원이라는 동일 제목의 콘서트 안내. 설명에는 행사 정보만 있으며 해당 노래의 실제 음원 사용은 확인되지 않아 합계에서 보류.",
+      "reviewStatus": "relevance_unproven"
+    },
+    {
+      "rowId": "old-69",
+      "url": "https://www.youtube.com/watch?v=hTqnT40htv4",
+      "title": "I Made AI Finish My Sketch (GONE WRONG)",
+      "platform": "YouTube",
+      "date": "2026-01-29",
+      "views": 71371,
+      "likes": 4800,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=hTqnT40htv4",
+      "crawledText": "3 months ago",
+      "note": "YouTube 원문 검색 색인에서 게시일·수치 확인. 실시간 수치가 아니며 수치 기준일은 제공되지 않았음.",
+      "aggregationEligible": false,
+      "reason": "일반 AI 스케치 완성 영상으로, 2026년 4월 말 사진을 일부러 서툰 그림판 낙서로 바꾸는 프롬프트 밈과의 직접 관계가 확인되지 않음.",
+      "reviewStatus": "relevance_unproven"
+    },
+    {
+      "rowId": "old-69",
+      "url": "https://www.youtube.com/watch?v=KQcBD4dECQs",
+      "title": "그림판 VS AI 🤜🤛딸기 케이크 그리기 대결",
+      "platform": "YouTube",
+      "date": "2026-02-25",
+      "views": 1890,
+      "likes": 10,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=KQcBD4dECQs",
+      "crawledText": "6 months ago",
+      "note": "YouTube 원문 검색 색인에서 게시일·수치 확인. 실시간 수치가 아니며 수치 기준일은 제공되지 않았음.",
+      "aggregationEligible": false,
+      "reason": "그림판과 AI의 딸기 케이크 그리기 대결로, 사진을 일부러 하찮은 그림판 낙서로 바꾸는 프롬프트 밈과의 직접 관계가 확인되지 않음.",
+      "reviewStatus": "relevance_unproven"
+    },
+    {
+      "rowId": "new-23",
+      "url": "https://www.youtube.com/watch?v=X5wR1UFKSEM",
+      "title": "ASMR For Low Cortisol (and deep sleep) Fast Paced",
+      "author": "ASMR Berlin",
+      "platform": "YouTube",
+      "date": "2026-03-02",
+      "views": 481599,
+      "likes": 13000,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "indexCrawledLabel": "2 months ago",
+      "note": "설명이 인터넷 밈을 가리키는 niche reference임을 밝힘. 임상 저코르티솔 의료 영상은 제외. 유튜브 원문에 대한 웹 검색 색인의 날짜·수치를 읽은 값이며, 2026-11-25 실시간 수치가 아닙니다.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=X5wR1UFKSEM",
+      "evidenceText": "Published: 2026-03-02; 481599 views; 13000 likes",
+      "aggregationEligible": false,
+      "reason": "일반 ASMR 수면 영상으로 로우 코르티솔 밈과의 직접 관련성이 입증되지 않음. 기존 quality-review 제외 판정을 URL로 명시.",
+      "reviewStatus": "relevance_unproven"
+    }
+  ],
+  "attemptedRowIds": [
+    "old-48",
+    "old-63",
+    "old-69",
+    "new-23",
+    "old-17",
+    "old-137",
+    "old-90",
+    "old-130"
+  ],
+  "references": [
+    {
+      "rowId": "old-48",
+      "url": "https://gogumafarm.kr/요즘-유행하는-밈-알-수-있도록-기도해-드릴게요-2026년-3/",
+      "title": "2026년 3월 최신 밈 모음",
+      "publishedAt": "2026-03-30",
+      "sourceType": "dated_secondary",
+      "note": "냐냐냥 밈은 다음 이야기를 요구하는 댓글 표현임을 설명. 엠카운트다운 활용 예시는 X 링크여서 요청한 세 플랫폼 게시물로 합산하지 않음."
+    },
+    {
+      "rowId": "old-69",
+      "url": "https://ranktube.co.kr/video/adjXKjRMMkg",
+      "title": "하찮은 AI 그림 밈의 제목·태그 및 날짜·수치",
+      "sourceType": "dated_secondary",
+      "note": "하찮은프롬프트, 대충그려줘, 낙서풍, 낙서그림, 밈 태그로 일반 AI 그림 생성과 구별."
+    },
+    {
+      "rowId": "new-23",
+      "url": "https://www.youtube.com/watch?v=NsxbrDJxnkw",
+      "title": "Is Your Cortisol High or Low?",
+      "sourceType": "search_index",
+      "note": "Lessons in Meme Culture 채널. 설명이 밈의 유래를 언급하고 cortisol/looksmaxxing/mogged 태그 포함. 일반 건강상담과 구별되어 기존 게시물 유지."
+    },
+    {
+      "rowId": "old-17",
+      "url": "https://youtube-rank.com/board/bbs/board.php?bo_table=youtube_video&wr_id=51629",
+      "title": "Golden — HUNTR/X Topic",
+      "sourceType": "dated_secondary",
+      "note": "rW2HmFDGdKs는 HUNTR/X·EJAE·AUDREY NUNA·REI AMI 음원이며 2026년 재업로드. 2025년 저작권 표기와 업로드연도를 구별하여 기존 게시물 유지."
+    },
+    {
+      "rowId": "old-137",
+      "url": "https://www.youtube.com/watch?v=eLNt7jch5Vs",
+      "title": "자려고 누웠는데 | Studio C1",
+      "sourceType": "search_index",
+      "note": "설명에서 양의지 응원가와 I.O.I 갑자기를 패러디했다고 직접 명시. 제목이 일부 생략되었어도 동일 밈으로 유지."
+    },
+    {
+      "rowId": "old-61",
+      "url": "https://maily.so/trendaword/posts/l1zqyp9yr5x",
+      "title": "Trend A Word 535 모시모시 챌린지",
+      "publishedAt": "2026-05-06",
+      "sourceType": "dated_secondary",
+      "note": "모시모시·덴파 챌린지의 음악이 사사네 mosi mosi?라고 명시. priority-b v4mIOuZI_yo 설명의 sasane 곡과 일치해 유지."
+    }
+  ],
+  "blockers": [
+    {
+      "rowId": "old-48",
+      "reason": "정확한 문구와 이전 후보 제목(노피미니후드·스팀하나로), Instagram/TikTok 변형을 추가 검색했으나 2026년 업로드와 원문을 연결한 증거가 없음. X 활용은 존재하지만 요청 플랫폼 밖이므로 미합산."
+    }
+  ],
+  "qaNotes": [
+    "이 파일의 excluded는 기존 research-root/priority-b 원본 보존 후 병합 단계에서 제외할 대상이다.",
+    "Instagram DVqjyR2CYVC는 /reel/와 /p/가 동일 게시물. 3월 기사 조회98만과 11월25일 직접 확인 좋아요6.4만을 중복 게시물로 합산하지 말고 지표별 시점·출처를 보존해야 한다.",
+    "Instagram DbfAp1zSKDC는 두 키워드 old-97 및 old-81에 관계가 입증되어 각각 포함 가능하지만 전체 게시물 총계에서는 shortcode로 한 번만 셈.",
+    "old-130은 루트가 제작사명 전반 범위를 승인했으므로 해당 제작사 게임 영상은 유지. 단순 다른 게임 오분류와 구별한 범위 판단 기록이 필요.",
+    "월/날짜범위 증거는 uploadYear=2026 및 dateRange 양끝이 2026년 안인지 검사. date가 null인 것만으로 배제하지 않음.",
+    "연도 제한 공식 TikTok 음원 집계 old-81은 같은 플랫폼 개별 샘플 합계에 추가하지 말 것."
+  ]
+}

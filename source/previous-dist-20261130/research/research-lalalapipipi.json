@@ -1,0 +1,80 @@
+{
+  "batch": "lalala-pipipi-direct-video-records",
+  "observedAt": "2026-11-27",
+  "attemptedRows": ["new-46"],
+  "posts": [
+    {
+      "rowId": "new-46",
+      "url": "https://www.tiktok.com/@m0ns.draw/video/7704828293995957537",
+      "title": "La la la Pi Pi Pi ❤️ Animation by m0ns.draw Audio by @barnakull",
+      "platform": "TikTok",
+      "date": "2026-11-05",
+      "views": 1500000,
+      "likes": 275000,
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-27",
+      "metricAsOf": "2026-11-27",
+      "evidenceUrl": "https://ttanon.com/@m0ns.draw/video/7704828293995957537",
+      "note": "공개 TikTok 뷰어의 개별 영상 페이지에서 제목·게시일·조회·좋아요와 #teto #meme #vocaloid를 확인. 원본 TikTok 영상 ID를 URL로 보존."
+    },
+    {
+      "rowId": "new-46",
+      "url": "https://www.tiktok.com/@m0ns.draw/video/7705137975079832864",
+      "title": "La la la Pi Pi Pi 💛 Animation by m0ns.draw Audio by @barnakull",
+      "platform": "TikTok",
+      "date": "2026-11-06",
+      "views": 1000000,
+      "likes": 168000,
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-27",
+      "metricAsOf": "2026-11-27",
+      "evidenceUrl": "https://ttanon.com/@m0ns.draw/video/7705137975079832864",
+      "note": "공개 TikTok 뷰어의 개별 영상 페이지에서 제목·게시일·조회·좋아요와 #neru #meme #vocaloid를 확인. 원본 TikTok 영상 ID를 URL로 보존."
+    },
+    {
+      "rowId": "new-46",
+      "url": "https://www.tiktok.com/@m0ns.draw/video/7704070514318249239",
+      "title": "La la la Pi Pi Pi 🩵 Animation by m0ns.draw Audio by @barnakull",
+      "platform": "TikTok",
+      "date": "2026-11-03",
+      "views": 1300000,
+      "likes": 219000,
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-27",
+      "metricAsOf": "2026-11-27",
+      "evidenceUrl": "https://ttanon.com/@m0ns.draw/video/7704070514318249239",
+      "note": "공개 TikTok 뷰어의 주제 목록과 개별 영상 기록에서 제목·게시일·조회·좋아요를 확인. #miku #meme #vocaloid 표기를 확인."
+    },
+    {
+      "rowId": "new-46",
+      "url": "https://www.tiktok.com/@user3881316392959/video/7705774608561065268",
+      "title": "lalalalalala pipipipipipi",
+      "platform": "TikTok",
+      "date": "2026-11-08",
+      "views": 201000,
+      "likes": 30000,
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-27",
+      "metricAsOf": "2026-11-27",
+      "evidenceUrl": "https://ttanon.com/@user3881316392959/video/7705774608561065268",
+      "note": "공개 TikTok 뷰어의 주제 목록에서 제목·게시일·조회·좋아요 및 #lalalalapipipipi 해시태그를 확인. 원본 TikTok 영상 ID를 URL로 보존."
+    }
+  ],
+  "references": [
+    {
+      "rowId": "new-46",
+      "url": "https://ttanon.com/discover/pi-pi-pi-pi-pi-meme",
+      "platform": "TikTok",
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-27",
+      "note": "공개 주제 목록: 라라라삐삐삐 영상 16개가 2024-11-12~2026-11-19에 게시된 것으로 표시됨. 2026 항목만 개별 날짜가 확인된 경우에만 합산한다."
+    }
+  ],
+  "blockers": [
+    {
+      "rowId": "new-46",
+      "platform": "TikTok",
+      "details": "공개 외부 뷰어의 주제 목록은 추천/인기 목록이며, TikTok 해시태그의 전수 페이지네이션을 증명하지 않는다. 따라서 이 묶음은 확인된 개별 영상만 합산하고 전체 해시태그 게시물 수로 추정하지 않는다."
+    }
+  ]
+}

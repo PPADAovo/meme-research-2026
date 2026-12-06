@@ -1,0 +1,359 @@
+{
+  "batch": "nonpriority-followup-c",
+  "observedAt": "2026-11-25",
+  "attemptedRows": [
+    "old-84",
+    "old-86",
+    "old-87",
+    "old-88",
+    "old-89",
+    "old-91",
+    "old-95",
+    "old-97",
+    "old-98",
+    "old-100",
+    "old-101"
+  ],
+  "posts": [
+    {
+      "rowId": "old-100",
+      "url": "https://www.youtube.com/watch?v=LNRlx-bQSsg",
+      "title": "《牛來》晴天林｜中國動畫電影《牛來》爛到極致引熱議（原曲：後來 - 劉若英）",
+      "platform": "YouTube",
+      "date": "2026-08-17",
+      "views": 325928,
+      "likes": null,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "note": "중국 애니메이션 牛来를 소재로 만든 패러디 곡. 동명의 밈코인과 구분했다. 조회·좋아요는 검색 색인의 수치이며 실시간 검증값이 아니다.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=LNRlx-bQSsg"
+    },
+    {
+      "rowId": "old-97",
+      "url": "https://www.youtube.com/watch?v=jsDa4hkk_DI",
+      "title": "욕하지말고 무례하지않게 말해주세요⁉️",
+      "platform": "YouTube",
+      "date": "2026-08-13",
+      "views": 1368,
+      "likes": 4,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "note": "무례하지 않게 말해주세요라는 문구와 챌린지·유행릴스 태그가 모두 확인된다. 조회·좋아요는 검색 색인의 수치이며 실시간 검증값이 아니다.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=jsDa4hkk_DI"
+    },
+    {
+      "rowId": "old-91",
+      "url": "https://www.youtube.com/watch?v=Au6RDwqQaSo",
+      "title": "어제보다 슬픈 오늘 - 권인하 (김건모, 우디)",
+      "platform": "YouTube",
+      "date": "2026-03-13",
+      "views": 35668,
+      "likes": 425,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "note": "웃다가 오열하기 밈에 쓰인 김건모의 어제보다 슬픈 오늘을 권인하가 부른 커버. 제목과 설명으로 동일 곡을 확인해 관련 노래 사용 확장 범위에 포함했다. 조회·좋아요는 검색 색인의 수치이며 실시간 검증값이 아니다.",
+      "evidenceUrl": "https://www.youtube.com/watch?v=Au6RDwqQaSo"
+    },
+    {
+      "rowId": "old-87",
+      "url": "https://www.instagram.com/p/DaxCL_YziJy/",
+      "title": "동원몰 — 비빔드밥 솥밥 음 매혹적",
+      "platform": "Instagram",
+      "date": "2026-07-14",
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "note": "Imginn에 게시일 2026-07-14와 음 매혹적 문구가 함께 표시된다. 숫자 444·349에는 텍스트 지표명이 없어 조회·좋아요로 해석하지 않았다.",
+      "evidenceUrl": "https://imginn.com/p/DaxCL_YziJy/"
+    },
+    {
+      "rowId": "old-101",
+      "url": "https://www.instagram.com/p/Db2kB3_zVju/",
+      "title": "인천광역시 × 극동아시아타이거즈 — Lost & Found 펜타포트 분실물 캠페인",
+      "platform": "Instagram",
+      "date": "2026-08-10",
+      "views": 45000000,
+      "likes": null,
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": "2026-08-20",
+      "note": "인천시 공식 2026-08-20 보도자료가 8월 10일 양 플랫폼 게시와 Instagram 4,500만·YouTube 65만 조회를 명시한다. 플랫폼 직접 관측이 아닌 제작 주체의 당시 반올림 발표치다. 원 게시물 URL은 2026-08-13 Trend A Word 링크로 교차 확인했다.",
+      "evidenceUrl": "https://www.incheon.go.kr/IC010205/view?beginDt=&curPage=1&endDt=&repSeq=DOM_0000000015350309&srchMainManagerDeptNm=&srchRepContents=&srchRepTitle=",
+      "additionalEvidenceUrls": [
+        "https://maily.so/trendaword/posts/e9o0ydp4r8w",
+        "https://www.hankookilbo.com/news/article/amp/A2026082009240003853"
+      ],
+      "metricPrecision": "rounded"
+    },
+    {
+      "rowId": "old-101",
+      "url": "https://www.youtube.com/watch?v=2B9Sg8FAJZc",
+      "title": "인천광역시 × 극동아시아타이거즈 — Lost & Found 펜타포트 분실물 캠페인",
+      "platform": "YouTube",
+      "date": "2026-08-10",
+      "views": 650000,
+      "likes": null,
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": "2026-08-20",
+      "note": "인천시 공식 2026-08-20 보도자료가 8월 10일 양 플랫폼 게시와 Instagram 4,500만·YouTube 65만 조회를 명시한다. 플랫폼 직접 관측이 아닌 제작 주체의 당시 반올림 발표치다. 원 게시물 URL은 2026-08-13 Trend A Word 링크로 교차 확인했다.",
+      "evidenceUrl": "https://www.incheon.go.kr/IC010205/view?beginDt=&curPage=1&endDt=&repSeq=DOM_0000000015350309&srchMainManagerDeptNm=&srchRepContents=&srchRepTitle=",
+      "additionalEvidenceUrls": [
+        "https://maily.so/trendaword/posts/e9o0ydp4r8w",
+        "https://www.hankookilbo.com/news/article/amp/A2026082009240003853"
+      ],
+      "metricPrecision": "rounded"
+    },
+    {
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": "2026-08-20",
+      "rowId": "old-86",
+      "url": "https://www.tiktok.com/@annahappney1/video/7668697160971537694",
+      "title": "Anna Happney — question swap restaurant owners",
+      "platform": "TikTok",
+      "date": null,
+      "dateRange": [
+        "2026-07-01",
+        "2026-08-20"
+      ],
+      "views": 18000000,
+      "likes": null,
+      "evidenceUrl": "https://kesq.com/entertainment/cnn-entertainment/2026/08/20/youd-do-what-to-a-starving-orphan-question-swap-videos-turn-disinformation-into-prank-comedy/",
+      "note": "정확한 업로드일 대신 CNN에 명시된 촬영 시점과 보도 당시 TikTok 공개·재생 사실을 결합한 2026년 내 업로드 범위다. 조회수는 2026-08-20 기사에 제시된 초과 기준의 하한이며 현재 수치가 아니다. 좋아요는 확인되지 않았다.",
+      "datePrecision": "range",
+      "uploadYear": 2026,
+      "viewsRelation": "greater_than",
+      "metricPrecision": "lower_bound",
+      "dateProof": {
+        "method": "filming_to_report_publication",
+        "sourceUrl": "https://kesq.com/entertainment/cnn-entertainment/2026/08/20/youd-do-what-to-a-starving-orphan-question-swap-videos-turn-disinformation-into-prank-comedy/",
+        "sourcePublishedAt": "2026-08-20",
+        "filmingPeriod": "2026-07",
+        "note": "CNN은 해당 링크의 영상을 전월에 촬영했다고 설명하고, 보도 시점 이미 TikTok에서 1,800만을 넘겨 재생됐다고 기록한다. 촬영 이후이면서 2026-08-20 이전 공개라는 사실로 2026-07-01~2026-08-20 업로드 범위를 판단했다."
+      }
+    },
+    {
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": "2026-08-20",
+      "rowId": "old-86",
+      "url": "https://www.tiktok.com/@tessanif/video/7672605997554257182",
+      "title": "Tessani Foster — question swap with grandmother",
+      "platform": "TikTok",
+      "date": null,
+      "dateRange": [
+        "2026-08-01",
+        "2026-08-20"
+      ],
+      "views": 6000000,
+      "likes": null,
+      "evidenceUrl": "https://kesq.com/entertainment/cnn-entertainment/2026/08/20/youd-do-what-to-a-starving-orphan-question-swap-videos-turn-disinformation-into-prank-comedy/",
+      "note": "정확한 업로드일 대신 CNN에 명시된 촬영 시점과 보도 당시 TikTok 공개·재생 사실을 결합한 2026년 내 업로드 범위다. 조회수는 2026-08-20 기사에 제시된 초과 기준의 하한이며 현재 수치가 아니다. 좋아요는 확인되지 않았다.",
+      "datePrecision": "range",
+      "uploadYear": 2026,
+      "viewsRelation": "greater_than",
+      "metricPrecision": "lower_bound",
+      "dateProof": {
+        "method": "filming_to_report_publication",
+        "sourceUrl": "https://kesq.com/entertainment/cnn-entertainment/2026/08/20/youd-do-what-to-a-starving-orphan-question-swap-videos-turn-disinformation-into-prank-comedy/",
+        "sourcePublishedAt": "2026-08-20",
+        "filmingPeriod": "2026-08",
+        "note": "CNN은 해당 링크의 영상을 당월 초에 촬영했다고 설명하고, 보도 시점 이미 TikTok에서 600만을 넘겨 재생됐다고 기록한다. 촬영 이후이면서 2026-08-20 이전 공개라는 사실로 2026-08-01~2026-08-20 업로드 범위를 판단했다."
+      }
+    },
+    {
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "rowId": "old-88",
+      "url": "https://www.youtube.com/watch?v=QVfliRiBQlc",
+      "title": "허랄리 칼 랄리 퍼포먼스",
+      "platform": "YouTube",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "evidenceUrl": "https://www.ptt.cc/bbs/Baseball/M.1783792305.A.7C2.html",
+      "note": "허인서의 2026-07-11 KBO 올스타전 퍼포먼스 영상. 행사일과 바로 다음날 원 YouTube URL을 공유한 게시물로 2026-07-11~2026-07-12 업로드 범위를 입증한다. 제목은 원 YouTube에서 추출한 제목이 아닌 설명용 표제이며 조회·좋아요는 미확인.",
+      "datePrecision": "range",
+      "uploadYear": 2026,
+      "dateRange": [
+        "2026-07-11",
+        "2026-07-12"
+      ],
+      "additionalEvidenceUrls": [
+        "https://isplus.com/article/view/isp202607110107",
+        "https://www.instablank.com/meme/162"
+      ],
+      "dateProof": {
+        "method": "event_to_dated_post_link",
+        "sourceUrl": "https://www.ptt.cc/bbs/Baseball/M.1783792305.A.7C2.html",
+        "sourcePublishedAt": "2026-07-12",
+        "eventDate": "2026-07-11",
+        "eventEvidenceUrl": "https://isplus.com/article/view/isp202607110107",
+        "note": "2026-07-12 PTT 게시물의 검색 색인은 이 정확한 YouTube 링크를 2026 KBO 올스타전 허인서의 칼 랄리 모방 퍼포먼스에 연결한다. 일간스포츠는 해당 퍼포먼스가 2026-07-11 진행됐음을 확인한다. 실제 행사 영상은 행사일 이후부터 다음날 게시물 작성 시점 사이 공개된 것으로 판단했다. PTT 직접 열기는 403으로 실패하여 검색 색인 근거임을 보존했다."
+      },
+      "titleType": "descriptive"
+    }
+  ],
+  "candidates": [
+    {
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "rowId": "old-84",
+      "url": "https://www.youtube.com/watch?v=44RDXQg5C9E",
+      "title": "I would love lunch but no #tinyhand #mrtinyhand #payday",
+      "platform": "YouTube",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "evidenceUrl": "https://hsad.tistory.com/3760",
+      "note": "2026-07-09 HSAD 기사의 실제 임베드 링크와 제목 확보. 플랫폼 게시일·지표는 확인되지 않아 합산에서 보류."
+    },
+    {
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "rowId": "old-84",
+      "url": "https://www.youtube.com/watch?v=Zpc4ckxZiQ0",
+      "title": "나 아직 기다리고 있어 언제와;;",
+      "platform": "YouTube",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "evidenceUrl": "https://hsad.tistory.com/3760",
+      "note": "taptap.e 한국식 탭탭탭 사례의 기사 임베드 링크. 게시일 확인 전 보류."
+    },
+    {
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "rowId": "old-88",
+      "url": "https://www.youtube.com/watch?v=etjsejcyxCQ",
+      "title": "허인서 칼 랄리 패러디",
+      "platform": "YouTube",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "evidenceUrl": "https://www.instablank.com/meme/162",
+      "note": "썸네일 이미지의 영상 ID로 식별. 실제 플랫폼 제목·업로드일·지표 검증 전 보류."
+    },
+    {
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "rowId": "old-88",
+      "url": "https://www.youtube.com/watch?v=NkaX2B4BnP8",
+      "title": "허인서 미스터올스타 비하인드",
+      "platform": "YouTube",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "evidenceUrl": "https://www.instablank.com/meme/162",
+      "note": "썸네일 이미지의 영상 ID로 식별. 실제 플랫폼 제목·업로드일·지표 검증 전 보류."
+    },
+    {
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "rowId": "old-97",
+      "url": "https://www.instagram.com/reel/DbfAp1zSKDC/",
+      "title": "낭만FC — 까맣다를 무례하지 않게 말해주세요",
+      "platform": "Instagram",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "evidenceUrl": "https://gogumafarm.kr/대박삐-삐바삐-밈잘알삐-만들어-주는-2026년-8월-최신-밈/",
+      "note": "2026-08-26 기사 원 링크는 확인했으나 Instagram 접근 제한으로 게시일·지표는 보류."
+    },
+    {
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "rowId": "old-97",
+      "url": "https://www.instagram.com/reel/DaChCtIiOMK/",
+      "title": "리챔 — 너 얼굴이 네모나다는 말을 무례하지 않게 해주세요",
+      "platform": "Instagram",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "evidenceUrl": "https://gogumafarm.kr/대박삐-삐바삐-밈잘알삐-만들어-주는-2026년-8월-최신-밈/",
+      "note": "2026-08-26 기사 원 링크는 확인했으나 Instagram 접근 제한으로 게시일·지표는 보류."
+    },
+    {
+      "sourceType": "secondary_snapshot",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "rowId": "old-98",
+      "url": "https://www.instagram.com/p/DbnFUNGRbAI/",
+      "title": "GS건설 — 축하한다는 말도 없네 잘 살아",
+      "platform": "Instagram",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "evidenceUrl": "https://gogumafarm.kr/대박삐-삐바삐-밈잘알삐-만들어-주는-2026년-8월-최신-밈/",
+      "note": "2026-08-26 기사 원 링크는 확인했으나 Instagram 접근 제한으로 게시일·지표는 보류."
+    }
+  ],
+  "blockers": [
+    {
+      "rowId": "old-84",
+      "reason": "손가락 모형 탭탭탭 / My Tiny Hand / taptap.e로 확장 검색. 기사에서 실제 영상2개를 찾았으나 플랫폼 게시일·지표 없음. TikTok 계정 누적 좋아요는 2026 게시물 한정값이 아니므로 제외."
+    },
+    {
+      "rowId": "old-86",
+      "reason": "CNN의 명시된 2026년 촬영 월과 보도 당시 TikTok 재생 기록을 결합하여 게시물2개를 2026 업로드로 인정했다. 정확한 날짜는 만들지 않고 dateRange/dateProof를 보존했다. 조회수는 각 1,800만 초과·600만 초과의 하한이다."
+    },
+    {
+      "rowId": "old-87",
+      "reason": "Instagram 동원몰 사례의 날짜·문구는 확인했지만 미러의 지표 숫자에 명칭이 없어 views/likes null 유지."
+    },
+    {
+      "rowId": "old-88",
+      "reason": "허랄리 퍼포먼스1개는 2026-07-11 행사와 2026-07-12 해당 URL 공유 기록으로 2026 업로드를 입증했다. 나머지 후보2개는 유효 검색에서 업로드 연도를 뒷받침할 추가 날짜 단서가 없어 candidates에 유지했다."
+    },
+    {
+      "rowId": "old-89",
+      "reason": "배경 트랜지션 / 피사체 고정 / 배경 전환으로 확장. shorti의 스타일 변신·여행 전환 영상은 고정 오브제의 배경만 바꾸는 해당 포맷과 동일성 입증 안 되어 제외.",
+      "evidenceUrl": "https://shorti.kr/v/instagram_DfBsa4rAlkv?t=1.8"
+    },
+    {
+      "rowId": "old-91",
+      "reason": "원 밈의 김건모 어제보다 슬픈 오늘 관련 곡 커버를 2026 게시물로 확보. 거울 연기 포맷 자체의 직접 영상 지표는 별도로 확보하지 못함. 웃다가 오열 제목의 게임 방송은 관련성 없어 제외."
+    },
+    {
+      "rowId": "old-95",
+      "reason": "Me at the Same Age / Me at the Same Age as My Parents / Hey Baby Drop It to the Floor 별칭과 2026-08 트렌드 기사 확인. 2020 부모님 나이29 이미지 밈과 구분. 일자·지표가 확인되는 2026 대상 플랫폼 게시물 없음.",
+      "evidenceUrl": "https://newengen.com/insights/august-tiktok-trends/"
+    },
+    {
+      "rowId": "old-97",
+      "reason": "YouTube1개 지표 확보. 브랜드 Instagram 사례2개는 원 링크만 확인되어 합산 보류."
+    },
+    {
+      "rowId": "old-98",
+      "reason": "37분 / 잘 살아 / GS건설 시공능력평가3위 문구까지 확장. 브랜드 원 Instagram 링크는 확보했으나 날짜·지표 미확인."
+    },
+    {
+      "rowId": "old-100",
+      "reason": "중국 영화 牛来 / 牛來 / Niu Lai로 확장해 패러디YouTube1개 확보. 동명의 밈코인 가격·거래량은 전부 제외."
+    },
+    {
+      "rowId": "old-101",
+      "reason": "인천시 공식 보도자료의 2026-08-20 당시 반올림 조회수2개를 사용. 4,700만이라는 다른 기사는 발표 시점·반올림 차이가 있어 동일 원영상에 중복 가산하지 않음."
+    }
+  ],
+  "methodNote": "posts에는 2026 업로드의 정확한 날짜 또는 명시적 촬영·사건 시점과 공개 확인 시점을 결합한 2026년 내 범위가 입증된 사례만 저장했다. 범위는 date:null, datePrecision:range, uploadYear:2026, dateRange, dateProof로 표현한다. 기사 보도일만 있는 후보는 승격하지 않았다. search_index 수치는 실시간 관측값이 아니며 secondary_snapshot의 수치 기준일은 원 날짜를 보존했다. 전수집계나 태그·음원 전체 수량으로 주장하지 않는다.",
+  "followupReview": {
+    "observedAt": "2026-11-25",
+    "promotedCount": 3,
+    "remainingCandidates": 7,
+    "note": "CNN 원문 재검증 완료. Instagram 후보3개는 Imginn 직접 접근 및 정확한 ID 검색에서 새로운 날짜 단서가 없어 유지했다. 탭탭탭2개는 정확한 영상 ID와 2026 검색에서 날짜 단서가 없어 유지했다. 허랄리 후보3개 중1개만 날짜 범위 증거 확보."
+  }
+}

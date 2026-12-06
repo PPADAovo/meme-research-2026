@@ -1,0 +1,142 @@
+{
+  "researchedAt": "2026-11-25",
+  "computerUsePerformed": false,
+  "scope": "마지막 4개 빈 항목의 별칭·유래기사·원문 링크 재추적. 아래 후보는 2026 게시일과 대상 플랫폼 지표를 함께 입증하지 못해 합계에 추가하지 않음. 전수 집계 완료 아님.",
+  "posts": [],
+  "aggregates": [],
+  "attemptedRowIds": [
+    "old-75",
+    "old-79",
+    "old-148",
+    "old-89"
+  ],
+  "candidates": [
+    {
+      "rowId": "old-89",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reels/DaspnC7xCUC/",
+      "title": "글로시에 배경 트랜지션 릴스 (참고기사의 명칭)",
+      "author": "Glossier (기사상 표기)",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_context",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.instablank.com/meme/126",
+      "note": "2026-07-18 작성 밈사전 본문에서 중심 오브제 고정·배경 교체 포맷을 설명하며 이 개별 Instagram 릴스를 직접 연결. 해당 글은 2026년 7월 유행이라고 하지만 릴스 자체 업로드일은 명시하지 않음. 원문 웹 추출은 throttled/DisabledError, 정확 ID 색인 검색 무응답. 날짜와 수치 미확인이라 합계 제외.",
+      "metricsEligible": false
+    },
+    {
+      "rowId": "old-89",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=gB60w4TJ9LE",
+      "title": "제품 배경 전환을 만드는 캡컷 튜토리얼 (기사의 이미지 설명)",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_context",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.instablank.com/meme/126",
+      "note": "위 글의 YouTube 썸네일 ID에서 원문 주소 구성. 원문 게시일·수치·실제 영상 제목 모두 미검증. 원문 DisabledError 및 정확 ID 색인 무응답. 합계 제외.",
+      "metricsEligible": false
+    },
+    {
+      "rowId": "old-89",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=bdT7TJKWD_w",
+      "title": "제품 스왑 트랜지션 쇼츠 예시 (기사의 이미지 설명)",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_context",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.instablank.com/meme/126",
+      "note": "위 글의 YouTube 썸네일 ID에서 원문 주소 구성. 원문 게시일·수치·실제 영상 제목 모두 미검증. 원문 throttled 및 정확 ID 색인 무응답. 합계 제외.",
+      "metricsEligible": false
+    }
+  ],
+  "references": [
+    {
+      "rowId": "old-75",
+      "url": "https://gogumafarm.kr/rt%EB%A5%BC-%EB%B6%80%EB%A5%B4%EB%8A%94-%EC%9A%94%EC%A6%98-%ED%95%AB%ED%95%9C-%EC%97%91%EC%8A%A4-%EB%B0%88-3%EA%B0%80%EC%A7%80-%EC%95%8C%EB%A0%A4%EB%93%9C%EB%A6%BC/",
+      "title": "RT를 부르는 요즘 핫한 엑스 밈 3가지 알려드림",
+      "date": "2026-05-26",
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "X 타래 숨은 이미지 방식이라고 명시하며 렌시스·넷플릭스 애니메이션·도미노피자·레진코믹스 예시는 X로 연결됨. X의 수치를 대상 3플랫폼에 전용하지 않음."
+    },
+    {
+      "rowId": "old-79",
+      "url": "https://blog.hsad.co.kr/m/3751",
+      "title": "[월간 2026밈] 06월 편 - 백룸의 중심에서 거제 야호를 외치다",
+      "date": "2026-06-04",
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "관중석에서 경기장으로 난입해 선수와 함께 운동하는 AI 생성 포맷, 김가은 아나운서 인스타그램 게시 사례를 명시. 기사 해당 섹션은 이미지 캡처만 연결되며 개별 Instagram URL·게시일·지표를 제공하지 않음."
+    },
+    {
+      "rowId": "old-148",
+      "url": "https://dadumm.tistory.com/entry/%ED%91%B8%EB%B0%94%EC%98%A4-%EB%8F%8C%EC%95%84%EC%98%A4%EB%8A%94-%EC%A3%BC%ED%8C%8C%EC%88%98-%EB%B0%88-%EB%9C%BB-%EC%A3%BC%ED%8C%8C%EC%88%98%EC%A2%8C-%EC%9C%A0%EB%9E%98%EC%99%80-%EB%A7%90%ED%95%A8%EB%B6%80%EB%A1%9C%ED%95%98%EC%A7%80%EB%A7%88%EC%84%B8%EC%9A%94-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C",
+      "title": "푸바오 돌아오는 주파수 밈 뜻, 주파수좌 유래",
+      "date": null,
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "2026년 3월 유행 및 Instagram 댓글 이용자 hcvcccv의 답글에서 유래했다고 설명. 원본 게시물 URL·게시일·지표를 제시하지 않아 맥락 참고만 가능."
+    },
+    {
+      "rowId": "old-89",
+      "url": "https://www.instablank.com/meme/126",
+      "title": "배경 트랜지션 릴스",
+      "date": "2026-07-18",
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "2026년 7월 중순 유행, 중앙 제품/인물 고정과 배경 빠른 교체 형식을 설명. 웹페이지 조회232는 Instagram 조회가 아니므로 제외."
+    }
+  ],
+  "blockers": [
+    {
+      "rowId": "old-75",
+      "queries": [
+        "\"이모지를 터치하면\" site:instagram.com",
+        "\"touch emoji\" \"2026\" site:instagram.com/reel",
+        "\"이모지를\" \"터치하면\" 인스타"
+      ],
+      "reason": "정확한 포맷은 X에서 확인됨. 요청 대상 YouTube·Instagram·TikTok의 2026 개별 게시물 지표는 검색으로 확보하지 못함. Instagram DM 이모지 게임은 다른 기능이므로 제외."
+    },
+    {
+      "rowId": "old-79",
+      "queries": [
+        "\"김가은\" \"관중\" \"AI\" 인스타그램",
+        "\"김가은 아나운서\" \"AI\"",
+        "\"김가은\" \"난입\""
+      ],
+      "reason": "HSAD의 해당 AI 포맷 소개는 확인했으나 인스타그램 개별 원문 링크까지 연결되지 않음. 검색된 실제 경기 난입·동명이인 선수 기사는 주제 불일치로 제외."
+    },
+    {
+      "rowId": "old-148",
+      "queries": [
+        "\"푸바오 돌아오는 주파수\" site:youtube.com",
+        "\"푸바오\" \"주파수\" \"2026\" site:youtube.com",
+        "\"말 함부로 하지 마세요\" \"푸바오\" site:youtube.com",
+        "\"주파수좌\" 푸바오",
+        "\"hcvcccv\" instagram"
+      ],
+      "reason": "댓글 밈의 문구·이용자 별칭과 유행 연도만 확인. 원본 또는 관련 2026 개별 영상의 날짜·지표를 확보하지 못함. 일반 푸바오 영상은 의미 불일치로 제외."
+    },
+    {
+      "rowId": "old-89",
+      "queries": [
+        "\"배경 트랜지션\" \"2026\"",
+        "\"배경만\" \"릴스\" \"2026\"",
+        "\"background\" \"transition\" \"product\" \"2026\" site:youtube.com/watch",
+        "\"DaspnC7xCUC\"",
+        "\"gB60w4TJ9LE\"",
+        "\"bdT7TJKWD_w\""
+      ],
+      "reason": "포맷과 연결되는 Instagram1·YouTube2 원문 후보를 추적했으나 원문 날짜·수치가 웹에 나오지 않아 수치 승격하지 못함. 일반 배경 변신·스타일링 영상은 해당 고정 오브제 포맷 여부가 불명확해 제외."
+    }
+  ]
+}

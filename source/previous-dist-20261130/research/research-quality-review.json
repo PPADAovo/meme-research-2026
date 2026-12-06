@@ -1,0 +1,39 @@
+{
+  "posts": [
+    {
+      "rowId": "new-23",
+      "url": "https://www.youtube.com/watch?v=xwSImEGCNjc",
+      "title": "Why is everyone talking about \"low cortisol\"?",
+      "platform": "YouTube",
+      "date": "2026-02-23",
+      "views": 244247,
+      "likes": 13000,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=xwSImEGCNjc",
+      "note": "코르티솔 밈의 의미와 유래를 설명하는 관련 영상. 검색 색인 표시값이며 실시간 수치는 아님."
+    },
+    {
+      "rowId": "new-23",
+      "url": "https://www.youtube.com/watch?v=NsxbrDJxnkw",
+      "title": "Is Your Cortisol High or Low?",
+      "platform": "YouTube",
+      "date": "2026-02-24",
+      "views": 331657,
+      "likes": 14000,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=NsxbrDJxnkw",
+      "note": "코르티솔 밈의 의미와 유래를 설명하는 관련 영상. 검색 색인 표시값이며 실시간 수치는 아님."
+    }
+  ],
+  "excluded": [
+    {
+      "rowId": "new-23",
+      "title": "ASMR For Low Cortisol (and deep sleep) Fast Paced",
+      "reason": "일반 ASMR이며 해당 밈과의 직접 관련성이 확인되지 않아 합산에서 제외."
+    }
+  ]
+}

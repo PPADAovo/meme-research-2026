@@ -1,0 +1,353 @@
+{
+  "researchedAt": "2026-11-25",
+  "scope": "남은 12개 행의 원문 추적. 전수집계 완료가 아닌 확인된 4개 행 근거 보완.",
+  "computerUsePerformed": false,
+  "posts": [
+    {
+      "rowId": "old-84",
+      "url": "https://www.instagram.com/reel/DZ6d_UUzVFE/",
+      "title": "탭탭이 일상 상황극 (2026-06-23 새벽 게시)",
+      "titleBasis": "기사에서 설명한 게시물",
+      "author": "taptap.e",
+      "platform": "instagram",
+      "date": "2026-06-23",
+      "views": 200000,
+      "viewsRelation": "gt",
+      "likes": null,
+      "sourceType": "dated_secondary",
+      "observedAt": "2026-11-25",
+      "metricAsOf": "2026-06-23",
+      "sourcePublishedAt": "2026-06-24",
+      "evidenceUrl": "https://maily.so/trendaword/posts/92zek7wpzep",
+      "note": "2026-06-24 Trend A Word #569의 본문에서 6월23일 새벽 업로드와 20만 초과 조회를 명시하고 바로 아래에 이 원문 URL을 연결. 기사에 보고된 하한이며 조사일 실시간 수치 아님. 댓글 좋아요 3만은 별개 지표이므로 게시물 좋아요에 합하지 않음."
+    },
+    {
+      "rowId": "old-95",
+      "url": "https://www.youtube.com/watch?v=JFkKTJc1cCc",
+      "title": "Me at the same age as my parents: el trend de TikTok que te petará la risa",
+      "author": "Paduchele 89",
+      "platform": "youtube",
+      "date": "2026-08-12",
+      "views": 1193,
+      "likes": 10,
+      "sourceType": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.youtube.com/watch?v=JFkKTJc1cCc",
+      "note": "YouTube 원문 검색 색인에서 게시일과 조회1193·좋아요10 확인. 설명에 부모와 자신을 같은 나이로 비교하는 형식 및 Pitbull Hey Baby 배경음악 명시. 조사일 실시간 수치 아님."
+    },
+    {
+      "rowId": "old-144",
+      "url": "https://www.youtube.com/watch?v=dz6jzSTg7yc",
+      "title": "6월에 복각해서 유튜브 알고리즘에 나타나기로 함",
+      "author": "다루 (@daru.f)",
+      "platform": "youtube",
+      "date": "2026",
+      "datePrecision": "year",
+      "inferredYear": true,
+      "relativeDateProof": {
+        "sourceUrl": "https://dhesy.com/creators/UC_SLtadkulmDKbJOZc5Lmsg",
+        "asOf": "2026-11-14",
+        "relativeLabel": "9개월 전",
+        "inferredYear": 2026,
+        "conservativeRangeStart": "2026-01-01",
+        "conservativeRangeEnd": "2026-03-31",
+        "note": "11월14일 페이지의 9개월 전이라는 상대표시는 반올림 여부를 고려해도 2026년 안에 들어감. 정확한 월일은 단정하지 않음. 채널 개설 2025-12-23도 교차 단서."
+      },
+      "views": null,
+      "reportedRoundedViews": 15000,
+      "reportedRoundedViewsText": "1.5만",
+      "likes": 341,
+      "sourceType": "dated_secondary",
+      "collectionMethod": "search_index",
+      "observedAt": "2026-11-25",
+      "metricAsOf": "2026-11-14",
+      "evidenceUrl": "https://dhesy.com/creators/UC_SLtadkulmDKbJOZc5Lmsg",
+      "note": "데시의 2026-11-14 검색 색인 스냅샷에서 제목·상대게시일·좋아요341 확인. 현재 직접 연 페이지의 해당 제목 링크에서 원문ID확인. 정확ID YouTube 검색은 결과 없음. 조회1.5만은 반올림표기여서 정확합계 필드 views는 null로 보존."
+    },
+    {
+      "rowId": "old-8",
+      "url": "https://www.youtube.com/watch?v=m2X24vQLGqQ",
+      "title": "[ENG] 두딱강? 오늘부터 우린 이걸 안쫀쿠라고 부르기로 했어요🍪 100만 기념 Q&A 골드 버튼 언박싱 | 안성재거덩요👨‍🍳",
+      "author": "셰프 안성재 Chef Sung Anh",
+      "platform": "youtube",
+      "date": "2026-03-04",
+      "views": 766725,
+      "likes": 12024,
+      "sourceType": "dated_secondary",
+      "collectionMethod": "web_page",
+      "observedAt": "2026-11-25",
+      "metricAsOf": "2026-11-25T01:25:00+09:00",
+      "evidenceUrl": "https://ondam.net/ranking/channel/972",
+      "relevanceEvidenceUrl": "https://www.sportsworldi.com/newsView/20260305518134",
+      "note": "담온 개별 영상 목록에서 원문URL·2026-03-04게시·조회766725·좋아요12024·수집시각 확인. 담온이 '공식 API 수집'이라고 표기했으나 본 조사는 담온 페이지를 읽은 것으로 dated_secondary 분류. 2026-03-05 스포츠월드 보도에서 이 영상 중 옷 바꾸기 합성 밈을 안성재가 직접 보고 백설공주 변형에 반응한 내용을 확인."
+    }
+  ],
+  "candidates": [
+    {
+      "rowId": "old-84",
+      "url": "https://www.instagram.com/reel/DZ66KgCsMAz/",
+      "title": "POV : 미혼청년이 1박2일간 함께 한다면?",
+      "platform": "instagram",
+      "date": "2026-06-23",
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_context",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://maily.so/trendaword/posts/92zek7wpzep",
+      "note": "세종청년정책 공식 계정 오마주. 온밈의 원문링크가 날짜6/23으로 연결됨. 기사도 같은URL 소개. 수치 없음.",
+      "promoted": false,
+      "author": "sj.youthpolicy",
+      "dateEvidenceUrl": "https://www.onmeme.com/taptap-i"
+    },
+    {
+      "rowId": "old-84",
+      "url": "https://www.instagram.com/reel/DXgzim8CIZi/",
+      "title": "작은 손 막대로 사무실 물건 두드리기",
+      "platform": "instagram",
+      "date": "2026-04-24",
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_context",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://maily.so/trendaword/posts/92zek7wpzep",
+      "note": "해외 원형 mr.tiny.hand. 날짜는 온밈 기록에서 확인되어 원문 검증 전 후보로 보존.",
+      "promoted": false,
+      "author": "mr.tiny.hand",
+      "dateEvidenceUrl": "https://www.onmeme.com/taptap-i"
+    },
+    {
+      "rowId": "old-84",
+      "url": "https://www.instagram.com/reel/DZmu64DoHZ_/",
+      "title": "탭탭이 상황극",
+      "platform": "instagram",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_context",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://maily.so/trendaword/posts/92zek7wpzep",
+      "note": "2026-06-24 기사에서 국내 @taptap.e의 6월 신생 계정 영상으로 소개. 정확게시일/수치 미확보.",
+      "promoted": false,
+      "author": "taptap.e",
+      "likelyYear": 2026
+    },
+    {
+      "rowId": "old-84",
+      "url": "https://www.instagram.com/reel/DZunRthopsh/",
+      "title": "탭탭이 상황극",
+      "platform": "instagram",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_context",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://maily.so/trendaword/posts/92zek7wpzep",
+      "note": "2026-06-24 기사에서 포맷설명과 원문URL 연결. 개별 영상의 정확게시일/수치 미확보.",
+      "promoted": false,
+      "author": "taptap.e",
+      "likelyYear": 2026
+    },
+    {
+      "rowId": "old-84",
+      "url": "https://www.instagram.com/reels/DXgGd3gD8DQ/",
+      "title": "탭탭이 패러디",
+      "platform": "instagram",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_context",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://maily.so/trendaword/posts/92zek7wpzep",
+      "note": "기사에서 이 영상 조회160만 초과를 보고하지만 정확한 게시일이 입증되지 않아 후보로만 남김.",
+      "promoted": false,
+      "author": "not_y.shirt",
+      "reportedViews": 1600000,
+      "viewsRelation": "gt"
+    },
+    {
+      "rowId": "old-84",
+      "url": "https://www.instagram.com/reel/DZpdsglTFW2/",
+      "title": "색깔 지시봉 패러디",
+      "platform": "instagram",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_context",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://maily.so/trendaword/posts/92zek7wpzep",
+      "note": "2026-06-24 기사 원문연결, 정확게시일/수치 미확보.",
+      "promoted": false,
+      "author": "sj03120312"
+    },
+    {
+      "rowId": "new-16",
+      "url": "https://www.tiktok.com/@davide.dalmonte_/video/7687715440209956128",
+      "title": "화장실 고음 저음 듀엣",
+      "platform": "tiktok",
+      "date": "2026-09-20",
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_context",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://shorti.kr/v/tiktok_7687715440209956128",
+      "note": "쇼티가 화장실 거울 앞 2인 듀엣으로 검색 색인 설명했으며 원문링크를 제공. 최신 본문은 화장실 라이브고음커버로 설명하므로 사용자의 '거울 듀엣' 밈과 동일성 불명확. 자동합산 금지.",
+      "promoted": false,
+      "author": "davide.dalmonte_",
+      "scopeReviewRequired": true,
+      "reportedRoundedViews": 2800000,
+      "reportedMetricAsOf": "2026-11-24"
+    },
+    {
+      "rowId": "old-70",
+      "url": "https://www.youtube.com/watch?v=TNDpZXvld1E",
+      "title": "그림자 실루엣 정체 맞추기",
+      "platform": "youtube",
+      "date": null,
+      "views": null,
+      "likes": null,
+      "sourceType": "secondary_context",
+      "observedAt": "2026-11-25",
+      "metricAsOf": null,
+      "evidenceUrl": "https://www.instablank.com/meme/103",
+      "note": "피규어 그림자 설명 페이지 관련영상 썸네일 URL에서 ID 추출. 요청한 조명·피규어 밈과 실제 내용 동일성/게시연도 미검증.",
+      "promoted": false,
+      "scopeReviewRequired": true
+    }
+  ],
+  "attemptedRowIds": [
+    "old-144",
+    "old-8",
+    "old-65",
+    "old-70",
+    "old-73",
+    "old-75",
+    "old-79",
+    "old-148",
+    "old-84",
+    "old-89",
+    "old-95",
+    "new-16"
+  ],
+  "blockers": [
+    {
+      "rowId": "old-65",
+      "reason": "HSAD 5월기사 색로그 설명/승헌쓰 계정까지 확인. 기사에 개별 게시물링크가 없고 정확색로그 검색도 원문을 반환하지 않음. 일반셋로그는 구별해 제외.",
+      "evidenceUrl": "https://hsad.tistory.com/m/3736"
+    },
+    {
+      "rowId": "old-70",
+      "reason": "원형은 ARuFA의 X 생일 실루엣 사진. 요청3개플랫폼 개별재게시 링크는 확보되지 않음. 관련영상후보는 동일성 확인 전 보류.",
+      "evidenceUrl": "https://www.instablank.com/meme/103"
+    },
+    {
+      "rowId": "old-73",
+      "reason": "위픽 원기사까지 추적했으나 Instagram 게시물URL 대신 계정/캡처이미지만 제공. @7elevenkorea, @miraebook, @minumsa_tv, @raccoon_cheeze_, @omuk.official 사례는 식별되나 개별링크·게시일·수치 미확보.",
+      "evidenceUrl": "https://letter.wepick.kr/post/24986"
+    },
+    {
+      "rowId": "old-75",
+      "reason": "유래 및 브랜드 활용 사례가 X의 타래를 누르는 구조. 요청 플랫폼의 개별관련게시물을 찾지 못함. X 지표를 대신 합산하지 않음.",
+      "evidenceUrl": "https://gogumafarm.kr/rt%EB%A5%BC-%EB%B6%80%EB%A5%B4%EB%8A%94-%EC%9A%94%EC%A6%98-%ED%95%AB%ED%95%9C-%EC%97%91%EC%8A%A4-%EB%B0%88-3%EA%B0%80%EC%A7%80-%EC%95%8C%EB%A0%A4%EB%93%9C%EB%A6%BC/"
+    },
+    {
+      "rowId": "old-79",
+      "reason": "2026-06-04 HSAD에서 관중석→경기장 난입 AI밈을 김가은 아나운서 Instagram 영상으로 특정. 원문URL은 없으며 캡처이미지가410만료여서 핸들/ID 식별 불가. 단순AI관중사진 및 실제난입 보도는 제외.",
+      "evidenceUrl": "https://blog.hsad.co.kr/m/3751"
+    },
+    {
+      "rowId": "old-148",
+      "reason": "주파수좌 hcvcccv의 Instagram 댓글 유래는 확인하나 대상 원문게시물 URL을 찾지 못함. 다른 일반푸바오 영상을 대신 넣지 않음.",
+      "evidenceUrl": "https://www.namu.moe/w/%ED%91%B8%EB%B0%94%EC%98%A4%20%EB%8F%8C%EC%95%84%EC%98%A4%EB%8A%94%20%EC%A3%BC%ED%8C%8C%EC%88%98"
+    },
+    {
+      "rowId": "old-89",
+      "reason": "고정오브제의 배경만바꾸는 포맷의 대상원문 미확보. 의상과인물까지바뀌는 일반변신영상은 해당밈으로 단정하지 않음."
+    },
+    {
+      "rowId": "new-16",
+      "reason": "거울앞듀엣 유사후보1개를 확보했으나 정확한 밈 동일성이 입증되지 않아 posts로 승격하지 않음."
+    }
+  ],
+  "results": [
+    {
+      "rowId": "old-144",
+      "posts": 1,
+      "candidates": 0,
+      "status": "2026 게시 범위 및 수치 근거 확보"
+    },
+    {
+      "rowId": "old-8",
+      "posts": 1,
+      "candidates": 0,
+      "status": "2026 게시 범위 및 수치 근거 확보"
+    },
+    {
+      "rowId": "old-65",
+      "posts": 0,
+      "candidates": 0,
+      "status": "추가 확인 필요"
+    },
+    {
+      "rowId": "old-70",
+      "posts": 0,
+      "candidates": 1,
+      "status": "추가 확인 필요"
+    },
+    {
+      "rowId": "old-73",
+      "posts": 0,
+      "candidates": 0,
+      "status": "추가 확인 필요"
+    },
+    {
+      "rowId": "old-75",
+      "posts": 0,
+      "candidates": 0,
+      "status": "추가 확인 필요"
+    },
+    {
+      "rowId": "old-79",
+      "posts": 0,
+      "candidates": 0,
+      "status": "추가 확인 필요"
+    },
+    {
+      "rowId": "old-148",
+      "posts": 0,
+      "candidates": 0,
+      "status": "추가 확인 필요"
+    },
+    {
+      "rowId": "old-84",
+      "posts": 1,
+      "candidates": 6,
+      "status": "2026 게시 범위 및 수치 근거 확보"
+    },
+    {
+      "rowId": "old-89",
+      "posts": 0,
+      "candidates": 0,
+      "status": "추가 확인 필요"
+    },
+    {
+      "rowId": "old-95",
+      "posts": 1,
+      "candidates": 0,
+      "status": "2026 게시 범위 및 수치 근거 확보"
+    },
+    {
+      "rowId": "new-16",
+      "posts": 0,
+      "candidates": 1,
+      "status": "추가 확인 필요"
+    }
+  ]
+}

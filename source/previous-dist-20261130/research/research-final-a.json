@@ -1,0 +1,104 @@
+{
+  "observedAt": "2026-11-25",
+  "posts": [],
+  "attemptedRowIds": ["old-48", "old-65", "old-70", "old-73"],
+  "method": "공개 웹 원문·기사·검색 색인만 사용. 브라우저 UI와 로그인 세션은 사용하지 않음. 기사 작성 연도만으로 인용된 Instagram·TikTok·YouTube의 업로드 연도를 추정하지 않음.",
+  "references": [
+    {
+      "rowId": "old-48",
+      "url": "https://gogumafarm.kr/요즘-유행하는-밈-알-수-있도록-기도해-드릴게요-2026년-3/",
+      "title": "2026년 3월 최신 밈 모음 — 다음 이야기가 궁금하다면 냐냐냥",
+      "date": "2026-03-30",
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "원고는 2023년 커뮤니티 대화가 2026년 재확산됐다고 설명한다. 엠카운트다운의 앳하트 무대 예고 사례 링크는 X이며 요청한 세 플랫폼에 해당하지 않는다. 기사와 X 수치를 영상 통계에 전용하지 않음."
+    },
+    {
+      "rowId": "old-65",
+      "url": "https://hsad.tistory.com/m/3736",
+      "title": "[월간 2026밈] 05월 편 — 색로그 설명",
+      "date": "2026-05-04",
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "직접 연 원문 상단은 2026-05-04 15:21. 이전 reference의 5월11일은 정정 대상. 시간마다 빨주노초파남보를 촬영하는 변형 설명과 캡처만 있으며, 승헌쓰 @feellikefeel1 표시는 앞의 일반 셋로그 캡처 출처라 색로그 개별 게시물로 자동 연결할 수 없음."
+    },
+    {
+      "rowId": "old-65",
+      "url": "https://www.asiae.co.kr/en/article/2026050408581518039",
+      "title": "2-second raw daily life — Color Setlog",
+      "date": "2026-05-04",
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "이재인 학생의 시간대별 색 맞추기 경험을 소개하지만 셋로그 앱 내부 영상으로, 요청한 세 플랫폼 개별 게시물 주소를 제공하지 않는다. 앱 다운로드 수를 게시물 수로 사용하지 않음."
+    },
+    {
+      "rowId": "old-65",
+      "url": "https://www.koreajoongangdaily.com/korea/social-media-app-setlog-gives-young-koreans-a-real-time-unvarnished-glimpse-at-their-friends-lives/12525462",
+      "title": "Setlog rainbow challenge 소개",
+      "date": "2026-05-07",
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "Rainbow challenge라는 영어 별칭과 색 맞추기 캡처를 확인했으나 플랫폼별 개별 게시물 날짜·URL이 없는 맥락 자료."
+    },
+    {
+      "rowId": "old-70",
+      "url": "https://www.instablank.com/meme/103",
+      "title": "피규어 그림자 밈, 무엇일까?",
+      "date": "2026-06-29",
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "ARuFa의 생일 실바니안 피규어 그림자 사진을 유래로 지목한다. 관련 영상 썸네일은 TNDpZXvld1E이나 그 영상이 동일 밈인지와 2026 업로드인지 입증되지 않음. 일반 그림자 맞히기와 구별 필요."
+    },
+    {
+      "rowId": "old-70",
+      "url": "https://www.toy-people.com/jp/?p=109393",
+      "title": "ARuFa 생일 실바니안 그림자 사진 소개",
+      "date": "2026-04-21",
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "일본어 원고에서 실바니안 그림자 생일 사진의 정확한 소재를 확인했다. 다만 원작은 X 게시물이며 기사·X 조회·추천 수는 세 플랫폼 집계 범위 밖이다."
+    },
+    {
+      "rowId": "old-73",
+      "url": "https://letter.wepick.kr/post/24986",
+      "title": "과자 사진 꾸미기 활용법 궁금한 사람들 당장 클릭하세요",
+      "date": "2026-05-03",
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "원문 화면은 5월3일, 재게시 원고는 5월7일 뉴스레터라고 표시한다. 이는 기사 날짜 차이이며 Instagram 업로드일이 아니다. @7elevenkorea, @mcdonalds.ehmann, @minumsa_tv, @miraebook, @raccoon_cheeze_, @omuk.official의 캡처·계정명은 있으나 개별 게시물 URL이 없다."
+    },
+    {
+      "rowId": "old-73",
+      "url": "https://www.openads.co.kr/content/contentDetail?contsId=19497",
+      "title": "과자 사진 꾸미기 — 브랜드 사례 전체 재게시",
+      "date": "2026-05-19",
+      "sourceType": "secondary_context",
+      "metricsEligible": false,
+      "note": "전체 원고의 네이버페이 @naverpay_official 사례까지 확인. 본문 이미지 링크는 캡처 파일이며 게시물 permalink가 아니다. 유일한 관련 개별 Instagram 링크는 다음 유행으로 별도 소개한 버거킹 치즈스틱 샷이라 과자 사꾸에 합산하지 않음."
+    }
+  ],
+  "candidates": [
+    {"rowId":"old-48","url":"https://www.youtube.com/watch?v=DqB-W9OvFHQ","title":"이 흡입력 비밀 궁금하면 냐냐냥 입력ㅋㅋ 진짜 참 좋🤙다👍ㅣ노피미니후드","platform":"YouTube","date":null,"views":null,"likes":null,"aggregationEligible":false,"reason":"개별 ID 색인 검색 결과 없음. 원문 직접 열기 DisabledError. 2026 업로드 증거 없음."},
+    {"rowId":"old-48","url":"https://www.youtube.com/watch?v=MaDvwgesfoM","title":"이 청소력 비밀 궁금하면 냐냐냥 입력ㅋㅋ 진짜 참 좋🤙다👍ㅣ스팀하나로","platform":"YouTube","date":null,"views":null,"likes":null,"aggregationEligible":false,"reason":"개별 ID 색인 검색 결과 없음. 원문 직접 열기 DisabledError. 2026 업로드 증거 없음."},
+    {"rowId":"old-48","url":"https://www.youtube.com/watch?v=h9nj0MqryzI","title":"이 흡입력 비밀 궁금하면 냐냐냥 입력ㅋㅋ 진짜 참 좋🤙다👍ㅣ노피미니후드","platform":"YouTube","date":null,"views":null,"likes":null,"aggregationEligible":false,"reason":"원문 직접 열기 DisabledError. 2026 업로드 증거 없음."},
+    {"rowId":"old-48","url":"https://www.youtube.com/watch?v=ngOBETAZkIk","title":"이 한 놈의 비밀 궁금하면 냐냐냥 입력ㅋㅋ 진짜 참 좋🤙다👍ㅣ아쿠아넥스트","platform":"YouTube","date":null,"views":null,"likes":null,"aggregationEligible":false,"reason":"개별 ID 색인 검색 결과 없음. 원문 직접 열기 DisabledError. 2026 업로드 증거 없음."},
+    {"rowId":"old-70","url":"https://www.youtube.com/watch?v=TNDpZXvld1E","title":"그림자 실루엣 정체 맞추기","titleType":"secondary_caption","platform":"YouTube","date":null,"views":null,"likes":null,"aggregationEligible":false,"evidenceUrl":"https://www.instablank.com/meme/103","reason":"밈 사전이 사용한 썸네일 주소에서 영상ID를 확인했으나 2026 업로드 날짜와 피규어 인증샷 밈 관련성이 입증되지 않음."},
+    {"rowId":"old-73","url":"https://www.youtube.com/watch?v=M8ELPFKVv80","title":"과자를 먹지 않고 글자로 쓴다? 과자 사꾸 유행 이유 #Shorts","platform":"YouTube","date":null,"views":null,"likes":null,"aggregationEligible":false,"reason":"기존 후보 원문 주소를 보존. 공개 웹 조사에서 2026 업로드·지표 증거 미확보."}
+  ],
+  "attempts": [
+    {"rowId":"old-48","kind":"original_url_followup","targets":["DqB-W9OvFHQ","MaDvwgesfoM","h9nj0MqryzI","ngOBETAZkIk"],"result":"4개 원문 직접 열기 모두 DisabledError. ID 검색 결과 없음."},
+    {"rowId":"old-48","kind":"brand_followup","queries":["앳하트 냐냐냥","냐냐냥 MnetMcountdown 2026"],"result":"고구마팜의 X 무대 예고 사례만 확인; Instagram·TikTok·YouTube의 같은 게시물 링크 없음."},
+    {"rowId":"old-65","kind":"source_link_followup","targets":["https://hsad.tistory.com/m/3736","https://hsad.tistory.com/3736"],"result":"색로그 설명/캡처 확인, 직접 게시물 링크 없음. 기사 작성일 5월4일 확인."},
+    {"rowId":"old-65","kind":"alias_multilingual","queries":["색로그 feellikefeel1","컬러로그 셋로그 instagram.com","colorlog setlog youtube.com","color setlog"],"result":"색 맞추기 동일 형식은 기사·오늘의집·Lemon8에서 확인되나 요청한 세 플랫폼의 개별 게시일 증거 없음. 동명 감정일기 앱·사진색감 블로그 제외."},
+    {"rowId":"old-70","kind":"original_creator_multilingual","queries":["ARuFa フィギュア 影 誕生日","ARuFa 生贄の儀式 instagram","シルバニア シルエット youtube"],"result":"2026-04-21 일본어 유래 기사 및 X 원작을 식별. 세 플랫폼에 게시한 날짜가 확인되는 파생작 미확보."},
+    {"rowId":"old-70","kind":"thumbnail_followup","targets":["https://www.instablank.com/files/meme/yt/TNDpZXvld1E.jpg"],"result":"썸네일 파일명으로 ID만 확보, 게시일과 정확한 내용 미입증."},
+    {"rowId":"old-73","kind":"syndicated_source_followup","targets":["https://www.i-boss.co.kr/ab-74668-5705","https://letter.wepick.kr/post/24986","https://www.openads.co.kr/content/contentDetail?contsId=19497","https://eopla.net/magazines/42481"],"result":"동일 원고 재게시를 원문과 대조. 기사 조회수·캡처 파일·브랜드 계정명은 개별 Instagram 통계로 해석하지 않음."},
+    {"rowId":"old-73","kind":"brand_search","queries":["7elevenkorea 과자로","miraebook 과자","과자 사꾸 네이버페이","과자 문장 만들기 세븐일레븐"],"result":"브랜드 활용 사례의 존재는 기사에서 확인되지만 개별 permalink와 업로드 연도는 연결하지 못함."}
+  ],
+  "blockers": [
+    {"rowId":"old-48","reason":"유래 자료는 X이고 관련 YouTube 광고 후보는 날짜를 읽을 공개 자료가 없음. 게시물 수를 0으로 단정하지 않으며 합산 대상에 추가하지 않음."},
+    {"rowId":"old-65","reason":"셋로그 내부 색 찾기 영상의 존재와 2026 유행은 입증되지만 YouTube·Instagram·TikTok 재게시의 원문 주소·2026 업로드 날짜가 없음."},
+    {"rowId":"old-70","reason":"원작 X 및 기사 수치를 대상 플랫폼에 전용할 수 없음. 추천 영상은 동일 밈과 게시연도 모두 미입증."},
+    {"rowId":"old-73","reason":"브랜드별 캡처는 식별했으나 개별 Instagram 주소와 업로드연도가 없다. 기사 날짜를 게시일로 대체하지 않음."}
+  ]
+}
