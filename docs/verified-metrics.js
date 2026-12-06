@@ -22,6 +22,14 @@ for (const m of VERIFIED_METRICS) {
 
 for (const m of VERIFIED_METRICS) { m.socialResearchNote += {"45":" 자막 확인: hot_plog_의 한정선 문구, parktamhee의 한정선 TOP3. 일반 배경음악 사용을 한정선 밈 음원으로 단정하지 않음.","46":" 음원 연결 확인: 파자마 파티 노래 릴스와 Sliverk 치이카와 음원 사용 틱톡. 후자는 제목·태그에 치이카와가 없는 리노 편집 영상. 청취 검증 아님.","47":" zero__zoo 음원은 릴스 2개로 재확인했으나 추가 후보는 8월. 분류창고 음원은 릴스 1개, 원본 11월. 게임 화면·연결 음원을 확인했으며 청취 검증 아님."}[m.rank]; }
 
+// 유행 시기 (2026-12-07 조사). 화면의 '유행 시기' 표시에 쓰입니다.
+const VERIFIED_MONTHS = {
+  45:{month:'9~10월',monthNote:'2026-12-07 조사 · GS25 요거트 찹쌀떡 9월 3일 출시, 9월 백화점 대기 줄 보도 기준. 12월은 웨이팅 감소 게시물 다수'},
+  46:{month:'10월',monthNote:'2026-12-07 조사 · 극장판 9월 30일 개봉. 유튜브·인스타그램 수집분 모두 10월이 최다(범위 9~11월)'},
+  47:{month:'7월',monthNote:'2026-12-07 조사 · 근거 약함. 신작 리듬 천국 미라클 스타즈 7월 2일 발매 기준이며 등록 목록은 5월 1개·12월 2개뿐'}
+};
+for (const m of VERIFIED_METRICS) Object.assign(m, VERIFIED_MONTHS[m.rank] || {});
+
 function renderVerifiedMetrics(m,platform='all') {
   const number=n=>n==null?'미확인':n.toLocaleString('ko-KR');
   const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
