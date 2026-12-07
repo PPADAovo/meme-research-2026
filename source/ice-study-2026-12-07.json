@@ -17,8 +17,9 @@
   "얼공"
  ],
  "month": "5~8월",
- "monthNote": "2026-12-07 조사 · 틱톡 수집분은 5월이 최다, 유튜브 쇼츠는 6~8월에 몰림. 해외 틱톡은 2024년부터 있었고 11월 말 쇼츠(조회수 160만·93만·70만)로 다시 확산",
+ "monthNote": "2026-12-07 조사 · 2026년 게시물 기준 틱톡은 5월이 최다, 유튜브 쇼츠는 6~8월에 몰림. 11월 말 쇼츠(조회수 160만·93만·70만)로 다시 확산. 해외 틱톡에는 2024년 게시물도 있으나 목록에서 제외",
  "excluded": {
+  "2026년 이전 게시": 16,
   "영어 표기만": 90,
   "아이스크림 변형": 3,
   "틱톡 본문 미확인": 75,
@@ -52,16 +53,21 @@
  "stats": {
   "youtube": {
    "collected": 363,
-   "registered": 55
+   "registered": 48
   },
   "tiktok": {
    "collected": 404,
-   "registered": 41,
+   "registered": 32,
    "englishOnly": 85,
-   "descUnknown": 75
+   "descUnknown": 75,
+   "likesChecked": 24
+  },
+  "before2026": {
+   "youtube": 7,
+   "tiktok": 9
   }
  },
- "note": "2026-12-07 수집: 유튜브 검색 11개(얼음 녹을 때까지 공부·얼음 녹을때까지 공부하기·얼음 공부법·#얼음공부법·얼음공부·얼음 다 녹을 때까지 공부·얼음 녹을 때까지 챌린지·얼음이 다 공부할 때까지 녹기·#얼음녹을때까지공부 등) 결과 363개 중 제목이 일치하는 55개, 틱톡 해시태그 페이지 6개(#얼음공부법·#얼음공부·#얼음녹을때까지공부·#얼음녹을때까지·#얼음공부챌린지·#얼음녹을때까지공부하기) 결과 404개 중 본문에 관련 문구·태그가 보이는 41개를 등록. '얼음이 다 공부할 때까지 녹기'처럼 말을 뒤집은 변형, 책 쓰기·강의안·일하기 등 대상만 바꾼 변형도 포함. 영어만 쓴 게시물, 아이스크림 변형, 과학 상식·음악 플레이리스트처럼 다른 뜻으로 쓴 게시물은 제외. 유튜브 게시일은 검색 화면의 상대 표기를 월 단위로 환산(앞뒤 한 달 오차 가능, 1년 이상은 연도만), 조회수는 반올림 표시값이며 좋아요는 미확인. 틱톡 게시일은 영상 ID의 시각값(KST)이고 조회수·좋아요는 태그 페이지에 표시되지 않아 미확인. 인스타그램은 로그인 화면 때문에 이번에 수집하지 못함. 틱톡 설명은 표시된 본문 앞부분이며 긴 해시태그 나열은 일부 생략.",
+ "note": "2026-12-07 수집·2026년 게시물만 등록: 유튜브 검색 10개(얼음 녹을 때까지 공부·얼음 녹을때까지 공부하기·얼음 공부법·#얼음공부법·얼음공부·얼음 다 녹을 때까지 공부·얼음 녹을 때까지 챌린지·얼음이 다 공부할 때까지 녹기·#얼음녹을때까지공부 등) 결과 363개 중 제목이 일치하는 2026년 게시물 48개, 틱톡 해시태그 페이지 6개(#얼음공부법·#얼음공부·#얼음녹을때까지공부·#얼음녹을때까지·#얼음공부챌린지·#얼음녹을때까지공부하기) 결과 404개 중 본문에 관련 문구·태그가 보이는 2026년 게시물 32개를 등록. '얼음이 다 공부할 때까지 녹기'처럼 말을 뒤집은 변형, 책 쓰기·강의안·일하기 등 대상만 바꾼 변형도 포함. 2026년 이전 게시물(유튜브 7·틱톡 9), 영어만 쓴 게시물, 아이스크림 변형, 과학 상식·음악 플레이리스트처럼 다른 뜻으로 쓴 게시물은 제외. 유튜브 게시일은 검색 화면의 상대 표기를 월 단위로 환산(앞뒤 한 달 오차 가능), 조회수는 반올림 표시값이며 좋아요는 미확인. 틱톡 게시일은 영상 ID의 시각값(KST), 좋아요는 원문 페이지에서 24개 확인(나머지는 접속 제한으로 미확인), 조회수는 원문에 표시되지 않아 미확인. 인스타그램은 로그인 화면 때문에 수집하지 못함. 틱톡 설명은 표시된 본문 앞부분이며 긴 해시태그 나열은 일부 생략.",
  "posts": [
   {
    "platform": "YouTube",
@@ -83,27 +89,6 @@
    "source": "https://www.youtube.com/watch?v=wscP6Q1rdaA",
    "rank": 49,
    "datePrecision": "month"
-  },
-  {
-   "platform": "YouTube",
-   "id": "wpf-Mt8BmoE",
-   "kind": "영상",
-   "title": "얼음 녹을때까지 공부 1시간35분;;",
-   "author": "후라이가 되고싶은 계란",
-   "date": "2025",
-   "views": 169,
-   "likes": null,
-   "url": "https://www.youtube.com/watch?v=wpf-Mt8BmoE",
-   "via": [
-    "2026-12-07 유튜브 검색 화면",
-    "게시일: 검색 화면 '1년 전' 환산 (연 단위 추정)",
-    "조회수: 반올림 표시값"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.youtube.com/watch?v=wpf-Mt8BmoE",
-   "rank": 49,
-   "datePrecision": "year"
   },
   {
    "platform": "YouTube",
@@ -359,48 +344,6 @@
   },
   {
    "platform": "YouTube",
-   "id": "B-9uBGdr-BM",
-   "kind": "쇼츠",
-   "title": "얼음 녹을때까지 공부하기!/study with me 🫶/2024.12.2",
-   "author": "",
-   "date": "2024",
-   "views": 301,
-   "likes": null,
-   "url": "https://www.youtube.com/shorts/B-9uBGdr-BM",
-   "via": [
-    "2026-12-07 유튜브 검색 화면",
-    "게시일: 검색 화면 '2년 전' 환산 (연 단위 추정)",
-    "조회수: 반올림 표시값"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.youtube.com/shorts/B-9uBGdr-BM",
-   "rank": 49,
-   "datePrecision": "year"
-  },
-  {
-   "platform": "YouTube",
-   "id": "DgdDjAlj0lc",
-   "kind": "쇼츠",
-   "title": "스터디 윗미~ 얼음공부법 같이해요🧊📚✏️ #중간고사 #기말고사 #시험 #공부 #공부자극 #공부법",
-   "author": "",
-   "date": "2025",
-   "views": 9800,
-   "likes": null,
-   "url": "https://www.youtube.com/shorts/DgdDjAlj0lc",
-   "via": [
-    "2026-12-07 유튜브 검색 화면",
-    "게시일: 검색 화면 '1년 전' 환산 (연 단위 추정)",
-    "조회수: 반올림 표시값"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.youtube.com/shorts/DgdDjAlj0lc",
-   "rank": 49,
-   "datePrecision": "year"
-  },
-  {
-   "platform": "YouTube",
    "id": "TRAFKMgK2f8",
    "kind": "쇼츠",
    "title": "얼음 녹을 때까지 공부✨️ with 얼음꽃🩵 꽃 휘낭시에",
@@ -566,27 +509,6 @@
    "source": "https://www.youtube.com/shorts/SP4oS68TYNs",
    "rank": 49,
    "datePrecision": "month"
-  },
-  {
-   "platform": "YouTube",
-   "id": "WVno4qBpYn8",
-   "kind": "쇼츠",
-   "title": "얼음이 녹을때까지 공부.",
-   "author": "",
-   "date": "2023",
-   "views": 86000,
-   "likes": null,
-   "url": "https://www.youtube.com/shorts/WVno4qBpYn8",
-   "via": [
-    "2026-12-07 유튜브 검색 화면",
-    "게시일: 검색 화면 '3년 전' 환산 (연 단위 추정)",
-    "조회수: 반올림 표시값"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.youtube.com/shorts/WVno4qBpYn8",
-   "rank": 49,
-   "datePrecision": "year"
   },
   {
    "platform": "YouTube",
@@ -842,27 +764,6 @@
   },
   {
    "platform": "YouTube",
-   "id": "bcXwjxUAwS0",
-   "kind": "쇼츠",
-   "title": "얼음녹을때까지 공부!🥃#관리자님추천뜨게해주세요 #알고리즘 #알고리즘떠라",
-   "author": "",
-   "date": "2024",
-   "views": 826,
-   "likes": null,
-   "url": "https://www.youtube.com/shorts/bcXwjxUAwS0",
-   "via": [
-    "2026-12-07 유튜브 검색 화면",
-    "게시일: 검색 화면 '2년 전' 환산 (연 단위 추정)",
-    "조회수: 반올림 표시값"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.youtube.com/shorts/bcXwjxUAwS0",
-   "rank": 49,
-   "datePrecision": "year"
-  },
-  {
-   "platform": "YouTube",
    "id": "EK_q2uSugHw",
    "kind": "쇼츠",
    "title": "얼음이 다 공부할때까지 녹기",
@@ -1010,27 +911,6 @@
   },
   {
    "platform": "YouTube",
-   "id": "D00W4UF32-I",
-   "kind": "쇼츠",
-   "title": "얼음 공부법 해보기..ㅋㅋ 🧊📖✍️ #스터디 #공부 #얼음 #추천추천추천추천",
-   "author": "",
-   "date": "2025",
-   "views": 666,
-   "likes": null,
-   "url": "https://www.youtube.com/shorts/D00W4UF32-I",
-   "via": [
-    "2026-12-07 유튜브 검색 화면",
-    "게시일: 검색 화면 '1년 전' 환산 (연 단위 추정)",
-    "조회수: 반올림 표시값"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.youtube.com/shorts/D00W4UF32-I",
-   "rank": 49,
-   "datePrecision": "year"
-  },
-  {
-   "platform": "YouTube",
    "id": "8GA9Qq2vfFE",
    "kind": "쇼츠",
    "title": "공부 타이머가 얼음이라고요? 🧊 #공부자극 #공부습관",
@@ -1049,27 +929,6 @@
    "source": "https://www.youtube.com/shorts/8GA9Qq2vfFE",
    "rank": 49,
    "datePrecision": "month"
-  },
-  {
-   "platform": "YouTube",
-   "id": "jJB0SLDCRWA",
-   "kind": "쇼츠",
-   "title": "얼음 공부법🧊✨️ #09 #공부 #스터디윗미 #올클",
-   "author": "",
-   "date": "2024",
-   "views": 26000,
-   "likes": null,
-   "url": "https://www.youtube.com/shorts/jJB0SLDCRWA",
-   "via": [
-    "2026-12-07 유튜브 검색 화면",
-    "게시일: 검색 화면 '2년 전' 환산 (연 단위 추정)",
-    "조회수: 반올림 표시값"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.youtube.com/shorts/jJB0SLDCRWA",
-   "rank": 49,
-   "datePrecision": "year"
   },
   {
    "platform": "YouTube",
@@ -1220,64 +1079,22 @@
   },
   {
    "platform": "TikTok",
-   "id": "7515773280586943762",
-   "kind": "틱톡",
-   "title": "스터디윗미~ 얼음공부법 같이해요🧊📚✏️ #공부 #스터디 #study #시험 #시험기간",
-   "author": "비니즈 BNZ",
-   "date": "2025-06-14",
-   "views": null,
-   "likes": null,
-   "url": "https://www.tiktok.com/@imfinethankyou.__/video/7515773280586943762",
-   "via": [
-    "2026-12-07 틱톡 해시태그 페이지",
-    "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.tiktok.com/@imfinethankyou.__/video/7515773280586943762",
-   "rank": 49,
-   "datePrecision": "day"
-  },
-  {
-   "platform": "TikTok",
    "id": "7600203305263959316",
    "kind": "틱톡",
    "title": "Study until the ice melts 6H40M 얼음 녹을때까지 공부하기 6시간40분 #studytok #추천 #fyp",
    "author": "맛있는 가지 🍆",
    "date": "2026-01-28",
    "views": null,
-   "likes": null,
+   "likes": 1934,
    "url": "https://www.tiktok.com/@user1810816199608/video/7600203305263959316",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
    "source": "https://www.tiktok.com/@user1810816199608/video/7600203305263959316",
-   "rank": 49,
-   "datePrecision": "day"
-  },
-  {
-   "platform": "TikTok",
-   "id": "7418573107645926674",
-   "kind": "틱톡",
-   "title": "얼음공부법 .ᐟ 나도 했다~~ 얼음을 생각보다 많이 담았어서,,ㆅ",
-   "author": "kitty_lucky121",
-   "date": "2024-09-25",
-   "views": null,
-   "likes": null,
-   "url": "https://www.tiktok.com/@kitty_lucky121/video/7418573107645926674",
-   "via": [
-    "2026-12-07 틱톡 해시태그 페이지",
-    "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.tiktok.com/@kitty_lucky121/video/7418573107645926674",
    "rank": 49,
    "datePrecision": "day"
   },
@@ -1289,12 +1106,12 @@
    "author": "user3037667617356",
    "date": "2026-03-15",
    "views": null,
-   "likes": null,
+   "likes": 5,
    "url": "https://www.tiktok.com/@user3037667617356/video/7617418177290472724",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1310,12 +1127,12 @@
    "author": "r1_xn",
    "date": "2026-08-01",
    "views": null,
-   "likes": null,
+   "likes": 137,
    "url": "https://www.tiktok.com/@r1_xn15/video/7668990134787869972",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1331,12 +1148,12 @@
    "author": "윤솔",
    "date": "2026-04-26",
    "views": null,
-   "likes": null,
+   "likes": 68,
    "url": "https://www.tiktok.com/@chocolatecreamwaffle/video/7632872062356409621",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1352,12 +1169,12 @@
    "author": "부미니",
    "date": "2026-05-08",
    "views": null,
-   "likes": null,
+   "likes": 24,
    "url": "https://www.tiktok.com/@mininini_ono/video/7637460242288200980",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1373,12 +1190,12 @@
    "author": "부미니",
    "date": "2026-05-01",
    "views": null,
-   "likes": null,
+   "likes": 37,
    "url": "https://www.tiktok.com/@mininini_ono/video/7634850439015435541",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1394,12 +1211,12 @@
    "author": "stanley1913_korea",
    "date": "2026-06-09",
    "views": null,
-   "likes": null,
+   "likes": 251,
    "url": "https://www.tiktok.com/@stanley1913_korea/video/7649309346161069332",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1415,12 +1232,12 @@
    "author": "hyejin",
    "date": "2026-05-25",
    "views": null,
-   "likes": null,
+   "likes": 19,
    "url": "https://www.tiktok.com/@wngpwls2940/video/7643741287627197716",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1436,12 +1253,12 @@
    "author": "저랑 공부합시다",
    "date": "2026-05-12",
    "views": null,
-   "likes": null,
+   "likes": 9,
    "url": "https://www.tiktok.com/@study_716/video/7638662632043482388",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1457,12 +1274,12 @@
    "author": "말하는 대로",
    "date": "2026-01-22",
    "views": null,
-   "likes": null,
+   "likes": 178,
    "url": "https://www.tiktok.com/@ai._.man0/video/7598161626252053781",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1478,12 +1295,12 @@
    "author": "AI로 A+ · 대학생 AI 스터디",
    "date": "2026-05-15",
    "views": null,
-   "likes": null,
+   "likes": 11,
    "url": "https://www.tiktok.com/@aiplus.univ/video/7640057400896064786",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1499,12 +1316,12 @@
    "author": "팝콘리뷰",
    "date": "2026-11-17",
    "views": null,
-   "likes": null,
+   "likes": 45,
    "url": "https://www.tiktok.com/@dinhnhat1726/video/7709047440761949447",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1520,37 +1337,16 @@
    "author": "대학 하나는 완벽해야지",
    "date": "2026-02-26",
    "views": null,
-   "likes": null,
+   "likes": 394,
    "url": "https://www.tiktok.com/@polonium8492/video/7611113710064651527",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
    "source": "https://www.tiktok.com/@polonium8492/video/7611113710064651527",
-   "rank": 49,
-   "datePrecision": "day"
-  },
-  {
-   "platform": "TikTok",
-   "id": "7393646382432718088",
-   "kind": "틱톡",
-   "title": "얼음병 공부 챌린지!! #챌린지 #공부 #공부법",
-   "author": "떠돌리 (Thedoll-Lee)",
-   "date": "2024-07-20",
-   "views": null,
-   "likes": null,
-   "url": "https://www.tiktok.com/@.double_lee/video/7393646382432718088",
-   "via": [
-    "2026-12-07 틱톡 해시태그 페이지",
-    "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.tiktok.com/@.double_lee/video/7393646382432718088",
    "rank": 49,
    "datePrecision": "day"
   },
@@ -1562,12 +1358,12 @@
    "author": "♪o(ﾟ∀ﾟo)(oﾟ∀ﾟ)o♪",
    "date": "2026-05-17",
    "views": null,
-   "likes": null,
+   "likes": 31,
    "url": "https://www.tiktok.com/@oooo86865/video/7640770451995643157",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1583,37 +1379,16 @@
    "author": "서울대 의예과 지망생",
    "date": "2026-04-25",
    "views": null,
-   "likes": null,
+   "likes": 21,
    "url": "https://www.tiktok.com/@_7382736/video/7632671160915856661",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
    "source": "https://www.tiktok.com/@_7382736/video/7632671160915856661",
-   "rank": 49,
-   "datePrecision": "day"
-  },
-  {
-   "platform": "TikTok",
-   "id": "7552175644163968263",
-   "kind": "틱톡",
-   "title": "얼음 녹을때까지 공부하기 Studying until the ice melts #studywithme #공부브이로그",
-   "author": "맛있는 가지 🍆",
-   "date": "2025-09-20",
-   "views": null,
-   "likes": null,
-   "url": "https://www.tiktok.com/@user1810816199608/video/7552175644163968263",
-   "via": [
-    "2026-12-07 틱톡 해시태그 페이지",
-    "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.tiktok.com/@user1810816199608/video/7552175644163968263",
    "rank": 49,
    "datePrecision": "day"
   },
@@ -1625,37 +1400,16 @@
    "author": "아영💐",
    "date": "2026-07-03",
    "views": null,
-   "likes": null,
+   "likes": 8,
    "url": "https://www.tiktok.com/@choi_ayoung7/video/7658236641689062677",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
    "source": "https://www.tiktok.com/@choi_ayoung7/video/7658236641689062677",
-   "rank": 49,
-   "datePrecision": "day"
-  },
-  {
-   "platform": "TikTok",
-   "id": "7396304938088910088",
-   "kind": "틱톡",
-   "title": "🧊 얼음 녹을때까지 공부하기📖 #공부자극 #공부브이로그",
-   "author": "맛있는 가지 🍆",
-   "date": "2024-07-27",
-   "views": null,
-   "likes": null,
-   "url": "https://www.tiktok.com/@user14884883995972/video/7396304938088910088",
-   "via": [
-    "2026-12-07 틱톡 해시태그 페이지",
-    "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.tiktok.com/@user14884883995972/video/7396304938088910088",
    "rank": 49,
    "datePrecision": "day"
   },
@@ -1667,37 +1421,16 @@
    "author": "FAN Animation",
    "date": "2026-11-17",
    "views": null,
-   "likes": null,
+   "likes": 5,
    "url": "https://www.tiktok.com/@user5849912306319/video/7709047444792675606",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
    "source": "https://www.tiktok.com/@user5849912306319/video/7709047444792675606",
-   "rank": 49,
-   "datePrecision": "day"
-  },
-  {
-   "platform": "TikTok",
-   "id": "7397396594833853704",
-   "kind": "틱톡",
-   "title": "꽝꽝 얼은 물 녹을때까지 공부하기 📖 #공부자극",
-   "author": "맛있는 가지 🍆",
-   "date": "2024-07-30",
-   "views": null,
-   "likes": null,
-   "url": "https://www.tiktok.com/@user14884883995972/video/7397396594833853704",
-   "via": [
-    "2026-12-07 틱톡 해시태그 페이지",
-    "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.tiktok.com/@user14884883995972/video/7397396594833853704",
    "rank": 49,
    "datePrecision": "day"
   },
@@ -1709,12 +1442,12 @@
    "author": "IQ99바쿠",
    "date": "2026-05-11",
    "views": null,
-   "likes": null,
+   "likes": 7,
    "url": "https://www.tiktok.com/@iq99317/video/7638459152234237191",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1730,12 +1463,12 @@
    "author": "청운 靑雲",
    "date": "2026-02-07",
    "views": null,
-   "likes": null,
+   "likes": 26600,
    "url": "https://www.tiktok.com/@loftyaspiration/video/7604029318611619080",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 반올림 표시값 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1756,7 +1489,7 @@
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "조회수·좋아요 미확인"
    ],
    "before": false,
    "undated": false,
@@ -1772,12 +1505,12 @@
    "author": "우노가",
    "date": "2026-05-17",
    "views": null,
-   "likes": null,
+   "likes": 9,
    "url": "https://www.tiktok.com/@baiyh05/video/7640766263366782215",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1793,12 +1526,12 @@
    "author": "ANTOLY_Fan99",
    "date": "2026-03-30",
    "views": null,
-   "likes": null,
+   "likes": 14,
    "url": "https://www.tiktok.com/@whynotme__usa93/video/7622909452127112478",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1814,12 +1547,12 @@
    "author": "BetterGradesDaily",
    "date": "2026-06-30",
    "views": null,
-   "likes": null,
+   "likes": 12,
    "url": "https://www.tiktok.com/@bettergradesdaily/video/7657023744610684178",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1840,7 +1573,7 @@
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "조회수·좋아요 미확인"
    ],
    "before": false,
    "undated": false,
@@ -1856,12 +1589,12 @@
    "author": "한상진",
    "date": "2026-03-13",
    "views": null,
-   "likes": null,
+   "likes": 38,
    "url": "https://www.tiktok.com/@cr7bushcraft/video/7616654798133251350",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1877,12 +1610,12 @@
    "author": "하늘보리",
    "date": "2026-08-16",
    "views": null,
-   "likes": null,
+   "likes": 3,
    "url": "https://www.tiktok.com/@playw898/video/7674610372325756178",
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "좋아요: 2026-12-07 원문 확인 · 조회수 미표시"
    ],
    "before": false,
    "undated": false,
@@ -1903,7 +1636,7 @@
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "조회수·좋아요 미확인"
    ],
    "before": false,
    "undated": false,
@@ -1924,7 +1657,7 @@
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "조회수·좋아요 미확인"
    ],
    "before": false,
    "undated": false,
@@ -1945,7 +1678,7 @@
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "조회수·좋아요 미확인"
    ],
    "before": false,
    "undated": false,
@@ -1966,74 +1699,11 @@
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "조회수·좋아요 미확인"
    ],
    "before": false,
    "undated": false,
    "source": "https://www.tiktok.com/@polonium8492/video/7610691920507047176",
-   "rank": 49,
-   "datePrecision": "day"
-  },
-  {
-   "platform": "TikTok",
-   "id": "7514908632799055111",
-   "kind": "틱톡",
-   "title": "얼음 녹을 때까지 공부하기",
-   "author": "이찌",
-   "date": "2025-06-12",
-   "views": null,
-   "likes": null,
-   "url": "https://www.tiktok.com/@lizikkurung/video/7514908632799055111",
-   "via": [
-    "2026-12-07 틱톡 해시태그 페이지",
-    "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.tiktok.com/@lizikkurung/video/7514908632799055111",
-   "rank": 49,
-   "datePrecision": "day"
-  },
-  {
-   "platform": "TikTok",
-   "id": "7569267339405872404",
-   "kind": "틱톡",
-   "title": "#얼음녹을때까지",
-   "author": "studyhard88",
-   "date": "2025-11-06",
-   "views": null,
-   "likes": null,
-   "url": "https://www.tiktok.com/@studyhard88/video/7569267339405872404",
-   "via": [
-    "2026-12-07 틱톡 해시태그 페이지",
-    "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.tiktok.com/@studyhard88/video/7569267339405872404",
-   "rank": 49,
-   "datePrecision": "day"
-  },
-  {
-   "platform": "TikTok",
-   "id": "7404043808540855559",
-   "kind": "틱톡",
-   "title": "얼음 녹을때까지 공부하기!! #공부자극영상 #공부브이로그",
-   "author": "맛있는 가지 🍆",
-   "date": "2024-08-17",
-   "views": null,
-   "likes": null,
-   "url": "https://www.tiktok.com/@user14884883995972/video/7404043808540855559",
-   "via": [
-    "2026-12-07 틱톡 해시태그 페이지",
-    "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
-   ],
-   "before": true,
-   "undated": false,
-   "source": "https://www.tiktok.com/@user14884883995972/video/7404043808540855559",
    "rank": 49,
    "datePrecision": "day"
   },
@@ -2050,7 +1720,7 @@
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "조회수·좋아요 미확인"
    ],
    "before": false,
    "undated": false,
@@ -2071,7 +1741,7 @@
    "via": [
     "2026-12-07 틱톡 해시태그 페이지",
     "게시일: 영상 ID 시각값 환산(KST)",
-    "조회수·좋아요 미표시"
+    "조회수·좋아요 미확인"
    ],
    "before": false,
    "undated": false,
@@ -2079,5 +1749,6 @@
    "rank": 49,
    "datePrecision": "day"
   }
- ]
+ ],
+ "filter": "2026년 게시물만 등록 (사용자 요청, 2026-12-07)"
 }
