@@ -33,4 +33,4 @@ GitHub Pages가 main 브랜치 /docs 폴더를 자동 배포합니다. 별도 wo
 모든 키워드의 유행 시기는 month 값이며 왼쪽 목록과 제목 아래에 표시됩니다.
 플랫폼 전체 표시량과 실제 등록 목록 수는 다릅니다. 이 표시를 명확히 하는 개선은 아직 미적용입니다.
 
-49번 얼음 녹을 때까지 공부하기: dist/verified-metrics.js의 ICE_STUDY_POSTS(2026년 게시물만 · 유튜브 47·틱톡 32·인스타그램 6), 근거는 source/ice-study-2026-12-07.json. 인스타그램은 로그인 필요로 미수집.
+49번 얼음 녹을 때까지 공부하기: dist/verified-metrics.js의 ICE_STUDY_POSTS(2026년 게시물만 · 유튜브 53·틱톡 37·인스타그램 6), 근거는 source/ice-study-2026-12-07.json. 인스타그램은 로그인 필요로 미수집.
