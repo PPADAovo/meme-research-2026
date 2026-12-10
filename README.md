@@ -34,3 +34,7 @@ GitHub Pages가 main 브랜치 /docs 폴더를 자동 배포합니다. 별도 wo
 플랫폼 전체 표시량과 실제 등록 목록 수는 다릅니다. 이 표시를 명확히 하는 개선은 아직 미적용입니다.
 
 49번 얼음 녹을 때까지 공부하기: dist/verified-metrics.js의 ICE_STUDY_POSTS(2026년 게시물만 · 유튜브 53·틱톡 37·인스타그램 6), 근거는 source/ice-study-2026-12-07.json. 인스타그램은 로그인 필요로 미수집.
+
+50번 이삭토스트(2026-12-10 추가): dist/verified-metrics.js의 ISAAC_TOAST_POSTS(2026-11-25 원본 업로드 이후 게시물 · 유튜브 172·틱톡 122·인스타그램 82), 근거는 source/isaac-toast-2026-12-10.json.
+51번 1일차 연기 챌린지(2026-12-10 추가, '배우 도전 1일차' 형식): dist/verified-metrics.js의 ACTING_DAY1_POSTS(2026년 6월 이후 · 유튜브 153·틱톡 99·인스타그램 49), 근거는 source/acting-day1-2026-12-10.json.
+두 키워드의 틱톡 좋아요·조회수는 원문 페이지 접속 제한으로 대부분 미확인입니다.
