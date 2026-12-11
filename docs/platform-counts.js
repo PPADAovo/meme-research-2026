@@ -9,15 +9,21 @@ const PLATFORM_COUNTS = {
   updated: '2026-12-11',
   memes: {
     45: {
-      tags: ['한정선', '한정선찹쌀떡'], loose: [],
+      tags: ['한정선', '한정선찹쌀떡', '한정선요거트찹쌀떡'], loose: [],
+      // 유튜브 #한정선은 동명이인(가수) 영상이 섞여 합계에서 뺍니다.
+      looseBy: {YouTube: ['한정선']},
       tag_counts: {
+        YouTube: {'한정선': {posts: 5600, checked: '2026-12-11'}, '한정선찹쌀떡': {posts: 451, checked: '2026-12-11'}, '한정선요거트찹쌀떡': {posts: 150, checked: '2026-12-11'}},
         Instagram: {'한정선': {posts: 28000, checked: '2026-12-07'}, '한정선찹쌀떡': {posts: 1000, checked: '2026-12-07'}}
       },
       sound_counts: {}
     },
     46: {
-      tags: ['치이카와', '먼작귀'], loose: [],
+      tags: ['치이카와', '먼작귀', 'chiikawa'], loose: [],
+      // 유튜브 #chiikawa는 해외 게시물이 대부분이라 합계에서 뺍니다.
+      looseBy: {YouTube: ['chiikawa']},
       tag_counts: {
+        YouTube: {'치이카와': {posts: 58000, checked: '2026-12-11'}, '먼작귀': {posts: 38000, checked: '2026-12-11'}, 'chiikawa': {posts: 110000, checked: '2026-12-11'}},
         Instagram: {'치이카와': {posts: 254000, checked: '2026-12-07'}, '먼작귀': {posts: 148000, checked: '2026-12-07'}}
       },
       sound_counts: {}
@@ -25,12 +31,13 @@ const PLATFORM_COUNTS = {
     47: {
       tags: ['리듬세상', '리듬천국'], loose: [],
       tag_counts: {
+        YouTube: {'리듬세상': {posts: 1700, checked: '2026-12-11'}, '리듬천국': {posts: 1600, checked: '2026-12-11'}},
         Instagram: {'리듬세상': {posts: 1000, checked: '2026-12-07'}, '리듬천국': {posts: 500, checked: '2026-12-07'}}
       },
       sound_counts: {Instagram: {'zero__zoo 오리지널 오디오': 2}}
     },
     48: {
-      tags: ['이런선택을해버려', '이런선택', '이런선택을'], loose: [],
+      tags: ['이런선택을해버려', '이런선택', '이런선택을', '예능의기원'], loose: [],
       tag_counts: {
         Instagram: {
           '이런선택을해버려': {posts: null, label: '100 미만', checked: '2026-12-07'},
@@ -52,12 +59,13 @@ function applyPlatformCounts(memes) {
   for (const m of memes) {
     const pc = PLATFORM_COUNTS.memes[m.rank];
     if (!pc) continue;
-    m.tags = pc.tags; m.loose = pc.loose || [];
+    m.tags = pc.tags; m.loose = pc.loose || []; m.looseBy = pc.looseBy || {};
     m.tag_counts = {}; m.sound_counts = {}; m.totals = {};
     for (const k of ['YouTube', 'Instagram', 'TikTok']) {
       const tc = (pc.tag_counts || {})[k] || {}, sc = (pc.sound_counts || {})[k] || {};
       m.tag_counts[k] = tc; m.sound_counts[k] = sc;
-      const counted = Object.entries(tc).filter(([t, v]) => v.posts != null && !m.loose.includes(t));
+      const lb = ((pc.looseBy || {})[k]) || [];
+      const counted = Object.entries(tc).filter(([t, v]) => v.posts != null && !m.loose.includes(t) && !lb.includes(t));
       const tags = counted.reduce((s, [, v]) => s + v.posts, 0);
       const sounds = Object.values(sc).reduce((s, n) => s + (n || 0), 0);
       const listed = m.posts.filter(p => p.platform === k);
