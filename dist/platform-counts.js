@@ -48,8 +48,18 @@ const PLATFORM_COUNTS = {
       sound_counts: {}
     },
     49: {tags: ['얼음공부법', '얼음공부', '얼음녹을때까지공부', '얼음녹을때까지', '얼음공부챌린지', '얼음녹을때까지공부하기'], loose: [], tag_counts: {}, sound_counts: {}},
-    50: {tags: ['이삭토스트', '이순채'], loose: ['이삭토스트'], tag_counts: {}, sound_counts: {}},
-    51: {tags: ['배우도전1일차', '연기도전1일차', '배우도전', '배우도전2일차', '연기챌린지', '배우챌린지'], loose: ['배우도전', '연기챌린지', '배우챌린지'], tag_counts: {}, sound_counts: {}}
+    // 유튜브 #이삭토스트는 밈 이전의 일반 메뉴 영상이 섞여 합계에서 뺍니다.
+    50: {tags: ['이삭토스트', '이순채'], loose: ['이삭토스트'], tag_counts: {YouTube: {'이삭토스트': {posts: 3700, checked: '2026-12-11'}, '이순채': {posts: 667, checked: '2026-12-11'}}}, sound_counts: {}},
+    51: {tags: ['배우도전1일차', '연기도전1일차', '배우도전', '배우도전2일차', '연기챌린지', '배우챌린지'], loose: ['배우도전', '연기챌린지', '배우챌린지'], tag_counts: {}, sound_counts: {}},
+    // 52번 이후: 2026-12-11 유튜브 해시태그 페이지 표시값. 인스타그램·틱톡은 미확인.
+    52: {tags: ['윤정아챌린지'], loose: [], tag_counts: {YouTube: {'윤정아챌린지': {posts: 140, checked: '2026-12-11'}}}, sound_counts: {}},
+    53: {tags: ['버터떡', '상하이버터떡'], loose: [], tag_counts: {YouTube: {'버터떡': {posts: 7100, checked: '2026-12-11'}}}, sound_counts: {}},
+    54: {tags: ['앙탈챌린지'], loose: [], tag_counts: {YouTube: {'앙탈챌린지': {posts: 5000, checked: '2026-12-11'}}}, sound_counts: {}},
+    55: {tags: ['캐치캐치'], loose: [], tag_counts: {YouTube: {'캐치캐치': {posts: 21000, checked: '2026-12-11'}}}, sound_counts: {}},
+    57: {tags: ['레드레드', 'redred'], loose: [], tag_counts: {YouTube: {'레드레드': {posts: 2700, checked: '2026-12-11'}, 'redred': {posts: 43000, checked: '2026-12-11'}}}, sound_counts: {}},
+    58: {tags: ['잇츠미'], loose: [], tag_counts: {YouTube: {'잇츠미': {posts: 6000, checked: '2026-12-11'}}}, sound_counts: {}},
+    62: {tags: ['식스세븐'], loose: [], tag_counts: {YouTube: {'식스세븐': {posts: 827, checked: '2026-12-11'}}}, sound_counts: {}},
+    65: {tags: ['라우럴'], loose: [], tag_counts: {YouTube: {'라우럴': {posts: 265, checked: '2026-12-11'}}}, sound_counts: {}}
   }
 };
 
