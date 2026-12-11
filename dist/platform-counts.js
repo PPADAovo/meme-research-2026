@@ -59,7 +59,9 @@ const PLATFORM_COUNTS = {
     57: {tags: ['레드레드', 'redred'], loose: [], tag_counts: {YouTube: {'레드레드': {posts: 2700, checked: '2026-12-11'}, 'redred': {posts: 43000, checked: '2026-12-11'}}}, sound_counts: {}},
     58: {tags: ['잇츠미'], loose: [], tag_counts: {YouTube: {'잇츠미': {posts: 6000, checked: '2026-12-11'}}}, sound_counts: {}},
     62: {tags: ['식스세븐'], loose: [], tag_counts: {YouTube: {'식스세븐': {posts: 827, checked: '2026-12-11'}}}, sound_counts: {}},
-    65: {tags: ['라우럴'], loose: [], tag_counts: {YouTube: {'라우럴': {posts: 265, checked: '2026-12-11'}}}, sound_counts: {}}
+    65: {tags: ['라우럴'], loose: [], tag_counts: {YouTube: {'라우럴': {posts: 265, checked: '2026-12-11'}}}, sound_counts: {}},
+    // 67번: #상동호수공원은 공원 산책·행사 게시물, #감스트는 다른 방송 게시물이 섞여 합계에서 뺍니다.
+    67: {tags: ['상동호수공원', '감스트밈', '상동호수공원어디로가요', '감스트'], loose: ['상동호수공원', '감스트'], tag_counts: {YouTube: {'상동호수공원': {posts: 1000, checked: '2026-12-11'}, '감스트': {posts: 19000, checked: '2026-12-11'}}}, sound_counts: {}}
   }
 };
 
@@ -138,7 +140,8 @@ const IG_COUNTS_20261211 = {
   57: {'레드레드': {posts: 14000}, 'redred': {posts: 129000}},
   58: {'잇츠미': {posts: 18000}},
   62: {'식스세븐': {posts: 100}},
-  65: {'라우럴': {posts: 500}}
+  65: {'라우럴': {posts: 500}},
+  67: {'상동호수공원': {posts: 54000}, '감스트밈': {posts: 100}, '상동호수공원어디로가요': {posts: null, label: '100 미만'}, '감스트': {posts: 25000}}
 };
 for (const [rank, tags] of Object.entries(IG_COUNTS_20261211)) {
   const pc = PLATFORM_COUNTS.memes[rank];
