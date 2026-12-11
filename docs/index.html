@@ -53,7 +53,7 @@ details.note{margin:12px 24px 0;color:var(--muted);font-size:13px}details.note s
 </style>
 <div class="app">
 <aside><header><h1>2026 밈 게시물 모음</h1>
-<p>밈 51개 · 목록에 모은 게시물 18,298개 · 기존 2026-11-26 / 추가 2026-11-30 · 키워드 조사·치이카와 확장 2026-12-07 · 50·51번 추가 2026-12-10 · 45~51번 수치 카드 통일·유튜브 태그 수 일부·원작 관련 키워드 15개 반영 2026-12-11</p>
+<p>밈 66개 · 목록에 모은 게시물 18,298개 · 기존 2026-11-26 / 추가 2026-11-30 · 키워드 조사·치이카와 확장 2026-12-07 · 50·51번 추가 2026-12-10 · 45~51번 수치 카드 통일·유튜브 태그 수 일부·원작 관련 키워드 15개 반영·52~66번 추가(수집 대기) 2026-12-11</p>
 <input id="find" type="search" placeholder="밈 이름 찾기" aria-label="밈 이름 찾기">
 <div class="sortbar"><button data-nav="rank" aria-pressed="true">순번</button><button data-nav="posts" aria-pressed="false">게시물순</button><button data-nav="views" aria-pressed="false">조회수순</button></div>
 </header><nav id="nav" aria-label="밈 목록"></nav></aside>
@@ -144,6 +144,10 @@ function drawMain() {
   const memo = document.getElementById('memo');
   const memoHtml = m.pending ? (m.researchHtml || '') + (m.researchSourcesHtml || '')
     : m.verified ? `<p>${m.checked ? esc(m.checked) + ' 확인. ' : ''}${esc(m.instagramVolumeNote || '')}${m.instagramVolumeSource ? ` <a href="${esc(m.instagramVolumeSource)}" target="_blank" rel="noopener noreferrer">주제 페이지 출처</a>` : ''}</p><p>${esc(m.socialResearchNote || '')}</p>${m.soundObservation ? `<p>개별 음원 사용: <a href="${esc(m.soundObservation.url)}" target="_blank" rel="noopener noreferrer">${esc(m.soundObservation.label)} · ${m.soundObservation.posts}개</a> (전체 음원 사용량이 아님)</p>` : ''}` : '';
+  if (m.pending && !m.posts.length) {
+    document.getElementById('stats').innerHTML = `<div class="verified-summary"><p><strong>게시물 수집 대기</strong></p><p>${esc(m.summary || '')}</p><p><small>${esc(m.confirmed || '')}${(m.sources || []).length ? ' · ' + m.sources.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">근거 ${i + 1}</a>`).join(' · ') : ''}</small></p></div>`;
+    document.getElementById('tags').innerHTML = '유튜브·인스타그램·틱톡 게시물 수와 목록은 아직 모으지 않았습니다.';
+  }
   const on = m.originNote;
   const originHtml = on ? `<p><strong>원작</strong> ${esc(on.origin)} ${on.sources.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">근거 ${i + 1}</a>`).join(' · ')}</p><p><strong>함께 찾을 키워드</strong> ${on.keywords.map(esc).join(' · ')}</p>` : '';
   memo.hidden = !(memoHtml || originHtml);

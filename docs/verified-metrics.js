@@ -72,3 +72,25 @@ function renderVerifiedMetrics(m,platform='all') {
   }).join('');
   return `<div class="verified-summary"><p><strong>${m.checked} 확인 · 일부 수집</strong><br>조회수·좋아요는 아래 확인 영상의 수치이며 <strong>주제 전체 합계가 아님</strong>. 미확인은 0이 아닙니다. 게시물 수는 2026년만의 집계가 아닙니다.</p>${rows?`<div class="verified-scroll"><table><thead><tr><th>플랫폼</th><th>주제 게시물 수</th><th>조회수 (확인 영상)</th><th>좋아요 (확인 영상)</th><th>목록 게시물</th></tr></thead><tbody>${rows}</tbody></table></div>`:'<p>유튜브는 이번 조사 대상이 아닙니다.</p>'}<p>${safe(m.instagramVolumeNote)}${m.instagramVolumeSource?` <a href="${safe(m.instagramVolumeSource)}" target="_blank" rel="noopener noreferrer">게시물 수 출처</a>`:''}<br>틱톡 전체 게시물 수·조회수는 미확인입니다. ${safe(m.socialResearchNote || "")}</p></div>`;
 }
+
+// 52~66번: 2026-12-11 추가 키워드(게시물 수집 대기). 틱톡 '이어 온 틱톡 2026' 연말 결산 항목 중심.
+// summary: 한 줄 설명, confirmed: 설명을 기사·정리 글에서 확인했는지, sources: 근거 주소.
+const TIKTOK_YEAR = 'https://www.etnews.com/20261207000281';
+const NEW_KEYWORDS_20261211 = [
+  {rank: 52, name: '윤정아 챌린지·왜요 쌤', aliases: ['윤정아 챌린지', '윤정아챌린지', '윤정아', '왜요 쌤', '왜요쌤', '피아노 학원 상황극'], summary: "피아노 학원 상황극을 두 사람이 주고받는 챌린지. 틱톡 '이어 온 틱톡 2026' 국내 주요 트렌드에 포함.", confirmed: '틱톡 연말 결산 포함만 기사로 확인. 상황극 설명은 추가 요청 때 받은 내용', sources: [TIKTOK_YEAR]},
+  {rank: 53, name: '버터떡·상하이 버터떡', aliases: ['버터떡', '상하이 버터떡', '상하이버터떡'], summary: "두쫀쿠 다음으로 퍼진 디저트 유행. 틱톡 '이어 온 틱톡 2026' 국내 주요 트렌드 4위.", confirmed: '기사 확인', sources: [TIKTOK_YEAR]},
+  {rank: 54, name: '앙탈 챌린지·OVERDRIVE', aliases: ['앙탈 챌린지', '앙탈챌린지', 'OVERDRIVE', '오버드라이브', '투어스', 'TWS'], summary: "투어스 노래 후렴에 맞춰 어깨를 흔드는 춤. 연말 시상식 패러디와 음원 역주행으로 이어짐.", confirmed: '기사 확인', sources: ['https://www.mydaily.co.kr/page/view/2026120716002742166']},
+  {rank: 55, name: '캐치 캐치·Catch Catch', aliases: ['캐치 캐치', '캐치캐치', 'Catch Catch', '캐치 캐치 챌린지', '캐치캐치 챌린지', '최예나', 'YENA', '캐치 캐치 중국어'], summary: "최예나 미니 5집 'LOVE CATCHER' 타이틀곡(2026-03-11 발매)의 포인트 안무 챌린지. 틱톡 2026 국내 인기 음원 2위.", confirmed: '기사·정리 글 확인', sources: ['https://luckyvicky.moamoang.co.kr/trends/yena-catch-catch-challenge/', TIKTOK_YEAR]},
+  {rank: 56, name: '배드 챌린지·최산 BAD', month: '7월', monthNote: '2026-12-11 조사 · 6월 26일 뮤직비디오 공개 뒤 7월 숏폼 확산(정리 글 기준)', aliases: ['배드 챌린지', '최산 BAD', 'BAD', '에이티즈', 'ATEEZ', '최산', '최산 그 파트', '다 죽자 파트', '최산 밭', '최산 BAD 챌린지'], summary: "에이티즈 'BAD'(2026-06-26 공개) 안무를 따라 하는 댄스 커버 유행. 산(최산)의 파트가 따로 화제. 틱톡 2026 국내 인기 음원 3위.", confirmed: '기사·정리 글 확인', sources: ['https://luckyvicky.moamoang.co.kr/trends/choi-san-bad/', TIKTOK_YEAR]},
+  {rank: 57, name: '레드레드·REDRED', aliases: ['레드레드', 'REDRED', '레드레드 챌린지', '코르티스', 'CORTIS', '팔랑귀 춤', '레드레드 그린그린'], summary: "코르티스 미니 2집 'GREENGREEN' 타이틀곡(뮤직비디오 2026-04-20)의 안무 챌린지. 틱톡 2026 국내 인기 음원 1위, 한국 여름 노래 1위.", confirmed: '기사·정리 글 확인', sources: ['https://luckyvicky.moamoang.co.kr/trends/cortis-redred/', TIKTOK_YEAR]},
+  {rank: 58, name: "잇츠미 챌린지·It's Me", aliases: ['잇츠미 챌린지', '잇츠미', "It's Me", 'Its Me', '아일릿', 'ILLIT'], summary: '아일릿 안무에서 패션·일상 영상으로 넓어진 챌린지.', confirmed: '추가 요청 때 받은 설명. 출처 확인 전', sources: []},
+  {rank: 59, name: '코핀·Copines', aliases: ['코핀', 'Copines', 'Aya Nakamura'], summary: '춤과 휴양지·패션 영상의 배경음악으로 다시 유행한 곡.', confirmed: '추가 요청 때 받은 설명. 출처 확인 전', sources: []},
+  {rank: 60, name: '2026 is the new 2016', aliases: ['2026 is the new 2016', '2016 감성', '2016'], summary: '2016년 감성을 다시 꺼내는 회고 유행.', confirmed: '추가 요청 때 받은 설명. 출처 확인 전', sources: []},
+  {rank: 61, name: '아기 원숭이 펀치', aliases: ['아기 원숭이 펀치', '원숭이 펀치', '펀치'], summary: '아기 원숭이 영상 중심의 동물 유행.', confirmed: '추가 요청 때 받은 설명. 출처 확인 전', sources: []},
+  {rank: 62, name: '6-7·식스세븐 챌린지', aliases: ['6-7', '식스세븐', '식스세븐 챌린지', 'six seven', '67'], summary: '숫자 구호와 동작을 쓰는 챌린지.', confirmed: '추가 요청 때 받은 설명. 출처 확인 전', sources: []},
+  {rank: 63, name: '모기 잡기·Mosquito Squish 필터', aliases: ['모기 잡기', '모기잡기', 'Mosquito Squish', '모기 필터'], summary: '필터를 이용한 참여형 숏폼 놀이.', confirmed: '추가 요청 때 받은 설명. 출처 확인 전', sources: []},
+  {rank: 64, name: '엘링 홀란 밈', aliases: ['엘링 홀란', '홀란', '홀란드', 'Haaland', '홀란 역전골'], summary: "월드컵 역전골 등 경기 장면이 밈·리액션 영상으로 퍼진 사례. 틱톡 '이어 온 틱톡 2026' 국내 주요 트렌드 2위. 대표 장면은 아직 특정하지 않음.", confirmed: '기사 확인', sources: ['https://www.mydaily.co.kr/page/view/2026120716002742166']},
+  {rank: 65, name: '라우럴·지수 Louder', month: '11월', monthNote: '2026-12-11 조사 · 2026-11-08 SBS 인기가요 방송 직후 확산(정리 글 기준)', aliases: ['라우럴', 'Louder', '지수 라우럴', 'Jisoo Louder', '라우럴 딸깍', '붐업추', '지수'], summary: "지수가 SBS 인기가요 'ADDICTED' 무대 전 호응을 청하며 한 말 'Louder'(2026-11-08 방송)를 발음대로 따라 하는 밈.", confirmed: '정리 글 확인', sources: ['https://luckyvicky.moamoang.co.kr/trends/jisoo-louder-meme/']},
+  {rank: 66, name: '라을라', aliases: ['라을라'], summary: "하품이나 실수를 성악가 같은 소리로 넘기는 밈. '라우럴'과는 별개.", confirmed: '추가 요청 때 받은 설명. 출처 확인 전', sources: []}
+];
+VERIFIED_METRICS.push(...NEW_KEYWORDS_20261211.map(k => ({month: '', ...k, posts: [], pending: true, tags: [], loose: [], tag_counts: {}, sound_counts: {}, totals: {}, excluded: {}})));
