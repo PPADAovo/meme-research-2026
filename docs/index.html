@@ -53,7 +53,7 @@ details.note{margin:12px 24px 0;color:var(--muted);font-size:13px}details.note s
 </style>
 <div class="app">
 <aside><header><h1>2026 밈 게시물 모음</h1>
-<p>밈 51개 · 목록에 모은 게시물 18,298개 · 기존 2026-11-26 / 추가 2026-11-30 · 키워드 조사·치이카와 확장 2026-12-07 · 50·51번 추가 2026-12-10 · 45~51번 수치 카드 통일·유튜브 태그 수 일부 반영 2026-12-11</p>
+<p>밈 51개 · 목록에 모은 게시물 18,298개 · 기존 2026-11-26 / 추가 2026-11-30 · 키워드 조사·치이카와 확장 2026-12-07 · 50·51번 추가 2026-12-10 · 45~51번 수치 카드 통일·유튜브 태그 수 일부·원작 관련 키워드 15개 반영 2026-12-11</p>
 <input id="find" type="search" placeholder="밈 이름 찾기" aria-label="밈 이름 찾기">
 <div class="sortbar"><button data-nav="rank" aria-pressed="true">순번</button><button data-nav="posts" aria-pressed="false">게시물순</button><button data-nav="views" aria-pressed="false">조회수순</button></div>
 </header><nav id="nav" aria-label="밈 목록"></nav></aside>
@@ -80,6 +80,7 @@ details.note{margin:12px 24px 0;color:var(--muted);font-size:13px}details.note s
 const DATA = JSON.parse(document.getElementById('data').textContent);
 DATA.memes.push(...VERIFIED_METRICS);
 applyPlatformCounts(DATA.memes);
+applyKeywordNotes(DATA.memes);
 const fmt = n => n == null ? '–' : n >= 1e8 ? (n/1e8).toFixed(1).replace('.0','')+'억' : n >= 1e4 ? (n/1e4).toFixed(1).replace('.0','')+'만' : n.toLocaleString('ko-KR');
 const P = {YouTube: ['y','유튜브'], Instagram: ['i','인스타'], TikTok: ['t','틱톡']};
 const state = {meme: 0, platform: 'all', sort: 'views', q: '', shown: 60, navSort: 'rank', only2026: false};
@@ -143,8 +144,10 @@ function drawMain() {
   const memo = document.getElementById('memo');
   const memoHtml = m.pending ? (m.researchHtml || '') + (m.researchSourcesHtml || '')
     : m.verified ? `<p>${m.checked ? esc(m.checked) + ' 확인. ' : ''}${esc(m.instagramVolumeNote || '')}${m.instagramVolumeSource ? ` <a href="${esc(m.instagramVolumeSource)}" target="_blank" rel="noopener noreferrer">주제 페이지 출처</a>` : ''}</p><p>${esc(m.socialResearchNote || '')}</p>${m.soundObservation ? `<p>개별 음원 사용: <a href="${esc(m.soundObservation.url)}" target="_blank" rel="noopener noreferrer">${esc(m.soundObservation.label)} · ${m.soundObservation.posts}개</a> (전체 음원 사용량이 아님)</p>` : ''}` : '';
-  memo.hidden = !memoHtml;
-  memo.innerHTML = memoHtml ? `<summary>조사 메모${m.countsUpdated ? ` · 표시량 최신화 ${esc(m.countsUpdated)}` : ''}</summary>` + memoHtml : '';
+  const on = m.originNote;
+  const originHtml = on ? `<p><strong>원작</strong> ${esc(on.origin)} ${on.sources.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">근거 ${i + 1}</a>`).join(' · ')}</p><p><strong>함께 찾을 키워드</strong> ${on.keywords.map(esc).join(' · ')}</p>` : '';
+  memo.hidden = !(memoHtml || originHtml);
+  memo.innerHTML = (memoHtml || originHtml) ? `<summary>${on ? '원작·관련 키워드' : '조사 메모'}${m.countsUpdated ? ` · 표시량 최신화 ${esc(m.countsUpdated)}` : ''}</summary>` + originHtml + memoHtml : '';
   const ex = Object.entries(m.excluded).filter(([, v]) => v).map(([k, v]) => `${k} ${v}개`).join(', ');
   document.getElementById('excluded').textContent = ex ? '목록에서 뺀 것: ' + ex : '';
   for (const b of document.querySelectorAll('[data-pf]')) b.setAttribute('aria-pressed', String(b.dataset.pf === state.platform));

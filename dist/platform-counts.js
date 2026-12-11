@@ -82,3 +82,33 @@ function applyPlatformCounts(memes) {
     m.countsUpdated = PLATFORM_COUNTS.updated;
   }
 }
+
+// 키워드별 원작·관련 검색어(2026-12-11부터). 출처에서 확인한 것만 적습니다.
+// origin: 원작 한 줄 설명, sources: 근거 주소, keywords: 왼쪽 밈 찾기와 조사에 함께 쓸 검색어.
+const KEYWORD_NOTES = {
+  checked: '2026-12-11',
+  memes: {
+    2: {origin: "2025년 말 안성재 셰프 유튜브 채널 영상에서 '두딱강' 별명과 함께 퍼짐. 디저트 자체를 처음 만든 곳은 출처에 나오지 않음.", sources: ['https://www.memenews.kr/memes/124'], keywords: ['두딱강', '두케팅', '정통 두쫀쿠', '안성재 두쫀쿠', '딸의 레시피']},
+    8: {origin: "김동현 유튜브 채널 '매미킴'의 UFC 선수 전지훈련 영상 멘트. 2026년 1월 멘트 모음 영상이 올라오며 퍼짐.", sources: ['https://www.memenews.kr/memes/112'], keywords: ['매미킴', '대화가 된다', '굿 파트너', '스트롱 스트롱', '자기 전에 생각날 거야']},
+    9: {origin: "유튜브 채널 ODG의 2020년 3월 영상 '엄마아빠의 과거 사진을 본 아이들'에서 아이가 한 말. 2025년 5월 무렵 다시 퍼짐.", sources: ['https://www.memenews.kr/memes/101'], keywords: ['ODG', '엄마아빠의 과거 사진을 본 아이들', '그냥 시민']},
+    10: {origin: "2026년 2월 초 유튜브 AIMERS 채널 쇼츠에서 시작. 노래는 카더가든 '나무'(2019).", sources: ['https://www.memenews.kr/memes/111'], keywords: ['AIMERS', '카더가든 나무']},
+    15: {origin: '처음 쓴 사람은 출처에 나오지 않음. 욕설을 순하게 바꾼 감탄사로 X에서 퍼짐.', sources: ['https://www.memenews.kr/memes/17'], keywords: ['싸갈', '사갈', '싸르']},
+    25: {origin: "리센느 원이의 유튜브 채널 '안녕하세요원이입니다잘부탁드립니다' 영상에서 일본인 멤버 미나미가 한 말. 리센느는 2026년 5월 거제시 홍보대사로 위촉.", sources: ['https://www.memenews.kr/memes/118'], keywords: ['리센느', '원이', '미나미', '거제시 홍보대사']},
+    26: {origin: '처음 쓴 사람은 출처에 나오지 않음. 좋은 일이 생겼을 때 문장 끝에 붙이는 감탄사.', sources: ['https://www.memenews.kr/memes/139'], keywords: ['야르송', '야르야르 야르르', '싸르', '야르 후드티']},
+    27: {origin: "코르티스(CORTIS)의 곡 'YOUNGCREATORCREW'(앨범 GREENGREEN, 2026-05-04 발매)에서 나온 말. 늙크크 말투는 2026년 9월 X 게시물 '내가 생각하는 늙크크 말투'가 퍼지며 불리기 시작.", sources: ['https://luckyvicky.moamoang.co.kr/trends/young-creator-crew/', 'https://www.memenews.kr/memes/20'], keywords: ['코르티스', 'CORTIS', 'YOUNGCREATORCREW', '올크크', '늙크크 말투', '늙크크 판별법', '안 봐도 비디오다', '지방방송 꺼라']},
+    28: {origin: "함께 쓰인 음원 '쉐이칸샹'은 중국어 谁敢想(누가 감히 상상이나 했겠어)의 발음. 도우인 애니메이션 시리즈 삽입곡 후렴구이며 2025년 7월 국내 틱톡·릴스로 퍼짐.", sources: ['https://www.memenews.kr/memes/110'], keywords: ['谁敢想', '누가 감히 상상이나 했겠어', '부승샹', '무승샹']},
+    29: {origin: '유튜버 팔리아치가 2026-06-08 올린 쇼츠 〈공주님의 안전귀가를 위해〉의 대사.', sources: ['https://www.memenews.kr/memes/119'], keywords: ['팔리아치', '공주님의 안전귀가를 위해', '폐쇄병동에서 누가 돌아왔게']},
+    34: {origin: "권루트(KeonRoot) 채널의 쇼츠 '라이벌 춤 현실 VS 게임 #2'(2026-04-25). 로블록스 라이벌 게임의 감정표현 동작이며 영어 Take the L에서 온 말.", sources: ['https://luckyvicky.moamoang.co.kr/trends/l-eul-gajyeoga/', 'https://www.memenews.kr/memes/14'], keywords: ['권루트', 'KeonRoot', 'Take the L', '로블록스 라이벌', 'L을 가져가 설명회']},
+    42: {origin: "게임 인사 GG를 바꿔 말한 표현. 저라뎃(JUSTLIKETHAT) 채널의 유래 편집 영상(2026-02-03)이 있으나 처음 말한 날짜는 미확인. 왜요쌤의 곡 '줴줴이야'는 2026-11-30 발매.", sources: ['https://luckyvicky.moamoang.co.kr/trends/jwe-jwe-iya-meaning/', 'https://www.memenews.kr/memes/16'], keywords: ['저라뎃', 'JUSTLIKETHAT', '왜요쌤', '원더재빈', 'ㅈㅈㅇㅇ', '티원', '요오이', '닌 나가라']},
+    43: {origin: "머무르(MEOMURU)의 싱글 '꿈꾸던 어른이 되었나요?'(2026-06-23 발매). 보컬은 Suno로 생성했다고 앨범 소개에 밝힘. 2026-11-29 인기가요 1위.", sources: ['https://luckyvicky.moamoang.co.kr/trends/meomuru-dreamed-of-adult/'], keywords: ['Suno', 'AI 보컬', '머무르 인기가요', '인기가요 1위']},
+    50: {origin: "유튜브 채널 '이순채'의 2026-11-25 영상 '이삭토스트 1인칭 알바생 시점'.", sources: ['https://www.memenews.kr/memes/29'], keywords: ['이순채 선생님', '현실판 토스트 타이쿤', 'K-스폰지밥']}
+  }
+};
+function applyKeywordNotes(memes) {
+  for (const m of memes) {
+    const n = KEYWORD_NOTES.memes[m.rank];
+    if (!n) continue;
+    m.aliases = [...new Set([...m.aliases, ...n.keywords])];
+    m.originNote = n;
+  }
+}
