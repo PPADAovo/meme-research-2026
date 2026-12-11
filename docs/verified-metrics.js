@@ -91,7 +91,13 @@ const NEW_KEYWORDS_20261211 = [
   {rank: 63, name: '모기 잡기·Mosquito Squish 필터', aliases: ['모기 잡기', '모기잡기', 'Mosquito Squish', '모기 필터'], summary: '필터를 이용한 참여형 숏폼 놀이.', confirmed: '추가 요청 때 받은 설명. 출처 확인 전', sources: []},
   {rank: 64, name: '엘링 홀란 밈', aliases: ['엘링 홀란', '홀란', '홀란드', 'Haaland', '홀란 역전골'], summary: "월드컵 역전골 등 경기 장면이 밈·리액션 영상으로 퍼진 사례. 틱톡 '이어 온 틱톡 2026' 국내 주요 트렌드 2위. 대표 장면은 아직 특정하지 않음.", confirmed: '기사 확인', sources: ['https://www.mydaily.co.kr/page/view/2026120716002742166']},
   {rank: 65, name: '라우럴·지수 Louder', month: '11월', monthNote: '2026-12-11 조사 · 2026-11-08 SBS 인기가요 방송 직후 확산(정리 글 기준)', aliases: ['라우럴', 'Louder', '지수 라우럴', 'Jisoo Louder', '라우럴 딸깍', '붐업추', '지수'], summary: "지수가 SBS 인기가요 'ADDICTED' 무대 전 호응을 청하며 한 말 'Louder'(2026-11-08 방송)를 발음대로 따라 하는 밈.", confirmed: '정리 글 확인', sources: ['https://luckyvicky.moamoang.co.kr/trends/jisoo-louder-meme/']},
-  {rank: 66, name: '라을라', aliases: ['라을라'], summary: "하품이나 실수를 성악가 같은 소리로 넘기는 밈. '라우럴'과는 별개.", confirmed: '추가 요청 때 받은 설명. 출처 확인 전', sources: []}
+  {rank: 66, name: '라을라', aliases: ['라을라'], summary: "하품이나 실수를 성악가 같은 소리로 넘기는 밈. '라우럴'과는 별개.", confirmed: '추가 요청 때 받은 설명. 출처 확인 전', sources: []},
+  // 67번: 2026-12-11 추가(사용자 요청 '상동호수공원 어디로 가요').
+  {rank: 67, name: '상동호수공원 어디로 가요', month: '8~10월', monthNote: '2026-12-11 조사 · 8월 중순 X(트위터) 게시물에서 문구 확산 확인, 10월 13일 감스트가 방송에서 다시 재연, 10월 말 리믹스 쇼츠 게시',
+    aliases: ['상동호수공원 어디로 가요', '상동호수공원', '상동 호수공원', '어머니 상동호수공원 어디로 가요', '어머니 상동호수공원', '오케이 감사드리고', '이쪽 방향이라고', '달달달달', '감스트', '감스트 상동호수공원', '감스트 전동 스쿠터', '인디기', '청동호수공원'],
+    summary: "BJ 감스트가 2017-06-18 전동 스쿠터 라이딩 방송에서 행인에게 길을 묻던 장면 '어머니, 상동호수공원 어디로 가요? → 이쪽 방향이라고? → 오케이 감사드리고~ 달달달달'. 2026년에 문구 따라 쓰기·리믹스로 다시 유행했고 감스트 본인도 10월에 재연. 상동호수공원은 경기도 부천시에 있는 공원.",
+    confirmed: '위키·커뮤니티 글·쇼츠 설명 확인(원본 방송 영상은 직접 확인하지 않음)',
+    sources: ['https://namu.wiki/w/%EC%83%81%EB%8F%99%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90', 'https://www.youtube.com/shorts/DeKzjNdHnqY', 'https://www.fmkorea.com/10443439820', 'https://x.com/juncotton_s2/status/2088208899312865700']}
 ];
 VERIFIED_METRICS.push(...NEW_KEYWORDS_20261211.map(k => ({month: '', ...k, posts: [], pending: true, tags: [], loose: [], tag_counts: {}, sound_counts: {}, totals: {}, excluded: {}})));
 
