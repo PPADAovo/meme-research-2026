@@ -144,3 +144,37 @@ const SANGDONG_POSTS = [{"platform": "YouTube", "id": "o-nMYZaeAnc", "kind": "�
   m.monthNote += ' · 유튜브 패러디 쇼츠는 11~12월에도 계속 게시(등록분 기준)';
   m.excluded = {"게시일·조회수 확인 중 다른 영상으로 넘어가 값이 불확실(ZF94KPAUtU8)": 1, "제목이 공원 이름뿐이라 밈 문구 미확인(UViBovhZ8LE)": 1, "2026년 이전 게시(azqZVLIxRYE, 2년 전)": 1};
   m.socialResearchNote = '2026-12-11 1차 수집: 유튜브 검색 상위 쇼츠 중 원문 화면에서 게시일·조회수를 확인한 10개만 등록(원본 방송 1개 포함, 2017년 게시라 2026년 이전으로 표시). 밈 문구는 제목 기준 확인이며 영상 전체 시청은 하지 않음. 좋아요는 반올림 표시만 보여 미기재. 틱톡·인스타그램 게시물은 아직 수집 전.'; } }
+
+// 68번: 사용자 요청으로 추가. 근거: source/arrest-challenge-2026-12-11.json
+VERIFIED_METRICS.push({
+  "rank": 68,
+  "name": "체포하겠어·아일릿",
+  "aliases": [
+    "체포하겠어",
+    "체포하겠어 챌린지",
+    "체포하겠어챌린지",
+    "You're Under Arrest",
+    "You’re Under Arrest",
+    "You_re_Under_Arrest",
+    "아일릿",
+    "ILLIT",
+    "취뽀하겠어",
+    "소원 개사 챌린지"
+  ],
+  "month": "10~11월",
+  "monthNote": "2026-12-11 조사 · 10월 신곡의 손가락 총 안무와 소원 개사 챌린지. 최초 게시일은 미확인.",
+  "summary": "아일릿의 '체포하겠어 (You're Under Arrest)'에 맞춰 손가락 총 안무를 따라 하는 챌린지. '취뽀하겠어' 등 자신의 소원을 넣는 개사 영상으로도 확산.",
+  "confirmed": "밈 정리 글과 유튜브 챌린지 검색 색인 확인. 플랫폼 전체 표시량·게시물 목록은 수집 대기.",
+  "sources": [
+    "https://www.instablank.com/meme/297",
+    "https://www.youtube.com/watch?v=lAJULh8n8eU"
+  ],
+  "pending": true,
+  "tags": [],
+  "loose": [],
+  "tag_counts": {},
+  "sound_counts": {},
+  "totals": {},
+  "excluded": {},
+  "posts": []
+});
