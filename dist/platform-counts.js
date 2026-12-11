@@ -122,3 +122,30 @@ function applyKeywordNotes(memes) {
     m.originNote = n;
   }
 }
+
+// 2026-12-11 인스타그램 표시값: 로그인한 검색창에 #태그를 입력했을 때 제안 목록에 나오는 '게시물 N' 값.
+// '500+' 같은 표시는 숫자만 적고(실제는 그 이상), '100개 미만'은 label로 적어 합계에서 뺍니다.
+// 다음 최신화 때는 아래 값을 고치거나 위 PLATFORM_COUNTS 본문으로 옮겨도 됩니다.
+const IG_COUNTS_20261211 = {
+  48: {'예능의기원': {posts: null, label: '100 미만'}},
+  49: {'얼음공부': {posts: null, label: '100 미만'}, '얼음공부챌린지': {posts: null, label: '100 미만'}, '얼음공부법': {posts: null, label: '100 미만'}},
+  50: {'이순채': {posts: 500}},
+  51: {'배우도전1일차': {posts: 100}, '배우도전': {posts: 500}, '배우도전2일차': {posts: null, label: '100 미만'}},
+  52: {'윤정아챌린지': {posts: 100}},
+  53: {'버터떡': {posts: 69000}},
+  54: {'앙탈챌린지': {posts: 10000}},
+  55: {'캐치캐치': {posts: 19000}},
+  57: {'레드레드': {posts: 14000}, 'redred': {posts: 129000}},
+  58: {'잇츠미': {posts: 18000}},
+  62: {'식스세븐': {posts: 100}},
+  65: {'라우럴': {posts: 500}}
+};
+for (const [rank, tags] of Object.entries(IG_COUNTS_20261211)) {
+  const pc = PLATFORM_COUNTS.memes[rank];
+  pc.tag_counts.Instagram = {...(pc.tag_counts.Instagram || {}), ...Object.fromEntries(Object.entries(tags).map(([t, v]) => [t, {...v, checked: '2026-12-11'}]))};
+  for (const t of Object.keys(tags)) if (!pc.tags.includes(t)) pc.tags.push(t);
+}
+// 인스타 #redred는 곡 발매 전의 일반 게시물(와인 등)이 섞여 합계에서 뺍니다.
+PLATFORM_COUNTS.memes[57].looseBy = {Instagram: ['redred']};
+// #잇츠미는 같은 이름의 브랜드·업체 게시물이 섞여 유튜브·인스타 모두 합계에서 뺍니다.
+PLATFORM_COUNTS.memes[58].loose = ['잇츠미'];
