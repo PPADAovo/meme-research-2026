@@ -9,6 +9,7 @@
 
 - dist/index.html: 화면 및 1~44번, 48번 내장 JSON
 - dist/verified-metrics.js: 45~47번 데이터·통계, 46번 확장 수집 목록, 45~47번 유행 시기
+- dist/platform-counts.js: 45번 이후 키워드의 플랫폼 표시량(해시태그·음원). 통계 카드와 왼쪽 목록 숫자가 이 값으로 계산됨. 최신화는 이 파일을 고침
 - dist/search.js: 검색
 - source/: 조사 근거
 - docs/: GitHub Pages 배포 파일
@@ -38,3 +39,5 @@ GitHub Pages가 main 브랜치 /docs 폴더를 자동 배포합니다. 별도 wo
 50번 이삭토스트(2026-12-10 추가): dist/verified-metrics.js의 ISAAC_TOAST_POSTS(2026-11-25 원본 업로드 이후 게시물 · 유튜브 172·틱톡 122·인스타그램 82), 근거는 source/isaac-toast-2026-12-10.json.
 51번 1일차 연기 챌린지(2026-12-10 추가, '배우 도전 1일차' 형식): dist/verified-metrics.js의 ACTING_DAY1_POSTS(2026년 6월 이후 · 유튜브 153·틱톡 99·인스타그램 49), 근거는 source/acting-day1-2026-12-10.json.
 두 키워드의 틱톡 좋아요·조회수는 원문 페이지 접속 제한으로 대부분 미확인입니다.
+
+2026-12-11: 45~51번 통계를 1~44번과 같은 카드 형식으로 통일. 긴 조사 설명은 '조사 메모'로 접음. 유튜브·틱톡 태그 표시량은 아직 미확인이며 CLAUDE.md의 '자동 최신화' 절차로 채웁니다.

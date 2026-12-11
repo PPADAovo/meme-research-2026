@@ -1,3 +1,3 @@
 const fs = require('node:fs');
-for (const name of ['index.html','search.js','verified-metrics.js']) fs.copyFileSync('dist/'+name,'docs/'+name);
+for (const name of ['index.html','search.js','verified-metrics.js','platform-counts.js']) fs.copyFileSync('dist/'+name,'docs/'+name);
 console.log('Published files synchronized: dist -> docs');
