@@ -94,3 +94,40 @@ const NEW_KEYWORDS_20261211 = [
   {rank: 66, name: '라을라', aliases: ['라을라'], summary: "하품이나 실수를 성악가 같은 소리로 넘기는 밈. '라우럴'과는 별개.", confirmed: '추가 요청 때 받은 설명. 출처 확인 전', sources: []}
 ];
 VERIFIED_METRICS.push(...NEW_KEYWORDS_20261211.map(k => ({month: '', ...k, posts: [], pending: true, tags: [], loose: [], tag_counts: {}, sound_counts: {}, totals: {}, excluded: {}})));
+
+// 52~66번 유행 시기·설명 보강(2026-12-11 조사). month가 없는 번호는 시기를 확인하지 못한 것입니다.
+const KEYWORD_MONTHS_20261211 = {
+  52: {month: '1~2월', monthNote: '2026-12-11 조사 · 1월 22일·30일 트렌드 글에서 유행 중으로 소개, 2월 말 뉴스레터에도 등장',
+    summary: "'윤정아 윤정아 / 왜요 쌤 왜요 쌤 / 피아노방에서 뭐 먹지 말랬지 / 죄송해요 쌤' 노래에 맞춰 추는 챌린지. 한 초등학생의 릴스(@j1_xun3)에서 시작했고, 가사는 정이랑 유튜브 '쇼팽피아노학원' 상황극의 학생 '서윤정'에서 따온 것. 배우 고윤정이 참여하며 더 퍼짐. 틱톡 '이어 온 틱톡 2026' 국내 주요 트렌드 포함.",
+    confirmed: '기사·뉴스레터 확인', sources: ['https://gogumafarm.kr/?p=49049', 'https://maily.so/trendaword/posts/g1o4g47love', 'https://www.etnews.com/20261207000281'],
+    aliases: ['윤정아 챌린지', '윤정아챌린지', '윤정아', '왜요 쌤', '왜요쌤', '윤정아 왜요쌤', '쇼팽피아노학원', '휘아노학원', '정이랑', '죄송해요 쌤', '피아노 학원 상황극']},
+  53: {month: '3월', monthNote: '2026-12-11 조사 · 2월 초 SNS에서 화제 시작, 3월 7~16일 검색 급상승과 편의점·프랜차이즈 출시',
+    sources: ['https://dategom.com/?p=25340', 'https://v.daum.net/v/20260310183452367', 'https://www.etnews.com/20261207000281']},
+  54: {month: '2025년 10~12월', monthNote: '2026-12-11 조사 · OVERDRIVE 2025-10-13 발매 직후 챌린지 시작, 12월 음원 역주행. 2026년 3월에도 틱톡 차트 상위',
+    summary: "투어스 미니 4집 'play hard' 타이틀곡 'OVERDRIVE'(2025-10-13 발매) 후렴에 맞춰 어깨를 흔드는 춤. 연말 시상식 패러디와 음원 역주행으로 이어졌고 2026년 3월 기준 틱톡 영상 230만 개 돌파.",
+    sources: ['https://www.starnewskorea.com/music/2025/10/21/2025102109135590560', 'https://www.asiae.co.kr/en/article/2026031709451505193', 'https://www.mydaily.co.kr/page/view/2026120716002742166']},
+  57: {month: '5~7월', monthNote: '2026-12-11 조사 · 뮤직비디오 4월 20일 공개, 써클 주간 디지털 차트 1위가 5월 23일~7월 11일 주에 집중, 틱톡 한국 여름 노래 1위'},
+  58: {month: '5월', monthNote: '2026-12-11 조사 · 4월 30일 발매, 5월 중순 밈 활용 기사. 7월에도 틱톡 바이럴 50 순위권',
+    summary: "아일릿 미니 4집 타이틀곡 'It's Me'(2026-04-30 발매) 챌린지. \"너의 최애는 바로 나야\" 구절이 밈·패션·일상 영상으로 넓어짐.",
+    confirmed: '기사 확인', sources: ['https://www.fnnews.com/news/202605181047382782', 'https://enews.imbc.com/News/ViewAmp/524937']},
+  59: {summary: "프랑스 가수 아야 나카무라가 2018년 낸 곡. 댄스 챌린지와 여름 휴양지·패션 영상의 배경음악으로 다시 유행해 틱톡 2026 국내 인기 음원 7위. 국내에서 유행한 달은 확인하지 못함.",
+    confirmed: '기사 확인(유행 월 미확인)', sources: ['https://enews.imbc.com/News/ViewAmp/527317']},
+  60: {month: '1월', monthNote: '2026-12-11 조사 · 문구는 2025년 12월부터 퍼졌고 새해 직후 인스타그램·틱톡에서 유행',
+    summary: "2016년 사진·필터·패션을 다시 꺼내 올리는 회고 유행. 'Back to 2016', '2016 사진 챌린지'로도 불림.",
+    confirmed: '기사 확인', sources: ['https://amp.knowyourmeme.com/memes/2016-trend-2026-is-the-new-2016', 'https://maily.so/marketingrecipe/posts/wdr94179zlx'],
+    aliases: ['2026 is the new 2016', 'Back to 2016', '2016 사진 챌린지', '2016년 코어', '2016 감성', '2016']},
+  61: {month: '2월', monthNote: '2026-12-11 조사 · 동물원이 2월 5일 소개 글을 올린 뒤 2월 중순 전 세계로 확산',
+    summary: "일본 지바현 이치카와시 동식물원의 새끼 일본원숭이 '펀치'. 어미에게 버려져 오랑우탄 인형을 안고 다니는 영상이 퍼졌고 같은 이케아 인형이 품절됨.",
+    confirmed: '기사 확인', sources: ['https://www.twig24.com/news/2026/02/19/20260219500092', 'https://www.insight.co.kr/news/544413'],
+    aliases: ['아기 원숭이 펀치', '원숭이 펀치', '펀치', '힘내라 펀치', '이케아 오랑우탄 인형', 'Punch the monkey', 'パンチ']},
+  62: {month: '2025년', monthNote: '2026-12-11 조사 · 해외 기준 2025년 유행, 2026년 1월에는 식는 중이라는 기사. 국내에서 유행한 달은 미확인',
+    summary: "래퍼 Skrilla의 곡 'Doot Doot (6 7)'에서 나온 구호 '6-7'을 외치며 두 손을 저울처럼 움직이는 유행.",
+    confirmed: '해외 기사 확인(국내 시기 미확인)', sources: ['https://fortune.com/2026/01/09/what-is-6-7-secret-world-of-children-social-life-history/?rand=8593'],
+    aliases: ['6-7', '식스세븐', '식스세븐 챌린지', 'six seven', '67', 'Doot Doot', 'Skrilla']},
+  64: {month: '6~7월', monthNote: '2026-12-11 조사 · 2026 월드컵 기간의 역전골 장면. 정확한 경기일은 미확인'},
+  66: {month: '5월', monthNote: '2026-12-11 조사 · 2026-05-12 트렌드 뉴스레터에서 소개',
+    summary: "하품할 때 성대가 열리며 나는 소리를 흉내 낸 말. 사무실에서 하품하다 이런 소리가 났다는 이야기에서 퍼져, 성악 같은 하품 소리 겨루기와 감탄 표현으로 쓰임. '라우럴'과는 별개.",
+    confirmed: '뉴스레터·용어 사전 확인', sources: ['https://maily.so/trendaword/posts/1do1dw90ox6', 'https://www.yugacrew.com/yugawiki/%EB%9D%BC%EC%9D%84%EB%9D%BC'],
+    aliases: ['라을라', '라을라 하품', '성악 하품']}
+};
+for (const m of VERIFIED_METRICS) if (KEYWORD_MONTHS_20261211[m.rank]) Object.assign(m, KEYWORD_MONTHS_20261211[m.rank]);
