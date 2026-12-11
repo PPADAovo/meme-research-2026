@@ -81,9 +81,9 @@ function applyPlatformCounts(memes) {
       const tags = counted.reduce((s, [, v]) => s + v.posts, 0);
       const sounds = Object.values(sc).reduce((s, n) => s + (n || 0), 0);
       const listed = m.posts.filter(p => p.platform === k);
-      const known = Object.keys(tc).length > 0 || Object.keys(sc).length > 0;
+      const known = (m.expandedMetrics ? counted.length > 0 : Object.keys(tc).length > 0) || Object.keys(sc).length > 0;
       // 표시량을 확인한 플랫폼은 태그·음원으로 찾은 게시물을 다시 더하지 않습니다.
-      const extra = known ? listed.filter(p => !viaTag(p)).length : listed.length;
+      const extra = known ? (m.expandedMetrics ? 0 : listed.filter(p => !viaTag(p)).length) : listed.length;
       const single = Math.max(0, ...counted.map(([, v]) => v.posts), ...Object.values(sc));
       m.totals[k] = {
         tags, sounds, extra, sum: tags + sounds + extra, floor: Math.max(single, extra),
@@ -152,3 +152,10 @@ for (const [rank, tags] of Object.entries(IG_COUNTS_20261211)) {
 PLATFORM_COUNTS.memes[57].looseBy = {Instagram: ['redred']};
 // #잇츠미는 같은 이름의 브랜드·업체 게시물이 섞여 유튜브·인스타 모두 합계에서 뺍니다.
 PLATFORM_COUNTS.memes[58].loose = ['잇츠미'];
+
+// 2026-12-11 추가 직접 확인. 주제 페이지·보도 수치는 이 태그 합계에 섞지 않습니다.
+for (const [rank, tag, posts, approximate] of [[52,'윤정아챌린지',140,false],[54,'앙탈챌린지',5000,true],[56,'배드챌린지',387,false],[58,'잇츠미',6000,true],[62,'식스세븐',828,false],[68,'체포하겠어',12000,true]]) {
+ const pc = PLATFORM_COUNTS.memes[rank] ||= {tags:[],loose:[],tag_counts:{},sound_counts:{}};
+ if (!pc.tags.includes(tag)) pc.tags.push(tag);
+ pc.tag_counts.YouTube ||= {}; pc.tag_counts.YouTube[tag] = {posts, approximate, checked:'2026-12-11', source:'https://www.youtube.com/hashtag/'+encodeURIComponent(tag)};
+}
