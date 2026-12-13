@@ -50,7 +50,14 @@ details.note{margin:12px 24px 0;color:var(--muted);font-size:13px}details.note s
 .tools input[type=search]{min-width:0;flex:1 1 100%}.more{margin:0 16px 32px;width:calc(100% - 32px)}}
 .verified-summary{width:100%;font-size:14px}.verified-summary p{margin:6px 0 12px}.verified-summary a{color:#fff;text-decoration:underline}.verified-scroll{overflow-x:auto}.verified-summary table{width:100%;border-collapse:collapse;text-align:left;min-width:540px}.verified-summary th,.verified-summary td{padding:10px;border:1px solid #ffffff55}.verified-summary small{font-size:13px}.verified-summary strong{font-weight:700}
 .mo{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:9px;background:#eef0f3;color:var(--muted);font-size:11px;font-weight:500;white-space:nowrap;vertical-align:1px}.when{margin:2px 0 4px;font-size:13px}.when b{font-weight:600}.when small{color:inherit;opacity:.75}
-.related{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:12px}.related>span{font-size:12px;color:#dfebfa;margin-right:3px}.related button{background:#ffffff12;border:1px solid #ffffff60;color:white;font-size:13px;padding:5px 11px;max-width:100%;overflow-wrap:anywhere}.related button:hover,.related button[aria-pressed=true]{background:white;color:var(--accent)}.related b{margin-left:6px;font-variant-numeric:tabular-nums}.related button:focus-visible{outline:2px solid #ffd477;outline-offset:2px}#tracks select{max-width:100%;padding:6px;color:#183651;background:white;border-radius:6px}#tracks{color:#dfebfa;font-size:12px}.track{color:#175d74;font-weight:600;overflow-wrap:anywhere}</style>
+.related{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:12px}.related>span{font-size:12px;color:#dfebfa;margin-right:3px}.related button{background:#ffffff12;border:1px solid #ffffff60;color:white;font-size:13px;padding:5px 11px;max-width:100%;overflow-wrap:anywhere}.related button:hover,.related button[aria-pressed=true]{background:white;color:var(--accent)}.related b{margin-left:6px;font-variant-numeric:tabular-nums}.related button:focus-visible{outline:2px solid #ffd477;outline-offset:2px}#tracks select{max-width:100%;padding:6px;color:#183651;background:white;border-radius:6px}#tracks{color:#dfebfa;font-size:12px}.track{color:#175d74;font-weight:600;overflow-wrap:anywhere}
+.totals{margin:12px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:10px;background:#fff;color:#153452;padding:13px 0;font-variant-numeric:tabular-nums}
+.totals>div{padding:0 16px;min-width:0}.totals>div+div{border-left:1px solid #dce6ef}
+.totals span,.totals small{display:block;font-size:12px;color:#49637c}.totals b{display:block;font-size:clamp(16px,1.55vw,25px);letter-spacing:-.03em;overflow-wrap:anywhere;margin:3px 0}
+.totals span{font-weight:700;color:#24496c;font-size:14px}.totals i{font-style:normal;color:#da4264}
+.totals small{line-height:1.55}.totals small strong{font-size:14px;color:#153452}
+@media(max-width:1000px){.totals{grid-template-columns:1fr;gap:8px}.totals>div{display:grid;grid-template-columns:110px 1fr;align-items:center}.totals>div+div{border:0;border-top:1px solid #e1e8ee;padding-top:8px}.totals b{text-align:right}.totals small{grid-column:1/-1}}
+</style>
 <div class="app">
 <aside><header><h1>2026 밈 게시물 모음</h1>
 <p id="collection-status">밈 68개 · 관련 검색어 295개</p>
@@ -58,7 +65,7 @@ details.note{margin:12px 24px 0;color:var(--muted);font-size:13px}details.note s
 <div class="sortbar"><button data-nav="rank" aria-pressed="true">순번</button><button data-nav="posts" aria-pressed="false">게시물순</button><button data-nav="views" aria-pressed="false">조회수순</button></div>
 </header><nav id="nav" aria-label="밈 목록"></nav></aside>
 <main>
-<section class="top"><h2 id="name"></h2><div class="when" id="when"></div><div class="al" id="aliases"></div><div class="related" id="related" role="group" aria-label="관련 검색어로 게시물 보기"></div><div class="related" id="tracks"></div><div class="stats" id="stats"></div></section>
+<section class="top"><h2 id="name"></h2><div class="totals" id="totals" aria-label="전체 기간 수집 게시물 합계"></div><div class="when" id="when"></div><div class="al" id="aliases"></div><div class="related" id="related" role="group" aria-label="관련 검색어로 게시물 보기"></div><div class="related" id="tracks"></div><div class="stats" id="stats"></div></section>
 <div class="tools">
 <button data-pf="all">전체</button><button class="chip-y" data-pf="YouTube">유튜브 쇼츠·영상</button><button class="chip-i" data-pf="Instagram">인스타 릴스·게시물</button><button class="chip-t" data-pf="TikTok">틱톡</button>
 <span class="grow"></span>
@@ -88,6 +95,41 @@ const state = {meme: 0, platform: 'all', sort: 'views', q: '', shown: 60, navSor
 const nav = document.getElementById('nav');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
+function summarizePosts(posts) {
+  const unique = new Map();
+  for (const p of posts) {
+    const id = p.platform === 'YouTube'
+      ? p.url.match(/(?:v=|shorts\/|youtu.be\/|\/live\/)([\w-]{11})/)?.[1]
+      : p.url.match(/\/(?:reel|reels|p|video|photo|tv)\/([\w-]+)/)?.[1];
+    const key = p.platform+':'+(id || p.id || p.url);
+    if (!unique.has(key)) unique.set(key,{});
+    const row = unique.get(key);
+    for (const field of ['likes','views']) {
+      if (!Number.isFinite(p[field])) continue;
+      const old = row[field];
+      const approx = !!p[field+'Approx'];
+      const date = p.checked || '';
+      if (!old || date > old.date || (date === old.date && old.approx && !approx))
+        row[field] = {value:p[field],approx,date};
+    }
+  }
+  const result = {count:unique.size};
+  for (const field of ['likes','views']) {
+    const values = [...unique.values()].map(r=>r[field]).filter(Boolean);
+    result[field] = {sum:values.reduce((s,x)=>s+x.value,0), known:values.length, approx:values.some(x=>x.approx)};
+  }
+  return result;
+}
+const siteTotals = summarizePosts(DATA.memes.flatMap(m=>m.posts));
+function showTotals(m) {
+  const topic = m.postTotals ??= summarizePosts(m.posts);
+  const num = n=>n.toLocaleString('ko-KR');
+  const format = (x,unit)=> x.known ? (x.approx?'약 ':'')+num(x.sum)+unit : '미확인';
+  const metric = (field,label,unit)=>'<div><span>'+label+'</span><b>'+format(topic[field],unit)+'</b><small>확인 '+num(topic[field].known)+'건</small><small>사이트 전체 <strong>'+format(siteTotals[field],unit)+'</strong> · '+num(siteTotals[field].known)+'건 확인</small></div>';
+  document.getElementById('totals').innerHTML =
+    metric('likes','<i>♥</i> 좋아요 합계','개') + metric('views','조회수 합계','회') +
+    '<div><span>총 게시물 수</span><b>'+num(topic.count)+'개</b><small>이 키워드 · 전체 기간</small><small>사이트 전체 <strong>'+num(siteTotals.count)+'개</strong> · 중복 제외</small></div>';
+}
 function counts(m) {
   const c = {YouTube: 0, Instagram: 0, TikTok: 0, views: 0, likes: 0};
   for (const p of m.posts) { c[p.platform]++; c.views += p.views || 0; c.likes += p.likes || 0; }
@@ -125,20 +167,17 @@ function drawMain() {
   document.getElementById('name').textContent = m.rank + '. ' + m.name;
   document.getElementById('when').innerHTML = m.month ? `유행 시기 <b>${esc(m.month)}</b>${m.monthNote ? ` <small>· ${esc(m.monthNote)}</small>` : ''}` : '';
   document.getElementById('aliases').textContent = '함께 찾은 표기: ' + m.aliases.join(' · ');
+  showTotals(m);
   drawRelated(m);
   const c = m.c, T = m.totals || {};
   const tot = k => (T[k] || {}).sum || 0;
   const all = tot('YouTube') + tot('Instagram') + tot('TikTok');
   const floor = ['YouTube','Instagram','TikTok'].reduce((s, k) => s + ((T[k] || {}).floor || 0), 0);
-  const ttViews = (T.TikTok || {}).tag_views || 0;
-  const listedOther = m.posts.filter(p => p.platform !== 'TikTok' || !p.via.some(v => v.startsWith('#'))).reduce((s, p) => s + (p.views || 0), 0);
   const unk = ['YouTube','Instagram','TikTok'].filter(k => (T[k] || {}).unknown);
   const card = (k, label) => `<div class="stat"><small>${label}</small><b>${m.expandedMetrics && (T[k]||{}).unknown && !tot(k) ? '미확인' : fmt(tot(k))+'개'}</b><small>${(T[k]||{}).unknown ? '태그·음원 미확인' : `태그 ${!(T[k]||{}).tags && Object.values((m.tag_counts||{})[k]||{}).some(v => v.label) ? Object.values(m.tag_counts[k]).find(v => v.label).label : fmt((T[k]||{}).tags||0)} + 음원 ${m.expandedMetrics && !(T[k]||{}).sounds ? '미확인' : fmt((T[k]||{}).sounds||0)}`} + 제목·검색 ${fmt((T[k]||{}).extra||0)} · 목록 ${c[k].toLocaleString('ko-KR')}개</small></div>`;
   document.getElementById('stats').innerHTML =
     `<div class="stat big"><small>플랫폼 표시량 참고 합계 · 전체 기간</small><b>${fmt(all)}개</b><small>중복·반올림 포함 참고값 · 확인해 등록한 목록 ${m.posts.length.toLocaleString('ko-KR')}개${unk.length ? ` · ${unk.map(k => P[k][1]).join('·')} 태그 수 미확인(0 아님)` : ''}</small></div>` +
-    card('YouTube', '유튜브') + card('Instagram', '인스타') + card('TikTok', '틱톡') +
-    `<div class="stat"><small>조회수</small><b>${m.posts.some(p=>p.viewsApprox)?'약 ':''}${fmt(ttViews + listedOther)}</b><small>${ttViews ? '틱톡 태그 누적 + 목록 영상' : '목록 영상 중 확인된 값'} · 주제 전체 합계 아님</small></div>` +
-    `<div class="stat"><small>좋아요 (목록)</small><b>${m.posts.some(p=>p.likesApprox)?'약 ':''}${m.posts.some(p=>p.likes!=null)?fmt(c.likes):'미확인'}</b><small>수치 확인 ${m.posts.filter(p=>p.likes!=null).length}개 영상</small></div>`;
+    card('YouTube', '유튜브') + card('Instagram', '인스타') + card('TikTok', '틱톡');
   if (m.topicMetric) document.getElementById('stats').innerHTML += `<div class="stat"><small>인스타 주제 페이지 · 2026-12-11</small><b>${esc(m.topicMetric.label)} 릴스</b><small>해시태그 수와 다른 범위 · 합산 제외 · <a href="https://www.instagram.com/popular/${encodeURIComponent(m.topicMetric.tag)}/" target="_blank" rel="noopener noreferrer">출처</a></small></div>`;
   for(const s of m.currentSoundMetrics || []) document.getElementById('stats').innerHTML += `<div class="stat"><small>${esc(s.platform)} · 단일 음원 사용량</small><b>${s.approximate?'약 ':''}${s.posts.toLocaleString('ko-KR')}개</b><small>${esc(s.label)}<br>${esc(s.checked)} 확인 · 전체 기간 · <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">음원 출처</a><br>태그·음원 참고 합계에 포함 · 전체 챌린지 규모 아님</small></div>`;
   for (const r of m.reportedMetrics || []) document.getElementById('stats').innerHTML += `<div class="stat"><small>${esc(r.platform)} · 기사에 기록된 수치</small><b>${fmt(r.value)}${esc(r.unit)} 초과</b><small>${esc(r.label)}<br>${esc(r.asOf)} 기준 · 현재 수치·목록 합계에 미포함 · <a href="${esc(r.source)}" target="_blank" rel="noopener noreferrer">기사 출처</a></small></div>`;
