@@ -166,3 +166,4 @@ const SOCIAL_SOUNDS_20261211 = [{"rank":68,"label":"체포하겠어 / ILLIT","po
 for(const [rank,tags]of Object.entries(SOCIAL_TAGS_20261211)){const pc=PLATFORM_COUNTS.memes[rank];pc.tag_counts.Instagram={...(pc.tag_counts.Instagram||{}),...tags};for(const tag of Object.keys(tags))if(!pc.tags.includes(tag))pc.tags.push(tag);}
 PLATFORM_COUNTS.memes[52].looseBy={...(PLATFORM_COUNTS.memes[52].looseBy||{}),Instagram:['윤정아']};
 for(const s of SOCIAL_SOUNDS_20261211){const pc=PLATFORM_COUNTS.memes[s.rank];pc.sound_counts[s.platform]||={};pc.sound_counts[s.platform][s.label]=s.posts;}
+for (const rank of [59,60,61,63,64,66]) PLATFORM_COUNTS.memes[rank] ??= {tags:[],loose:[],tag_counts:{},sound_counts:{}};
