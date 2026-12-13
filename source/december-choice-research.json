@@ -1594,6 +1594,24 @@
    "via": [
     "검색 · 이런 선택을 해버려 노래"
    ]
+  },
+  {
+   "platform": "YouTube",
+   "kind": "쇼츠",
+   "id": "k03Ibmb6gUI",
+   "url": "https://www.youtube.com/shorts/k03Ibmb6gUI",
+   "source": "https://www.youtube.com/shorts/k03Ibmb6gUI",
+   "title": "우리는 여기서 이런 선택을 해버려",
+   "via": [
+    "악마의 편집 이런 선택",
+    "2026-12-13 원문 확인"
+   ],
+   "before": false,
+   "undated": false,
+   "author": "아마데우스",
+   "date": "2026-12-10",
+   "views": 1049,
+   "likes": 7
   }
  ],
  "pending": false,
@@ -1721,6 +1739,15 @@
    "qao_OhNESRA",
    "uybmEvxOwuM",
    "vpPECE_5iB0"
+  ],
+  "악마의 편집 이런 선택": [
+   "40NFn0IJj40",
+   "96mNrENeTtg",
+   "8tBPU6SOl60",
+   "p_D1OzSLhqc",
+   "adPx76YduDQ",
+   "k03Ibmb6gUI",
+   "3BDrvUv7SQ8"
   ]
  }
 }
