@@ -394,7 +394,7 @@
   {
    "platform": "Instagram",
    "id": "DgekZLREqd4",
-   "kind": "사진",
+   "kind": "여러 장",
    "title": "난 이런 선택을 해버려🎂",
    "author": "주우재 / ophen28",
    "date": "2026-12-02",
@@ -409,12 +409,13 @@
    "before": false,
    "undated": false,
    "likesApprox": false,
-   "source15": "인스타 공개 임베드"
+   "source15": "인스타 공개 임베드",
+   "viewsStatus": "미공개"
   },
   {
    "platform": "Instagram",
    "id": "Dggos2tkhqM",
-   "kind": "사진",
+   "kind": "여러 장",
    "title": "난 오늘저녁 이런 선택을 해버려",
    "author": "시보야 / 15ya.baby",
    "date": "2026-12-03",
@@ -429,7 +430,8 @@
    "before": false,
    "undated": false,
    "likesApprox": false,
-   "source15": "인스타 공개 임베드"
+   "source15": "인스타 공개 임베드",
+   "viewsStatus": "미공개"
   },
   {
    "rank": 48,
@@ -440,7 +442,7 @@
    "author": "shoot_for_love",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 9473,
    "likes": 160,
    "url": "https://www.tiktok.com/@shoot_for_love/video/7714553978796657942",
    "source": "https://www.tiktok.com/@shoot_for_love/video/7714553978796657942",
@@ -449,7 +451,10 @@
     "12월 확인 · 정확한 일자 미확인"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -460,7 +465,7 @@
    "author": "user9395341994654",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 154,
    "likes": 0,
    "url": "https://www.tiktok.com/@user9395341994654/video/7714599040943394066",
    "source": "https://www.tiktok.com/@user9395341994654/video/7714599040943394066",
@@ -470,7 +475,10 @@
     "분할 업로드 · 원제작자 여부 미확인"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -481,7 +489,7 @@
    "author": "ddalkun",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 4021,
    "likes": 17,
    "url": "https://www.tiktok.com/@ddalkun/video/7715275436699225364",
    "source": "https://www.tiktok.com/@ddalkun/video/7715275436699225364",
@@ -491,7 +499,10 @@
     "기존 조사란에서 목록으로 반영"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -502,7 +513,7 @@
    "author": "jeju_sk_fc",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 460700,
    "likes": 24100,
    "url": "https://www.tiktok.com/@jeju_sk_fc/video/7713859849330773249",
    "source": "https://www.tiktok.com/@jeju_sk_fc/video/7713859849330773249",
@@ -513,7 +524,10 @@
    ],
    "before": false,
    "undated": false,
-   "audioUrl": "https://www.tiktok.com/music/오리지널-사운드-제주SK-FC-7713859910894766855"
+   "audioUrl": "https://www.tiktok.com/music/오리지널-사운드-제주SK-FC-7713859910894766855",
+   "viewsApprox": true,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -524,7 +538,7 @@
    "author": "lionstv1982",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 801,
    "likes": 23,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716114085682695430",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716114085682695430",
@@ -534,7 +548,10 @@
     "같은 시리즈 분할 업로드 · 독립 활용 건수 아님"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -545,7 +562,7 @@
    "author": "lionstv1982",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 760,
    "likes": 29,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716114265278598408",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716114265278598408",
@@ -555,7 +572,10 @@
     "같은 시리즈 분할 업로드 · 독립 활용 건수 아님"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -566,7 +586,7 @@
    "author": "lionstv1982",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 781,
    "likes": 16,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716114411974315272",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716114411974315272",
@@ -576,7 +596,10 @@
     "같은 시리즈 분할 업로드 · 독립 활용 건수 아님"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -587,7 +610,7 @@
    "author": "lionstv1982",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 784,
    "likes": 14,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716114598255955207",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716114598255955207",
@@ -597,7 +620,10 @@
     "같은 시리즈 분할 업로드 · 독립 활용 건수 아님"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -608,7 +634,7 @@
    "author": "lionstv1982",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 7282,
    "likes": 76,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716114697854012693",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716114697854012693",
@@ -618,7 +644,10 @@
     "같은 시리즈 분할 업로드 · 독립 활용 건수 아님"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -629,7 +658,7 @@
    "author": "lionstv1982",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 13200,
    "likes": 167,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716114766393052434",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716114766393052434",
@@ -639,7 +668,10 @@
     "같은 시리즈 분할 업로드 · 독립 활용 건수 아님"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": true,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -650,7 +682,7 @@
    "author": "lionstv1982",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 5246,
    "likes": 45,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716114927571799304",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716114927571799304",
@@ -660,7 +692,10 @@
     "같은 시리즈 분할 업로드 · 독립 활용 건수 아님"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -671,7 +706,7 @@
    "author": "lionstv1982",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 2091,
    "likes": 52,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716115075576319239",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716115075576319239",
@@ -681,7 +716,10 @@
     "같은 시리즈 분할 업로드 · 독립 활용 건수 아님"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -692,7 +730,7 @@
    "author": "lionstv1982",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 2010,
    "likes": 47,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716115153816784149",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716115153816784149",
@@ -702,7 +740,10 @@
     "같은 시리즈 분할 업로드 · 독립 활용 건수 아님"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -713,7 +754,7 @@
    "author": "lionstv1982",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 1878,
    "likes": 52,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716115140097232134",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716115140097232134",
@@ -723,7 +764,10 @@
     "같은 시리즈 분할 업로드 · 독립 활용 건수 아님"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -734,7 +778,7 @@
    "author": "lionstv1982",
    "date": "2026-12",
    "datePrecision": "month",
-   "views": null,
+   "views": 11200,
    "likes": 134,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716115354325486854",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716115354325486854",
@@ -744,7 +788,10 @@
     "같은 시리즈 분할 업로드 · 독립 활용 건수 아님"
    ],
    "before": false,
-   "undated": false
+   "undated": false,
+   "viewsApprox": true,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "rank": 48,
@@ -755,7 +802,7 @@
    "date": "2026-12",
    "kind": "틱톡",
    "likes": 23,
-   "views": null,
+   "views": 921,
    "url": "https://www.tiktok.com/@lionstv1982/video/7716114510054001940",
    "source": "https://www.tiktok.com/@lionstv1982/video/7716114510054001940",
    "before": false,
@@ -767,7 +814,10 @@
     "연결 음원: LionsTV · original sound · 청취 검증 아님"
    ],
    "audioUrl": "https://www.tiktok.com/music/original-sound-7716114560729598740",
-   "audioLabel": "LionsTV · original sound"
+   "audioLabel": "LionsTV · original sound",
+   "viewsApprox": false,
+   "viewsChecked": "2026-12-13",
+   "viewsSource": "틱톡 원문"
   },
   {
    "platform": "YouTube",
@@ -1622,7 +1672,7 @@
    "id": "Dgyk5u-hx9g",
    "url": "https://www.instagram.com/p/Dgyk5u-hx9g/",
    "source": "https://www.instagram.com/p/Dgyk5u-hx9g/",
-   "kind": "게시물",
+   "kind": "사진",
    "title": "12월, 한 해가 저물고 시험도 끝나고… 우리 학교는 이런 선택을 해버려! 😎 🎵 시험이 끝났는데 학교에서 콘서트를 한다고?! 한 해 동안 열심히 달려온 한국문화영상고 학생들을 위해 특별한 음악 선물이 찾아옵니다! 한국문화영상고 음악과에서 야마하 뮤직코리아와 함께하는 스쿨콘서트(SCHOOL CONCERT",
    "author": "kcmschool.official",
    "via": [
@@ -1635,7 +1685,8 @@
    "checked": "2026-12-13",
    "undated": false,
    "before": false,
-   "likesApprox": false
+   "likesApprox": false,
+   "viewsStatus": "미공개"
   },
   {
    "platform": "Instagram",
