@@ -1,0 +1,3463 @@
+{
+ "checked": "2026-12-15",
+ "added": {
+  "YouTube": 441,
+  "Instagram": 47,
+  "TikTok": 34
+ },
+ "updated": 1520,
+ "method": [
+  "같은 플랫폼의 영상 ID를 기준으로 기존 전체 목록과 대조했습니다.",
+  "지표는 공개된 원문과 출처가 확인된 기록에서만 갱신했습니다.",
+  "플랫폼마다 종전 참고량, 단일 태그나 음원, 확인한 목록 중 가장 넓게 확인한 한 값을 씁니다.",
+  "기존 참고량 자체에는 태그와 음원 간 중복이 있을 수 있습니다.",
+  "외부 조회수는 같은 플랫폼 목록과 더하지 않습니다. 좋아요는 공개된 게시물의 합계입니다."
+ ],
+ "keywords": {
+  "1": {
+   "rank": 1,
+   "name": "척추·찹추",
+   "before": 586,
+   "platformTotal": 189343,
+   "siteViews": 252635276,
+   "siteLikes": 5017052,
+   "counts": {
+    "YouTube": 350,
+    "Instagram": 184,
+    "TikTok": 55
+   },
+   "observed": 589,
+   "listedViews": 261881759,
+   "likes": 5104040,
+   "knownLikes": 564,
+   "knownViews": 543,
+   "siteByPlatform": {
+    "YouTube": 27894,
+    "Instagram": 159559,
+    "TikTok": 1890
+   },
+   "byViews": {
+    "YouTube": 233820817,
+    "Instagram": 19705129,
+    "TikTok": 8355813
+   },
+   "byLikes": {
+    "YouTube": 2108161,
+    "Instagram": 2060581,
+    "TikTok": 935298
+   },
+   "broadPosts": 189343,
+   "broadViews": 261881759,
+   "postDetails": {
+    "YouTube": 27894,
+    "Instagram": 159559,
+    "TikTok": 1890
+   },
+   "viewDetails": {
+    "YouTube": 233820817,
+    "Instagram": 19705129,
+    "TikTok": 8355813
+   },
+   "sources": []
+  },
+  "2": {
+   "rank": 2,
+   "name": "두쫀쿠",
+   "before": 745,
+   "platformTotal": 941742,
+   "siteViews": 952866352,
+   "siteLikes": 34808319,
+   "counts": {
+    "YouTube": 473,
+    "Instagram": 110,
+    "TikTok": 194
+   },
+   "observed": 777,
+   "listedViews": 1047100706,
+   "likes": 36441229,
+   "knownLikes": 747,
+   "knownViews": 765,
+   "siteByPlatform": {
+    "YouTube": 69751,
+    "Instagram": 428614,
+    "TikTok": 443377
+   },
+   "byViews": {
+    "YouTube": 650910762,
+    "Instagram": 125833428,
+    "TikTok": 270356516
+   },
+   "byLikes": {
+    "YouTube": 7145418,
+    "Instagram": 7192175,
+    "TikTok": 22103636
+   },
+   "broadPosts": 941742,
+   "broadViews": 6074318122,
+   "postDetails": {
+    "YouTube": 69751,
+    "Instagram": 428614,
+    "TikTok": 443377
+   },
+   "viewDetails": {
+    "YouTube": 650910762,
+    "Instagram": 125833428,
+    "TikTok": 5297573932
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#dubaichewycookie · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=dubaichewycookie",
+     "posts": 0,
+     "views": 5297573932
+    }
+   ]
+  },
+  "3": {
+   "rank": 3,
+   "name": "동구리·말차",
+   "before": 609,
+   "platformTotal": 2598838,
+   "siteViews": 2618514311,
+   "siteLikes": 93649356,
+   "counts": {
+    "YouTube": 474,
+    "Instagram": 73,
+    "TikTok": 66
+   },
+   "observed": 613,
+   "listedViews": 2626753403,
+   "likes": 93759742,
+   "knownLikes": 592,
+   "knownViews": 601,
+   "siteByPlatform": {
+    "YouTube": 1142800,
+    "Instagram": 13230,
+    "TikTok": 1442808
+   },
+   "byViews": {
+    "YouTube": 1507822145,
+    "Instagram": 19919532,
+    "TikTok": 1099011726
+   },
+   "byLikes": {
+    "YouTube": 28857913,
+    "Instagram": 2374020,
+    "TikTok": 62527809
+   },
+   "broadPosts": 2598838,
+   "broadViews": 2626753403,
+   "postDetails": {
+    "YouTube": 1142800,
+    "Instagram": 13230,
+    "TikTok": 1442808
+   },
+   "viewDetails": {
+    "YouTube": 1507822145,
+    "Instagram": 19919532,
+    "TikTok": 1099011726
+   },
+   "sources": []
+  },
+  "4": {
+   "rank": 4,
+   "name": "스피키 쪼아요",
+   "before": 497,
+   "platformTotal": 30381,
+   "siteViews": 233360767,
+   "siteLikes": 5408621,
+   "counts": {
+    "YouTube": 444,
+    "Instagram": 40,
+    "TikTok": 41
+   },
+   "observed": 525,
+   "listedViews": 238319333,
+   "likes": 5478846,
+   "knownLikes": 516,
+   "knownViews": 522,
+   "siteByPlatform": {
+    "YouTube": 21789,
+    "Instagram": 6219,
+    "TikTok": 2373
+   },
+   "byViews": {
+    "YouTube": 199724328,
+    "Instagram": 8311982,
+    "TikTok": 30283023
+   },
+   "byLikes": {
+    "YouTube": 2874581,
+    "Instagram": 1194105,
+    "TikTok": 1410160
+   },
+   "broadPosts": 30381,
+   "broadViews": 238319333,
+   "postDetails": {
+    "YouTube": 21789,
+    "Instagram": 6219,
+    "TikTok": 2373
+   },
+   "viewDetails": {
+    "YouTube": 199724328,
+    "Instagram": 8311982,
+    "TikTok": 30283023
+   },
+   "sources": []
+  },
+  "5": {
+   "rank": 5,
+   "name": "난 오늘 네가 킹받으면 좋겠어",
+   "before": 407,
+   "platformTotal": 44015,
+   "siteViews": 112717758,
+   "siteLikes": 9765568,
+   "counts": {
+    "YouTube": 259,
+    "Instagram": 60,
+    "TikTok": 92
+   },
+   "observed": 411,
+   "listedViews": 114710895,
+   "likes": 9781418,
+   "knownLikes": 396,
+   "knownViews": 408,
+   "siteByPlatform": {
+    "YouTube": 22961,
+    "Instagram": 6724,
+    "TikTok": 14330
+   },
+   "byViews": {
+    "YouTube": 47446873,
+    "Instagram": 9217185,
+    "TikTok": 58046837
+   },
+   "byLikes": {
+    "YouTube": 502454,
+    "Instagram": 441398,
+    "TikTok": 8837566
+   },
+   "broadPosts": 44015,
+   "broadViews": 114710895,
+   "postDetails": {
+    "YouTube": 22961,
+    "Instagram": 6724,
+    "TikTok": 14330
+   },
+   "viewDetails": {
+    "YouTube": 47446873,
+    "Instagram": 9217185,
+    "TikTok": 58046837
+   },
+   "sources": []
+  },
+  "6": {
+   "rank": 6,
+   "name": "색깔 섞기·아카아오",
+   "before": 485,
+   "platformTotal": 899178,
+   "siteViews": 1877903410,
+   "siteLikes": 113237812,
+   "counts": {
+    "YouTube": 327,
+    "Instagram": 77,
+    "TikTok": 87
+   },
+   "observed": 491,
+   "listedViews": 1880979883,
+   "likes": 113317125,
+   "knownLikes": 471,
+   "knownViews": 485,
+   "siteByPlatform": {
+    "YouTube": 22705,
+    "Instagram": 80344,
+    "TikTok": 796129
+   },
+   "byViews": {
+    "YouTube": 211867479,
+    "Instagram": 145019532,
+    "TikTok": 1524092872
+   },
+   "byLikes": {
+    "YouTube": 2667063,
+    "Instagram": 10018737,
+    "TikTok": 100631325
+   },
+   "broadPosts": 899178,
+   "broadViews": 1880979883,
+   "postDetails": {
+    "YouTube": 22705,
+    "Instagram": 80344,
+    "TikTok": 796129
+   },
+   "viewDetails": {
+    "YouTube": 211867479,
+    "Instagram": 145019532,
+    "TikTok": 1524092872
+   },
+   "sources": []
+  },
+  "7": {
+   "rank": 7,
+   "name": "단어 리듬게임",
+   "before": 422,
+   "platformTotal": 25664,
+   "siteViews": 396808963,
+   "siteLikes": 14305092,
+   "counts": {
+    "YouTube": 372,
+    "Instagram": 29,
+    "TikTok": 52
+   },
+   "observed": 453,
+   "listedViews": 477021191,
+   "likes": 15380495,
+   "knownLikes": 428,
+   "knownViews": 452,
+   "siteByPlatform": {
+    "YouTube": 5071,
+    "Instagram": 1621,
+    "TikTok": 18972
+   },
+   "byViews": {
+    "YouTube": 270625835,
+    "Instagram": 24134057,
+    "TikTok": 182261299
+   },
+   "byLikes": {
+    "YouTube": 2404918,
+    "Instagram": 794107,
+    "TikTok": 12181470
+   },
+   "broadPosts": 25664,
+   "broadViews": 1902923873,
+   "postDetails": {
+    "YouTube": 5071,
+    "Instagram": 1621,
+    "TikTok": 18972
+   },
+   "viewDetails": {
+    "YouTube": 270625835,
+    "Instagram": 24134057,
+    "TikTok": 1608163981
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#saythewordonbeat · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=saythewordonbeat",
+     "posts": 0,
+     "views": 1608163981
+    }
+   ]
+  },
+  "60": {
+   "rank": 60,
+   "name": "2026 is the new 2016",
+   "before": 128,
+   "platformTotal": 128,
+   "siteViews": 110108544,
+   "siteLikes": 6175802,
+   "counts": {
+    "YouTube": 97,
+    "Instagram": 22,
+    "TikTok": 28
+   },
+   "observed": 147,
+   "listedViews": 124829550,
+   "likes": 6928678,
+   "knownLikes": 138,
+   "knownViews": 137,
+   "siteByPlatform": {
+    "YouTube": 87,
+    "Instagram": 15,
+    "TikTok": 26
+   },
+   "byViews": {
+    "YouTube": 90802184,
+    "Instagram": 4907247,
+    "TikTok": 29120119
+   },
+   "byLikes": {
+    "YouTube": 1159699,
+    "Instagram": 688251,
+    "TikTok": 5080728
+   },
+   "broadPosts": 14118,
+   "broadViews": 296886903,
+   "postDetails": {
+    "YouTube": 97,
+    "Instagram": 22,
+    "TikTok": 13999
+   },
+   "viewDetails": {
+    "YouTube": 90802184,
+    "Instagram": 4907247,
+    "TikTok": 201177472
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#2026isthenew2016 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=2026isthenew2016",
+     "posts": 13999,
+     "views": 201177472
+    }
+   ]
+  },
+  "52": {
+   "rank": 52,
+   "name": "윤정아 챌린지·왜요 쌤",
+   "before": 214,
+   "platformTotal": 3526,
+   "siteViews": 96093451,
+   "siteLikes": 1416702,
+   "counts": {
+    "YouTube": 132,
+    "Instagram": 19,
+    "TikTok": 63
+   },
+   "observed": 214,
+   "listedViews": 96174899,
+   "likes": 1416889,
+   "knownLikes": 207,
+   "knownViews": 212,
+   "siteByPlatform": {
+    "YouTube": 140,
+    "Instagram": 600,
+    "TikTok": 2786
+   },
+   "byViews": {
+    "YouTube": 68513090,
+    "Instagram": 8666078,
+    "TikTok": 18995731
+   },
+   "byLikes": {
+    "YouTube": 650587,
+    "Instagram": 278499,
+    "TikTok": 487803
+   },
+   "broadPosts": 3526,
+   "broadViews": 96174899,
+   "postDetails": {
+    "YouTube": 140,
+    "Instagram": 600,
+    "TikTok": 2786
+   },
+   "viewDetails": {
+    "YouTube": 68513090,
+    "Instagram": 8666078,
+    "TikTok": 18995731
+   },
+   "sources": []
+  },
+  "54": {
+   "rank": 54,
+   "name": "앙탈 챌린지·OVERDRIVE",
+   "before": 232,
+   "platformTotal": 978000,
+   "siteViews": 683615057,
+   "siteLikes": 57482420,
+   "counts": {
+    "YouTube": 118,
+    "Instagram": 28,
+    "TikTok": 89
+   },
+   "observed": 235,
+   "listedViews": 686078579,
+   "likes": 57519721,
+   "knownLikes": 221,
+   "knownViews": 231,
+   "siteByPlatform": {
+    "YouTube": 5000,
+    "Instagram": 160100,
+    "TikTok": 812900
+   },
+   "byViews": {
+    "YouTube": 81473333,
+    "Instagram": 12863071,
+    "TikTok": 591742175
+   },
+   "byLikes": {
+    "YouTube": 1281285,
+    "Instagram": 1071887,
+    "TikTok": 55166549
+   },
+   "broadPosts": 2465100,
+   "broadViews": 4494336404,
+   "postDetails": {
+    "YouTube": 5000,
+    "Instagram": 160100,
+    "TikTok": 2300000
+   },
+   "viewDetails": {
+    "YouTube": 81473333,
+    "Instagram": 12863071,
+    "TikTok": 4400000000
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "OVERDRIVE 전체 사운드 · 2026-03-15~16 돌파선",
+     "url": "https://enews.imbc.com/M/Detail/498219",
+     "posts": 2300000,
+     "views": 4400000000
+    }
+   ]
+  },
+  "8": {
+   "rank": 8,
+   "name": "김동현·운동 많이 된다",
+   "before": 238,
+   "platformTotal": 2526,
+   "siteViews": 64764226,
+   "siteLikes": 1098733,
+   "counts": {
+    "YouTube": 183,
+    "Instagram": 28,
+    "TikTok": 30
+   },
+   "observed": 241,
+   "listedViews": 68821324,
+   "likes": 1152504,
+   "knownLikes": 231,
+   "knownViews": 232,
+   "siteByPlatform": {
+    "YouTube": 841,
+    "Instagram": 1523,
+    "TikTok": 162
+   },
+   "byViews": {
+    "YouTube": 63054571,
+    "Instagram": 4138461,
+    "TikTok": 1628292
+   },
+   "byLikes": {
+    "YouTube": 782683,
+    "Instagram": 327685,
+    "TikTok": 42136
+   },
+   "broadPosts": 2526,
+   "broadViews": 69381989,
+   "postDetails": {
+    "YouTube": 841,
+    "Instagram": 1523,
+    "TikTok": 162
+   },
+   "viewDetails": {
+    "YouTube": 63054571,
+    "Instagram": 4138461,
+    "TikTok": 2188957
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#운동많이된다 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EC%9A%B4%EB%8F%99%EB%A7%8E%EC%9D%B4%EB%90%9C%EB%8B%A4",
+     "posts": 0,
+     "views": 2188957
+    }
+   ]
+  },
+  "9": {
+   "rank": 9,
+   "name": "엄마는 블랙핑크·아빠는 그냥 시민",
+   "before": 62,
+   "platformTotal": 55,
+   "siteViews": 11551449,
+   "siteLikes": 225095,
+   "counts": {
+    "YouTube": 41,
+    "Instagram": 20,
+    "TikTok": 1
+   },
+   "observed": 62,
+   "listedViews": 12105507,
+   "likes": 229181,
+   "knownLikes": 61,
+   "knownViews": 50,
+   "siteByPlatform": {
+    "YouTube": 37,
+    "Instagram": 17,
+    "TikTok": 1
+   },
+   "byViews": {
+    "YouTube": 11239080,
+    "Instagram": 861046,
+    "TikTok": 5381
+   },
+   "byLikes": {
+    "YouTube": 125207,
+    "Instagram": 103910,
+    "TikTok": 64
+   },
+   "broadPosts": 62,
+   "broadViews": 12105507,
+   "postDetails": {
+    "YouTube": 41,
+    "Instagram": 20,
+    "TikTok": 1
+   },
+   "viewDetails": {
+    "YouTube": 11239080,
+    "Instagram": 861046,
+    "TikTok": 5381
+   },
+   "sources": []
+  },
+  "10": {
+   "rank": 10,
+   "name": "나무 챌린지",
+   "before": 433,
+   "platformTotal": 10467,
+   "siteViews": 122586967,
+   "siteLikes": 6261928,
+   "counts": {
+    "YouTube": 306,
+    "Instagram": 67,
+    "TikTok": 61
+   },
+   "observed": 434,
+   "listedViews": 123130494,
+   "likes": 6265515,
+   "knownLikes": 418,
+   "knownViews": 431,
+   "siteByPlatform": {
+    "YouTube": 972,
+    "Instagram": 7784,
+    "TikTok": 1711
+   },
+   "byViews": {
+    "YouTube": 82179466,
+    "Instagram": 6876000,
+    "TikTok": 34075028
+   },
+   "byLikes": {
+    "YouTube": 1185178,
+    "Instagram": 681066,
+    "TikTok": 4399271
+   },
+   "broadPosts": 10467,
+   "broadViews": 123130494,
+   "postDetails": {
+    "YouTube": 972,
+    "Instagram": 7784,
+    "TikTok": 1711
+   },
+   "viewDetails": {
+    "YouTube": 82179466,
+    "Instagram": 6876000,
+    "TikTok": 34075028
+   },
+   "sources": []
+  },
+  "11": {
+   "rank": 11,
+   "name": "랙 걸린 곰",
+   "before": 241,
+   "platformTotal": 382366,
+   "siteViews": 190444010,
+   "siteLikes": 4471539,
+   "counts": {
+    "YouTube": 179,
+    "Instagram": 30,
+    "TikTok": 37
+   },
+   "observed": 246,
+   "listedViews": 196586569,
+   "likes": 4518771,
+   "knownLikes": 233,
+   "knownViews": 246,
+   "siteByPlatform": {
+    "YouTube": 340514,
+    "Instagram": 36102,
+    "TikTok": 5750
+   },
+   "byViews": {
+    "YouTube": 156024033,
+    "Instagram": 1199968,
+    "TikTok": 39362568
+   },
+   "byLikes": {
+    "YouTube": 1933045,
+    "Instagram": 58029,
+    "TikTok": 2527697
+   },
+   "broadPosts": 382366,
+   "broadViews": 196586569,
+   "postDetails": {
+    "YouTube": 340514,
+    "Instagram": 36102,
+    "TikTok": 5750
+   },
+   "viewDetails": {
+    "YouTube": 156024033,
+    "Instagram": 1199968,
+    "TikTok": 39362568
+   },
+   "sources": []
+  },
+  "12": {
+   "rank": 12,
+   "name": "옛날 사람들은 완전히 멘탈이 나가버렸습니다",
+   "before": 133,
+   "platformTotal": 121,
+   "siteViews": 49247095,
+   "siteLikes": 841456,
+   "counts": {
+    "YouTube": 117,
+    "Instagram": 17,
+    "TikTok": 7
+   },
+   "observed": 141,
+   "listedViews": 56256785,
+   "likes": 924974,
+   "knownLikes": 139,
+   "knownViews": 139,
+   "siteByPlatform": {
+    "YouTube": 99,
+    "Instagram": 17,
+    "TikTok": 5
+   },
+   "byViews": {
+    "YouTube": 51794586,
+    "Instagram": 4116443,
+    "TikTok": 345756
+   },
+   "byLikes": {
+    "YouTube": 611047,
+    "Instagram": 306702,
+    "TikTok": 7225
+   },
+   "broadPosts": 141,
+   "broadViews": 56256785,
+   "postDetails": {
+    "YouTube": 117,
+    "Instagram": 17,
+    "TikTok": 7
+   },
+   "viewDetails": {
+    "YouTube": 51794586,
+    "Instagram": 4116443,
+    "TikTok": 345756
+   },
+   "sources": []
+  },
+  "13": {
+   "rank": 13,
+   "name": "리듬 슈퍼스토어",
+   "before": 196,
+   "platformTotal": 11347,
+   "siteViews": 358608989,
+   "siteLikes": 4458058,
+   "counts": {
+    "YouTube": 150,
+    "Instagram": 38,
+    "TikTok": 8
+   },
+   "observed": 196,
+   "listedViews": 365938768,
+   "likes": 4497919,
+   "knownLikes": 196,
+   "knownViews": 193,
+   "siteByPlatform": {
+    "YouTube": 11220,
+    "Instagram": 40,
+    "TikTok": 87
+   },
+   "byViews": {
+    "YouTube": 357190814,
+    "Instagram": 6541186,
+    "TikTok": 2206768
+   },
+   "byLikes": {
+    "YouTube": 4196805,
+    "Instagram": 238977,
+    "TikTok": 62137
+   },
+   "broadPosts": 11347,
+   "broadViews": 366071076,
+   "postDetails": {
+    "YouTube": 11220,
+    "Instagram": 40,
+    "TikTok": 87
+   },
+   "viewDetails": {
+    "YouTube": 357190814,
+    "Instagram": 6541186,
+    "TikTok": 2339076
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#rhythmsuperstore · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=rhythmsuperstore",
+     "posts": 0,
+     "views": 2339076
+    }
+   ]
+  },
+  "14": {
+   "rank": 14,
+   "name": "설명할 시간이 없어·빨리 타",
+   "before": 188,
+   "platformTotal": 181,
+   "siteViews": 117952630,
+   "siteLikes": 278857,
+   "counts": {
+    "YouTube": 177,
+    "Instagram": 12,
+    "TikTok": 2
+   },
+   "observed": 191,
+   "listedViews": 120609002,
+   "likes": 290033,
+   "knownLikes": 184,
+   "knownViews": 185,
+   "siteByPlatform": {
+    "YouTube": 170,
+    "Instagram": 11,
+    "TikTok": 0
+   },
+   "byViews": {
+    "YouTube": 120587850,
+    "Instagram": 12188,
+    "TikTok": 8964
+   },
+   "byLikes": {
+    "YouTube": 287889,
+    "Instagram": 1987,
+    "TikTok": 157
+   },
+   "broadPosts": 194,
+   "broadViews": 120625649,
+   "postDetails": {
+    "YouTube": 177,
+    "Instagram": 12,
+    "TikTok": 5
+   },
+   "viewDetails": {
+    "YouTube": 120587850,
+    "Instagram": 12188,
+    "TikTok": 25611
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#설명할시간없어 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EC%84%A4%EB%AA%85%ED%95%A0%EC%8B%9C%EA%B0%84%EC%97%86%EC%96%B4",
+     "posts": 5,
+     "views": 25611
+    }
+   ]
+  },
+  "15": {
+   "rank": 15,
+   "name": "샤갈",
+   "before": 110,
+   "platformTotal": 2273,
+   "siteViews": 32669507,
+   "siteLikes": 959324,
+   "counts": {
+    "YouTube": 64,
+    "Instagram": 42,
+    "TikTok": 7
+   },
+   "observed": 113,
+   "listedViews": 34123939,
+   "likes": 974332,
+   "knownLikes": 107,
+   "knownViews": 106,
+   "siteByPlatform": {
+    "YouTube": 342,
+    "Instagram": 1017,
+    "TikTok": 914
+   },
+   "byViews": {
+    "YouTube": 11642843,
+    "Instagram": 20225096,
+    "TikTok": 2256000
+   },
+   "byLikes": {
+    "YouTube": 135720,
+    "Instagram": 776478,
+    "TikTok": 62134
+   },
+   "broadPosts": 2273,
+   "broadViews": 34123939,
+   "postDetails": {
+    "YouTube": 342,
+    "Instagram": 1017,
+    "TikTok": 914
+   },
+   "viewDetails": {
+    "YouTube": 11642843,
+    "Instagram": 20225096,
+    "TikTok": 2256000
+   },
+   "sources": []
+  },
+  "16": {
+   "rank": 16,
+   "name": "거울 듀엣·사랑이 잘",
+   "before": 295,
+   "platformTotal": 6011,
+   "siteViews": 81196895,
+   "siteLikes": 2389029,
+   "counts": {
+    "YouTube": 271,
+    "Instagram": 5,
+    "TikTok": 19
+   },
+   "observed": 295,
+   "listedViews": 81441031,
+   "likes": 2390254,
+   "knownLikes": 286,
+   "knownViews": 293,
+   "siteByPlatform": {
+    "YouTube": 3976,
+    "Instagram": 1002,
+    "TikTok": 1033
+   },
+   "byViews": {
+    "YouTube": 70745735,
+    "Instagram": 96700,
+    "TikTok": 10598596
+   },
+   "byLikes": {
+    "YouTube": 1500085,
+    "Instagram": 2666,
+    "TikTok": 887503
+   },
+   "broadPosts": 6011,
+   "broadViews": 88863402,
+   "postDetails": {
+    "YouTube": 3976,
+    "Instagram": 1002,
+    "TikTok": 1033
+   },
+   "viewDetails": {
+    "YouTube": 70745735,
+    "Instagram": 96700,
+    "TikTok": 18020967
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#사랑이잘 · 전체 기간 · 사랑이 잘 원곡 태그",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EC%82%AC%EB%9E%91%EC%9D%B4%EC%9E%98",
+     "posts": 0,
+     "views": 18020967
+    }
+   ]
+  },
+  "61": {
+   "rank": 61,
+   "name": "아기 원숭이 펀치",
+   "before": 279,
+   "platformTotal": 279,
+   "siteViews": 57016038,
+   "siteLikes": 1977632,
+   "counts": {
+    "YouTube": 238,
+    "Instagram": 17,
+    "TikTok": 60
+   },
+   "observed": 315,
+   "listedViews": 84595565,
+   "likes": 5551306,
+   "knownLikes": 302,
+   "knownViews": 305,
+   "siteByPlatform": {
+    "YouTube": 211,
+    "Instagram": 11,
+    "TikTok": 57
+   },
+   "byViews": {
+    "YouTube": 58775321,
+    "Instagram": 15874318,
+    "TikTok": 9945926
+   },
+   "byLikes": {
+    "YouTube": 862261,
+    "Instagram": 3209798,
+    "TikTok": 1479247
+   },
+   "broadPosts": 46793,
+   "broadViews": 1312532670,
+   "postDetails": {
+    "YouTube": 238,
+    "Instagram": 17,
+    "TikTok": 46538
+   },
+   "viewDetails": {
+    "YouTube": 58775321,
+    "Instagram": 15874318,
+    "TikTok": 1237883031
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#punchthemonkey · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=punchthemonkey",
+     "posts": 46538,
+     "views": 1237883031
+    }
+   ]
+  },
+  "17": {
+   "rank": 17,
+   "name": "강호동 봄동비빔밥",
+   "before": 438,
+   "platformTotal": 32951,
+   "siteViews": 137282337,
+   "siteLikes": 2035334,
+   "counts": {
+    "YouTube": 364,
+    "Instagram": 21,
+    "TikTok": 54
+   },
+   "observed": 439,
+   "listedViews": 137579484,
+   "likes": 2050589,
+   "knownLikes": 432,
+   "knownViews": 436,
+   "siteByPlatform": {
+    "YouTube": 12327,
+    "Instagram": 18211,
+    "TikTok": 2413
+   },
+   "byViews": {
+    "YouTube": 109344294,
+    "Instagram": 10927575,
+    "TikTok": 17307615
+   },
+   "byLikes": {
+    "YouTube": 1130672,
+    "Instagram": 230912,
+    "TikTok": 689005
+   },
+   "broadPosts": 32951,
+   "broadViews": 187239183,
+   "postDetails": {
+    "YouTube": 12327,
+    "Instagram": 18211,
+    "TikTok": 2413
+   },
+   "viewDetails": {
+    "YouTube": 109344294,
+    "Instagram": 10927575,
+    "TikTok": 66967314
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#봄동비빔밥 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EB%B4%84%EB%8F%99%EB%B9%84%EB%B9%94%EB%B0%A5",
+     "posts": 0,
+     "views": 66967314
+    }
+   ]
+  },
+  "18": {
+   "rank": 18,
+   "name": "젓가락 워킹",
+   "before": 315,
+   "platformTotal": 10909,
+   "siteViews": 85977535,
+   "siteLikes": 2527010,
+   "counts": {
+    "YouTube": 237,
+    "Instagram": 40,
+    "TikTok": 39
+   },
+   "observed": 316,
+   "listedViews": 86026944,
+   "likes": 2526431,
+   "knownLikes": 299,
+   "knownViews": 314,
+   "siteByPlatform": {
+    "YouTube": 723,
+    "Instagram": 5521,
+    "TikTok": 4665
+   },
+   "byViews": {
+    "YouTube": 25704636,
+    "Instagram": 24631820,
+    "TikTok": 35690488
+   },
+   "byLikes": {
+    "YouTube": 217016,
+    "Instagram": 625821,
+    "TikTok": 1683594
+   },
+   "broadPosts": 10909,
+   "broadViews": 86026944,
+   "postDetails": {
+    "YouTube": 723,
+    "Instagram": 5521,
+    "TikTok": 4665
+   },
+   "viewDetails": {
+    "YouTube": 25704636,
+    "Instagram": 24631820,
+    "TikTok": 35690488
+   },
+   "sources": []
+  },
+  "53": {
+   "rank": 53,
+   "name": "버터떡·상하이 버터떡",
+   "before": 301,
+   "platformTotal": 76152,
+   "siteViews": 69797257,
+   "siteLikes": 1333268,
+   "counts": {
+    "YouTube": 201,
+    "Instagram": 52,
+    "TikTok": 52
+   },
+   "observed": 305,
+   "listedViews": 73801023,
+   "likes": 1370620,
+   "knownLikes": 292,
+   "knownViews": 289,
+   "siteByPlatform": {
+    "YouTube": 7100,
+    "Instagram": 69000,
+    "TikTok": 52
+   },
+   "byViews": {
+    "YouTube": 47212621,
+    "Instagram": 13215688,
+    "TikTok": 13372714
+   },
+   "byLikes": {
+    "YouTube": 607607,
+    "Instagram": 259857,
+    "TikTok": 503156
+   },
+   "broadPosts": 80797,
+   "broadViews": 165974053,
+   "postDetails": {
+    "YouTube": 7100,
+    "Instagram": 69000,
+    "TikTok": 4697
+   },
+   "viewDetails": {
+    "YouTube": 47212621,
+    "Instagram": 13215688,
+    "TikTok": 105545744
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#버터떡 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EB%B2%84%ED%84%B0%EB%96%A1",
+     "posts": 4697,
+     "views": 105545744
+    }
+   ]
+  },
+  "55": {
+   "rank": 55,
+   "name": "캐치 캐치·Catch Catch",
+   "before": 266,
+   "platformTotal": 40032,
+   "siteViews": 410017938,
+   "siteLikes": 10639663,
+   "counts": {
+    "YouTube": 210,
+    "Instagram": 46,
+    "TikTok": 32
+   },
+   "observed": 288,
+   "listedViews": 496863534,
+   "likes": 12184264,
+   "knownLikes": 279,
+   "knownViews": 284,
+   "siteByPlatform": {
+    "YouTube": 21000,
+    "Instagram": 19000,
+    "TikTok": 32
+   },
+   "byViews": {
+    "YouTube": 457105642,
+    "Instagram": 21794259,
+    "TikTok": 17963633
+   },
+   "byLikes": {
+    "YouTube": 7112816,
+    "Instagram": 2907097,
+    "TikTok": 2164351
+   },
+   "broadPosts": 929300,
+   "broadViews": 1676863534,
+   "postDetails": {
+    "YouTube": 21000,
+    "Instagram": 19000,
+    "TikTok": 889300
+   },
+   "viewDetails": {
+    "YouTube": 457105642,
+    "Instagram": 21794259,
+    "TikTok": 17963633,
+    "Douyin": 1180000000
+   },
+   "sources": [
+    {
+     "p": "Douyin",
+     "title": "더우인 캐치 캐치 챌린지 · 2026-11-24",
+     "url": "https://www.yhent.co.kr/news/",
+     "posts": 0,
+     "views": 1180000000
+    },
+    {
+     "p": "TikTok",
+     "title": "캐치 캐치 음원 사용 · ChartEx 반올림",
+     "url": "https://chartex.com/tiktok/account/choiyenaofficial-2388560",
+     "posts": 889300,
+     "views": 0
+    }
+   ]
+  },
+  "19": {
+   "rank": 19,
+   "name": "엄마 동결건조",
+   "before": 104,
+   "platformTotal": 188,
+   "siteViews": 8988041,
+   "siteLikes": 580032,
+   "counts": {
+    "YouTube": 80,
+    "Instagram": 20,
+    "TikTok": 4
+   },
+   "observed": 104,
+   "listedViews": 9452446,
+   "likes": 593744,
+   "knownLikes": 99,
+   "knownViews": 98,
+   "siteByPlatform": {
+    "YouTube": 63,
+    "Instagram": 117,
+    "TikTok": 8
+   },
+   "byViews": {
+    "YouTube": 2501565,
+    "Instagram": 6504613,
+    "TikTok": 446268
+   },
+   "byLikes": {
+    "YouTube": 42409,
+    "Instagram": 517247,
+    "TikTok": 34088
+   },
+   "broadPosts": 207,
+   "broadViews": 9540738,
+   "postDetails": {
+    "YouTube": 80,
+    "Instagram": 117,
+    "TikTok": 10
+   },
+   "viewDetails": {
+    "YouTube": 2501565,
+    "Instagram": 6504613,
+    "TikTok": 534560
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#엄마동결건조 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EC%97%84%EB%A7%88%EB%8F%99%EA%B2%B0%EA%B1%B4%EC%A1%B0",
+     "posts": 10,
+     "views": 534560
+    }
+   ]
+  },
+  "20": {
+   "rank": 20,
+   "name": "스쿠바 챌린지",
+   "before": 291,
+   "platformTotal": 934200,
+   "siteViews": 559820937,
+   "siteLikes": 62691218,
+   "counts": {
+    "YouTube": 234,
+    "Instagram": 32,
+    "TikTok": 29
+   },
+   "observed": 295,
+   "listedViews": 560538006,
+   "likes": 62692962,
+   "knownLikes": 273,
+   "knownViews": 289,
+   "siteByPlatform": {
+    "YouTube": 199247,
+    "Instagram": 1201,
+    "TikTok": 733752
+   },
+   "byViews": {
+    "YouTube": 151951832,
+    "Instagram": 1999394,
+    "TikTok": 406586780
+   },
+   "byLikes": {
+    "YouTube": 1060393,
+    "Instagram": 306464,
+    "TikTok": 61326105
+   },
+   "broadPosts": 934200,
+   "broadViews": 560538006,
+   "postDetails": {
+    "YouTube": 199247,
+    "Instagram": 1201,
+    "TikTok": 733752
+   },
+   "viewDetails": {
+    "YouTube": 151951832,
+    "Instagram": 1999394,
+    "TikTok": 406586780
+   },
+   "sources": []
+  },
+  "21": {
+   "rank": 21,
+   "name": "모시모시·전파 챌린지",
+   "before": 522,
+   "platformTotal": 877424,
+   "siteViews": 1074060210,
+   "siteLikes": 57558137,
+   "counts": {
+    "YouTube": 353,
+    "Instagram": 95,
+    "TikTok": 76
+   },
+   "observed": 524,
+   "listedViews": 1079356046,
+   "likes": 57619093,
+   "knownLikes": 493,
+   "knownViews": 514,
+   "siteByPlatform": {
+    "YouTube": 625150,
+    "Instagram": 139623,
+    "TikTok": 112651
+   },
+   "byViews": {
+    "YouTube": 300988589,
+    "Instagram": 20236985,
+    "TikTok": 758130472
+   },
+   "byLikes": {
+    "YouTube": 5045362,
+    "Instagram": 1783380,
+    "TikTok": 50790351
+   },
+   "broadPosts": 877424,
+   "broadViews": 1079356046,
+   "postDetails": {
+    "YouTube": 625150,
+    "Instagram": 139623,
+    "TikTok": 112651
+   },
+   "viewDetails": {
+    "YouTube": 300988589,
+    "Instagram": 20236985,
+    "TikTok": 758130472
+   },
+   "sources": []
+  },
+  "22": {
+   "rank": 22,
+   "name": "하치미·맘보",
+   "before": 421,
+   "platformTotal": 361113,
+   "siteViews": 516618077,
+   "siteLikes": 51837684,
+   "counts": {
+    "YouTube": 329,
+    "Instagram": 43,
+    "TikTok": 52
+   },
+   "observed": 424,
+   "listedViews": 526239092,
+   "likes": 51944842,
+   "knownLikes": 404,
+   "knownViews": 416,
+   "siteByPlatform": {
+    "YouTube": 287089,
+    "Instagram": 1121,
+    "TikTok": 72903
+   },
+   "byViews": {
+    "YouTube": 159017385,
+    "Instagram": 8604083,
+    "TikTok": 358617624
+   },
+   "byLikes": {
+    "YouTube": 1978935,
+    "Instagram": 2652512,
+    "TikTok": 47313395
+   },
+   "broadPosts": 361113,
+   "broadViews": 2019112127,
+   "postDetails": {
+    "YouTube": 287089,
+    "Instagram": 1121,
+    "TikTok": 72903
+   },
+   "viewDetails": {
+    "YouTube": 159017385,
+    "Instagram": 8604083,
+    "TikTok": 1851490659
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#hachimi · 전체 기간 · 동물 영상 및 맘보 외 하치미 포함",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=hachimi",
+     "posts": 0,
+     "views": 1851490659
+    }
+   ]
+  },
+  "23": {
+   "rank": 23,
+   "name": "로우 코르티솔",
+   "before": 370,
+   "platformTotal": 322604,
+   "siteViews": 599781840,
+   "siteLikes": 28848459,
+   "counts": {
+    "YouTube": 290,
+    "Instagram": 68,
+    "TikTok": 18
+   },
+   "observed": 376,
+   "listedViews": 605513142,
+   "likes": 28891274,
+   "knownLikes": 353,
+   "knownViews": 361,
+   "siteByPlatform": {
+    "YouTube": 45206,
+    "Instagram": 86017,
+    "TikTok": 191381
+   },
+   "byViews": {
+    "YouTube": 438825196,
+    "Instagram": 16085388,
+    "TikTok": 150602558
+   },
+   "byLikes": {
+    "YouTube": 7078447,
+    "Instagram": 2767650,
+    "TikTok": 19045177
+   },
+   "broadPosts": 322604,
+   "broadViews": 605513142,
+   "postDetails": {
+    "YouTube": 45206,
+    "Instagram": 86017,
+    "TikTok": 191381
+   },
+   "viewDetails": {
+    "YouTube": 438825196,
+    "Instagram": 16085388,
+    "TikTok": 150602558
+   },
+   "sources": []
+  },
+  "24": {
+   "rank": 24,
+   "name": "Food Jutsu·음식 소환",
+   "before": 407,
+   "platformTotal": 864900,
+   "siteViews": 833950434,
+   "siteLikes": 91066919,
+   "counts": {
+    "YouTube": 275,
+    "Instagram": 62,
+    "TikTok": 70
+   },
+   "observed": 407,
+   "listedViews": 841985991,
+   "likes": 91129634,
+   "knownLikes": 387,
+   "knownViews": 401,
+   "siteByPlatform": {
+    "YouTube": 210879,
+    "Instagram": 201520,
+    "TikTok": 452501
+   },
+   "byViews": {
+    "YouTube": 163564368,
+    "Instagram": 28341867,
+    "TikTok": 650079756
+   },
+   "byLikes": {
+    "YouTube": 2083578,
+    "Instagram": 1935537,
+    "TikTok": 87110519
+   },
+   "broadPosts": 864900,
+   "broadViews": 841985991,
+   "postDetails": {
+    "YouTube": 210879,
+    "Instagram": 201520,
+    "TikTok": 452501
+   },
+   "viewDetails": {
+    "YouTube": 163564368,
+    "Instagram": 28341867,
+    "TikTok": 650079756
+   },
+   "sources": []
+  },
+  "25": {
+   "rank": 25,
+   "name": "거제 야호",
+   "before": 385,
+   "platformTotal": 30656,
+   "siteViews": 338247512,
+   "siteLikes": 6824810,
+   "counts": {
+    "YouTube": 305,
+    "Instagram": 66,
+    "TikTok": 15
+   },
+   "observed": 386,
+   "listedViews": 338912308,
+   "likes": 6834544,
+   "knownLikes": 377,
+   "knownViews": 378,
+   "siteByPlatform": {
+    "YouTube": 13217,
+    "Instagram": 15285,
+    "TikTok": 2154
+   },
+   "byViews": {
+    "YouTube": 266816951,
+    "Instagram": 56051425,
+    "TikTok": 16043932
+   },
+   "byLikes": {
+    "YouTube": 2885529,
+    "Instagram": 2094567,
+    "TikTok": 1854448
+   },
+   "broadPosts": 30689,
+   "broadViews": 370718644,
+   "postDetails": {
+    "YouTube": 13217,
+    "Instagram": 15285,
+    "TikTok": 2187
+   },
+   "viewDetails": {
+    "YouTube": 266816951,
+    "Instagram": 56051425,
+    "TikTok": 47850268
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#거제야호 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EA%B1%B0%EC%A0%9C%EC%95%BC%ED%98%B8",
+     "posts": 2187,
+     "views": 47850268
+    }
+   ]
+  },
+  "26": {
+   "rank": 26,
+   "name": "야르",
+   "before": 140,
+   "platformTotal": 74344,
+   "siteViews": 99227825,
+   "siteLikes": 4545981,
+   "counts": {
+    "YouTube": 77,
+    "Instagram": 49,
+    "TikTok": 17
+   },
+   "observed": 143,
+   "listedViews": 103032121,
+   "likes": 4888009,
+   "knownLikes": 136,
+   "knownViews": 134,
+   "siteByPlatform": {
+    "YouTube": 13022,
+    "Instagram": 40023,
+    "TikTok": 21299
+   },
+   "byViews": {
+    "YouTube": 33712280,
+    "Instagram": 9712642,
+    "TikTok": 59607199
+   },
+   "byLikes": {
+    "YouTube": 420696,
+    "Instagram": 921545,
+    "TikTok": 3545768
+   },
+   "broadPosts": 74344,
+   "broadViews": 482005889,
+   "postDetails": {
+    "YouTube": 13022,
+    "Instagram": 40023,
+    "TikTok": 21299
+   },
+   "viewDetails": {
+    "YouTube": 33712280,
+    "Instagram": 9712642,
+    "TikTok": 438580967
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#야르 · 전체 기간 · 야르 일반 표현 포함 가능",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EC%95%BC%EB%A5%B4",
+     "posts": 0,
+     "views": 438580967
+    }
+   ]
+  },
+  "58": {
+   "rank": 58,
+   "name": "잇츠미 챌린지·It's Me",
+   "before": 317,
+   "platformTotal": 364123,
+   "siteViews": 1431200790,
+   "siteLikes": 95999810,
+   "counts": {
+    "YouTube": 229,
+    "Instagram": 20,
+    "TikTok": 74
+   },
+   "observed": 323,
+   "listedViews": 1448783356,
+   "likes": 96309047,
+   "knownLikes": 317,
+   "knownViews": 321,
+   "siteByPlatform": {
+    "YouTube": 223,
+    "Instagram": 140100,
+    "TikTok": 223800
+   },
+   "byViews": {
+    "YouTube": 799384901,
+    "Instagram": 9449997,
+    "TikTok": 639948458
+   },
+   "byLikes": {
+    "YouTube": 9915224,
+    "Instagram": 1591063,
+    "TikTok": 84802760
+   },
+   "broadPosts": 2640329,
+   "broadViews": 1448783356,
+   "postDetails": {
+    "YouTube": 229,
+    "Instagram": 140100,
+    "TikTok": 2500000
+   },
+   "viewDetails": {
+    "YouTube": 799384901,
+    "Instagram": 9449997,
+    "TikTok": 639948458
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "잇츠 미 전체 사운드 · 2026-10-28 돌파선",
+     "url": "https://www.newspim.com/news/view/20261028000060",
+     "posts": 2500000,
+     "views": 0
+    }
+   ]
+  },
+  "66": {
+   "rank": 66,
+   "name": "라을라",
+   "before": 66,
+   "platformTotal": 66,
+   "siteViews": 4044066,
+   "siteLikes": 147683,
+   "counts": {
+    "YouTube": 51,
+    "Instagram": 6,
+    "TikTok": 22
+   },
+   "observed": 79,
+   "listedViews": 5553773,
+   "likes": 178809,
+   "knownLikes": 78,
+   "knownViews": 75,
+   "siteByPlatform": {
+    "YouTube": 40,
+    "Instagram": 6,
+    "TikTok": 20
+   },
+   "byViews": {
+    "YouTube": 4426348,
+    "Instagram": 108694,
+    "TikTok": 1018731
+   },
+   "byLikes": {
+    "YouTube": 74283,
+    "Instagram": 8819,
+    "TikTok": 95707
+   },
+   "broadPosts": 98,
+   "broadViews": 5553773,
+   "postDetails": {
+    "YouTube": 51,
+    "Instagram": 6,
+    "TikTok": 41
+   },
+   "viewDetails": {
+    "YouTube": 4426348,
+    "Instagram": 108694,
+    "TikTok": 1018731
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#라을라 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EB%9D%BC%EC%9D%84%EB%9D%BC",
+     "posts": 41,
+     "views": 0
+    }
+   ]
+  },
+  "62": {
+   "rank": 62,
+   "name": "6-7·식스세븐 챌린지",
+   "before": 219,
+   "platformTotal": 813528,
+   "siteViews": 1133992894,
+   "siteLikes": 59780934,
+   "counts": {
+    "YouTube": 130,
+    "Instagram": 33,
+    "TikTok": 72
+   },
+   "observed": 235,
+   "listedViews": 1222012369,
+   "likes": 60410863,
+   "knownLikes": 215,
+   "knownViews": 230,
+   "siteByPlatform": {
+    "YouTube": 828,
+    "Instagram": 93100,
+    "TikTok": 719600
+   },
+   "byViews": {
+    "YouTube": 349310405,
+    "Instagram": 20169142,
+    "TikTok": 852532822
+   },
+   "byLikes": {
+    "YouTube": 3010103,
+    "Instagram": 1060308,
+    "TikTok": 56340452
+   },
+   "broadPosts": 1993928,
+   "broadViews": 1247528747,
+   "postDetails": {
+    "YouTube": 828,
+    "Instagram": 93100,
+    "TikTok": 1900000
+   },
+   "viewDetails": {
+    "YouTube": 349310405,
+    "Instagram": 20169142,
+    "TikTok": 878049200
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "Gazan 67 곡 사용 · ChartEx 반올림",
+     "url": "https://chartex.com/tiktok/account/gazanmusic-1613365",
+     "posts": 1900000,
+     "views": 0
+    },
+    {
+     "p": "TikTok",
+     "title": "67 공개 영상 300편 · 2026-04-20",
+     "url": "https://trackbounty.com/sound/67-six-seven-gazan",
+     "posts": 0,
+     "views": 878049200
+    }
+   ]
+  },
+  "49": {
+   "rank": 49,
+   "name": "얼음 녹을 때까지 공부하기",
+   "before": 131,
+   "platformTotal": 131,
+   "siteViews": 413216328,
+   "siteLikes": 2179506,
+   "counts": {
+    "YouTube": 88,
+    "Instagram": 7,
+    "TikTok": 38
+   },
+   "observed": 133,
+   "listedViews": 426302820,
+   "likes": 2337462,
+   "knownLikes": 115,
+   "knownViews": 130,
+   "siteByPlatform": {
+    "YouTube": 86,
+    "Instagram": 7,
+    "TikTok": 38
+   },
+   "byViews": {
+    "YouTube": 422828900,
+    "Instagram": 2199546,
+    "TikTok": 1274374
+   },
+   "byLikes": {
+    "YouTube": 2198854,
+    "Instagram": 107891,
+    "TikTok": 30717
+   },
+   "broadPosts": 133,
+   "broadViews": 426302820,
+   "postDetails": {
+    "YouTube": 88,
+    "Instagram": 7,
+    "TikTok": 38
+   },
+   "viewDetails": {
+    "YouTube": 422828900,
+    "Instagram": 2199546,
+    "TikTok": 1274374
+   },
+   "sources": []
+  },
+  "59": {
+   "rank": 59,
+   "name": "코핀·Copines",
+   "before": 177,
+   "platformTotal": 177,
+   "siteViews": 332488976,
+   "siteLikes": 20855876,
+   "counts": {
+    "YouTube": 98,
+    "Instagram": 31,
+    "TikTok": 56
+   },
+   "observed": 185,
+   "listedViews": 335719246,
+   "likes": 20903110,
+   "knownLikes": 170,
+   "knownViews": 176,
+   "siteByPlatform": {
+    "YouTube": 95,
+    "Instagram": 31,
+    "TikTok": 51
+   },
+   "byViews": {
+    "YouTube": 140237671,
+    "Instagram": 3863975,
+    "TikTok": 191617600
+   },
+   "byLikes": {
+    "YouTube": 1810011,
+    "Instagram": 549748,
+    "TikTok": 18543351
+   },
+   "broadPosts": 1925342,
+   "broadViews": 1133547546,
+   "postDetails": {
+    "YouTube": 98,
+    "Instagram": 31,
+    "TikTok": 1925213
+   },
+   "viewDetails": {
+    "YouTube": 140237671,
+    "Instagram": 3863975,
+    "TikTok": 989445900
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "Copines 단일 음원 · Tokchart 2026-12-13",
+     "url": "https://tokchart.com/sounds/aya-nakamura-copines_6704951430974801921",
+     "posts": 1925213,
+     "views": 0
+    },
+    {
+     "p": "TikTok",
+     "title": "Copines 공개 영상 300편 · 2026-04-29",
+     "url": "https://trackbounty.com/sound/copines-aya-nakamura",
+     "posts": 0,
+     "views": 989445900
+    }
+   ]
+  },
+  "27": {
+   "rank": 27,
+   "name": "영크크·늙크크",
+   "before": 587,
+   "platformTotal": 75194,
+   "siteViews": 389486473,
+   "siteLikes": 39909707,
+   "counts": {
+    "YouTube": 476,
+    "Instagram": 66,
+    "TikTok": 48
+   },
+   "observed": 590,
+   "listedViews": 400736696,
+   "likes": 40144484,
+   "knownLikes": 575,
+   "knownViews": 566,
+   "siteByPlatform": {
+    "YouTube": 9109,
+    "Instagram": 15119,
+    "TikTok": 50966
+   },
+   "byViews": {
+    "YouTube": 214503466,
+    "Instagram": 28796927,
+    "TikTok": 157436303
+   },
+   "byLikes": {
+    "YouTube": 5795159,
+    "Instagram": 3265584,
+    "TikTok": 31083741
+   },
+   "broadPosts": 75194,
+   "broadViews": 400736696,
+   "postDetails": {
+    "YouTube": 9109,
+    "Instagram": 15119,
+    "TikTok": 50966
+   },
+   "viewDetails": {
+    "YouTube": 214503466,
+    "Instagram": 28796927,
+    "TikTok": 157436303
+   },
+   "sources": []
+  },
+  "28": {
+   "rank": 28,
+   "name": "알고리즘에 나타나기로 함",
+   "before": 347,
+   "platformTotal": 6104,
+   "siteViews": 49533961,
+   "siteLikes": 2205600,
+   "counts": {
+    "YouTube": 246,
+    "Instagram": 62,
+    "TikTok": 40
+   },
+   "observed": 348,
+   "listedViews": 49814798,
+   "likes": 2206760,
+   "knownLikes": 328,
+   "knownViews": 338,
+   "siteByPlatform": {
+    "YouTube": 3234,
+    "Instagram": 1719,
+    "TikTok": 1151
+   },
+   "byViews": {
+    "YouTube": 24034752,
+    "Instagram": 6433478,
+    "TikTok": 19346568
+   },
+   "byLikes": {
+    "YouTube": 286932,
+    "Instagram": 938996,
+    "TikTok": 980832
+   },
+   "broadPosts": 6104,
+   "broadViews": 49814798,
+   "postDetails": {
+    "YouTube": 3234,
+    "Instagram": 1719,
+    "TikTok": 1151
+   },
+   "viewDetails": {
+    "YouTube": 24034752,
+    "Instagram": 6433478,
+    "TikTok": 19346568
+   },
+   "sources": []
+  },
+  "64": {
+   "rank": 64,
+   "name": "엘링 홀란 밈",
+   "before": 117,
+   "platformTotal": 117,
+   "siteViews": 350471696,
+   "siteLikes": 15509550,
+   "counts": {
+    "YouTube": 60,
+    "Instagram": 8,
+    "TikTok": 54
+   },
+   "observed": 122,
+   "listedViews": 350742572,
+   "likes": 15538594,
+   "knownLikes": 113,
+   "knownViews": 117,
+   "siteByPlatform": {
+    "YouTube": 60,
+    "Instagram": 7,
+    "TikTok": 50
+   },
+   "byViews": {
+    "YouTube": 333297239,
+    "Instagram": 6098236,
+    "TikTok": 11347097
+   },
+   "byLikes": {
+    "YouTube": 1834290,
+    "Instagram": 13072228,
+    "TikTok": 632076
+   },
+   "broadPosts": 122,
+   "broadViews": 350742572,
+   "postDetails": {
+    "YouTube": 60,
+    "Instagram": 8,
+    "TikTok": 54
+   },
+   "viewDetails": {
+    "YouTube": 333297239,
+    "Instagram": 6098236,
+    "TikTok": 11347097
+   },
+   "sources": []
+  },
+  "29": {
+   "rank": 29,
+   "name": "감옥에서 누가 돌아왔게·안전 귀가",
+   "before": 231,
+   "platformTotal": 1506,
+   "siteViews": 50399939,
+   "siteLikes": 1884972,
+   "counts": {
+    "YouTube": 161,
+    "Instagram": 50,
+    "TikTok": 21
+   },
+   "observed": 232,
+   "listedViews": 51006487,
+   "likes": 1898023,
+   "knownLikes": 224,
+   "knownViews": 214,
+   "siteByPlatform": {
+    "YouTube": 456,
+    "Instagram": 606,
+    "TikTok": 444
+   },
+   "byViews": {
+    "YouTube": 41334617,
+    "Instagram": 7232054,
+    "TikTok": 2439816
+   },
+   "byLikes": {
+    "YouTube": 638535,
+    "Instagram": 1156243,
+    "TikTok": 103245
+   },
+   "broadPosts": 1506,
+   "broadViews": 53923510,
+   "postDetails": {
+    "YouTube": 456,
+    "Instagram": 606,
+    "TikTok": 444
+   },
+   "viewDetails": {
+    "YouTube": 41334617,
+    "Instagram": 7232054,
+    "TikTok": 5356839
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#감옥에서누가돌아왔게 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EA%B0%90%EC%98%A5%EC%97%90%EC%84%9C%EB%88%84%EA%B0%80%EB%8F%8C%EC%95%84%EC%99%94%EA%B2%8C",
+     "posts": 0,
+     "views": 5356839
+    }
+   ]
+  },
+  "30": {
+   "rank": 30,
+   "name": "담담디디디디",
+   "before": 219,
+   "platformTotal": 136379,
+   "siteViews": 135516840,
+   "siteLikes": 8417440,
+   "counts": {
+    "YouTube": 185,
+    "Instagram": 17,
+    "TikTok": 21
+   },
+   "observed": 223,
+   "listedViews": 135893890,
+   "likes": 8423160,
+   "knownLikes": 217,
+   "knownViews": 223,
+   "siteByPlatform": {
+    "YouTube": 313,
+    "Instagram": 13,
+    "TikTok": 136053
+   },
+   "byViews": {
+    "YouTube": 84675210,
+    "Instagram": 755188,
+    "TikTok": 50463492
+   },
+   "byLikes": {
+    "YouTube": 901227,
+    "Instagram": 154176,
+    "TikTok": 7367757
+   },
+   "broadPosts": 136383,
+   "broadViews": 164743755,
+   "postDetails": {
+    "YouTube": 313,
+    "Instagram": 17,
+    "TikTok": 136053
+   },
+   "viewDetails": {
+    "YouTube": 84675210,
+    "Instagram": 755188,
+    "TikTok": 79313357
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#damdamdidididi · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=damdamdidididi",
+     "posts": 0,
+     "views": 79313357
+    }
+   ]
+  },
+  "56": {
+   "rank": 56,
+   "name": "배드 챌린지·최산 BAD",
+   "before": 305,
+   "platformTotal": 274087,
+   "siteViews": 1174441410,
+   "siteLikes": 94958508,
+   "counts": {
+    "YouTube": 196,
+    "Instagram": 30,
+    "TikTok": 80
+   },
+   "observed": 306,
+   "listedViews": 1179127714,
+   "likes": 94990925,
+   "knownLikes": 304,
+   "knownViews": 303,
+   "siteByPlatform": {
+    "YouTube": 387,
+    "Instagram": 180500,
+    "TikTok": 93200
+   },
+   "byViews": {
+    "YouTube": 581165841,
+    "Instagram": 6595647,
+    "TikTok": 591366226
+   },
+   "byLikes": {
+    "YouTube": 8044580,
+    "Instagram": 838778,
+    "TikTok": 86107567
+   },
+   "broadPosts": 833157,
+   "broadViews": 1179127714,
+   "postDetails": {
+    "YouTube": 387,
+    "Instagram": 180500,
+    "TikTok": 652270
+   },
+   "viewDetails": {
+    "YouTube": 581165841,
+    "Instagram": 6595647,
+    "TikTok": 591366226
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "ATEEZ BAD 음원 사용 · ChartEx 공개 집계",
+     "url": "https://chartex.com/song/ateez-bad-13484408",
+     "posts": 652270,
+     "views": 0
+    }
+   ]
+  },
+  "51": {
+   "rank": 51,
+   "name": "1일차 연기 챌린지",
+   "before": 329,
+   "platformTotal": 429,
+   "siteViews": 20719748,
+   "siteLikes": 1852542,
+   "counts": {
+    "YouTube": 187,
+    "Instagram": 52,
+    "TikTok": 99
+   },
+   "observed": 338,
+   "listedViews": 20840824,
+   "likes": 1857345,
+   "knownLikes": 326,
+   "knownViews": 329,
+   "siteByPlatform": {
+    "YouTube": 178,
+    "Instagram": 152,
+    "TikTok": 99
+   },
+   "byViews": {
+    "YouTube": 5817253,
+    "Instagram": 10090069,
+    "TikTok": 4933502
+   },
+   "byLikes": {
+    "YouTube": 156073,
+    "Instagram": 1074558,
+    "TikTok": 626714
+   },
+   "broadPosts": 438,
+   "broadViews": 20840824,
+   "postDetails": {
+    "YouTube": 187,
+    "Instagram": 152,
+    "TikTok": 99
+   },
+   "viewDetails": {
+    "YouTube": 5817253,
+    "Instagram": 10090069,
+    "TikTok": 4933502
+   },
+   "sources": []
+  },
+  "31": {
+   "rank": 31,
+   "name": "멧챠 카멜레온",
+   "before": 698,
+   "platformTotal": 464410,
+   "siteViews": 2189698306,
+   "siteLikes": 82213684,
+   "counts": {
+    "YouTube": 602,
+    "Instagram": 60,
+    "TikTok": 61
+   },
+   "observed": 723,
+   "listedViews": 2246387026,
+   "likes": 82522745,
+   "knownLikes": 710,
+   "knownViews": 709,
+   "siteByPlatform": {
+    "YouTube": 250284,
+    "Instagram": 84009,
+    "TikTok": 130117
+   },
+   "byViews": {
+    "YouTube": 1653937114,
+    "Instagram": 208936768,
+    "TikTok": 383513144
+   },
+   "byLikes": {
+    "YouTube": 17022526,
+    "Instagram": 26136158,
+    "TikTok": 39364061
+   },
+   "broadPosts": 464410,
+   "broadViews": 8826280498,
+   "postDetails": {
+    "YouTube": 250284,
+    "Instagram": 84009,
+    "TikTok": 130117
+   },
+   "viewDetails": {
+    "YouTube": 1653937114,
+    "Instagram": 208936768,
+    "TikTok": 6963406616
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#mecchachameleon · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=mecchachameleon",
+     "posts": 0,
+     "views": 6963406616
+    }
+   ]
+  },
+  "32": {
+   "rank": 32,
+   "name": "폴리에스터 에딧",
+   "before": 364,
+   "platformTotal": 16875,
+   "siteViews": 135981163,
+   "siteLikes": 17458353,
+   "counts": {
+    "YouTube": 306,
+    "Instagram": 29,
+    "TikTok": 32
+   },
+   "observed": 367,
+   "listedViews": 137280638,
+   "likes": 17581531,
+   "knownLikes": 353,
+   "knownViews": 359,
+   "siteByPlatform": {
+    "YouTube": 1270,
+    "Instagram": 203,
+    "TikTok": 15402
+   },
+   "byViews": {
+    "YouTube": 46509555,
+    "Instagram": 2118481,
+    "TikTok": 88652602
+   },
+   "byLikes": {
+    "YouTube": 1056961,
+    "Instagram": 762238,
+    "TikTok": 15762332
+   },
+   "broadPosts": 16875,
+   "broadViews": 378844043,
+   "postDetails": {
+    "YouTube": 1270,
+    "Instagram": 203,
+    "TikTok": 15402
+   },
+   "viewDetails": {
+    "YouTube": 46509555,
+    "Instagram": 2118481,
+    "TikTok": 330216007
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#polyesteredit · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=polyesteredit",
+     "posts": 0,
+     "views": 330216007
+    }
+   ]
+  },
+  "33": {
+   "rank": 33,
+   "name": "면접을 포기하겠습니다",
+   "before": 148,
+   "platformTotal": 215,
+   "siteViews": 13978146,
+   "siteLikes": 518594,
+   "counts": {
+    "YouTube": 114,
+    "Instagram": 29,
+    "TikTok": 5
+   },
+   "observed": 148,
+   "listedViews": 14137036,
+   "likes": 519589,
+   "knownLikes": 140,
+   "knownViews": 129,
+   "siteByPlatform": {
+    "YouTube": 108,
+    "Instagram": 102,
+    "TikTok": 5
+   },
+   "byViews": {
+    "YouTube": 11866229,
+    "Instagram": 2234602,
+    "TikTok": 36205
+   },
+   "byLikes": {
+    "YouTube": 159118,
+    "Instagram": 359118,
+    "TikTok": 1353
+   },
+   "broadPosts": 221,
+   "broadViews": 14137036,
+   "postDetails": {
+    "YouTube": 114,
+    "Instagram": 102,
+    "TikTok": 5
+   },
+   "viewDetails": {
+    "YouTube": 11866229,
+    "Instagram": 2234602,
+    "TikTok": 36205
+   },
+   "sources": []
+  },
+  "34": {
+   "rank": 34,
+   "name": "L을 가져가",
+   "before": 423,
+   "platformTotal": 120778,
+   "siteViews": 314758689,
+   "siteLikes": 5117137,
+   "counts": {
+    "YouTube": 264,
+    "Instagram": 102,
+    "TikTok": 59
+   },
+   "observed": 425,
+   "listedViews": 329410057,
+   "likes": 5241398,
+   "knownLikes": 405,
+   "knownViews": 418,
+   "siteByPlatform": {
+    "YouTube": 78175,
+    "Instagram": 9707,
+    "TikTok": 32896
+   },
+   "byViews": {
+    "YouTube": 244863059,
+    "Instagram": 37940219,
+    "TikTok": 46606779
+   },
+   "byLikes": {
+    "YouTube": 2204590,
+    "Instagram": 1498679,
+    "TikTok": 1538129
+   },
+   "broadPosts": 120778,
+   "broadViews": 401588915,
+   "postDetails": {
+    "YouTube": 78175,
+    "Instagram": 9707,
+    "TikTok": 32896
+   },
+   "viewDetails": {
+    "YouTube": 244863059,
+    "Instagram": 37940219,
+    "TikTok": 118785637
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#l을가져가 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=l%EC%9D%84%EA%B0%80%EC%A0%B8%EA%B0%80",
+     "posts": 0,
+     "views": 118785637
+    }
+   ]
+  },
+  "35": {
+   "rank": 35,
+   "name": "스톰 챌린지",
+   "before": 440,
+   "platformTotal": 224279,
+   "siteViews": 279177542,
+   "siteLikes": 15928691,
+   "counts": {
+    "YouTube": 313,
+    "Instagram": 88,
+    "TikTok": 43
+   },
+   "observed": 444,
+   "listedViews": 296916531,
+   "likes": 16185490,
+   "knownLikes": 429,
+   "knownViews": 434,
+   "siteByPlatform": {
+    "YouTube": 21765,
+    "Instagram": 182112,
+    "TikTok": 20402
+   },
+   "byViews": {
+    "YouTube": 175163666,
+    "Instagram": 30569103,
+    "TikTok": 91183762
+   },
+   "byLikes": {
+    "YouTube": 2378466,
+    "Instagram": 1738108,
+    "TikTok": 12068916
+   },
+   "broadPosts": 224279,
+   "broadViews": 296916531,
+   "postDetails": {
+    "YouTube": 21765,
+    "Instagram": 182112,
+    "TikTok": 20402
+   },
+   "viewDetails": {
+    "YouTube": 175163666,
+    "Instagram": 30569103,
+    "TikTok": 91183762
+   },
+   "sources": []
+  },
+  "36": {
+   "rank": 36,
+   "name": "Let’s Groove·그루브 밈",
+   "before": 469,
+   "platformTotal": 734684,
+   "siteViews": 941307837,
+   "siteLikes": 23138662,
+   "counts": {
+    "YouTube": 391,
+    "Instagram": 63,
+    "TikTok": 17
+   },
+   "observed": 471,
+   "listedViews": 944789391,
+   "likes": 23169787,
+   "knownLikes": 461,
+   "knownViews": 467,
+   "siteByPlatform": {
+    "YouTube": 278325,
+    "Instagram": 404014,
+    "TikTok": 52345
+   },
+   "byViews": {
+    "YouTube": 840432310,
+    "Instagram": 14244981,
+    "TikTok": 90112100
+   },
+   "byLikes": {
+    "YouTube": 10696400,
+    "Instagram": 2493187,
+    "TikTok": 9980200
+   },
+   "broadPosts": 734684,
+   "broadViews": 1806148077,
+   "postDetails": {
+    "YouTube": 278325,
+    "Instagram": 404014,
+    "TikTok": 52345
+   },
+   "viewDetails": {
+    "YouTube": 840432310,
+    "Instagram": 14244981,
+    "TikTok": 951470786
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#letsgroove · 전체 기간 · 원곡 태그",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=letsgroove",
+     "posts": 0,
+     "views": 951470786
+    }
+   ]
+  },
+  "63": {
+   "rank": 63,
+   "name": "모기 잡기·Mosquito Squish 필터",
+   "before": 83,
+   "platformTotal": 83,
+   "siteViews": 52706641,
+   "siteLikes": 793029,
+   "counts": {
+    "YouTube": 24,
+    "Instagram": 5,
+    "TikTok": 56
+   },
+   "observed": 85,
+   "listedViews": 56010320,
+   "likes": 839220,
+   "knownLikes": 83,
+   "knownViews": 84,
+   "siteByPlatform": {
+    "YouTube": 23,
+    "Instagram": 5,
+    "TikTok": 55
+   },
+   "byViews": {
+    "YouTube": 106745,
+    "Instagram": 192884,
+    "TikTok": 55710691
+   },
+   "byLikes": {
+    "YouTube": 2312,
+    "Instagram": 14409,
+    "TikTok": 822499
+   },
+   "broadPosts": 85,
+   "broadViews": 56010320,
+   "postDetails": {
+    "YouTube": 24,
+    "Instagram": 5,
+    "TikTok": 56
+   },
+   "viewDetails": {
+    "YouTube": 106745,
+    "Instagram": 192884,
+    "TikTok": 55710691
+   },
+   "sources": []
+  },
+  "37": {
+   "rank": 37,
+   "name": "박수 치는 고양이",
+   "before": 399,
+   "platformTotal": 52520,
+   "siteViews": 439257583,
+   "siteLikes": 28660817,
+   "counts": {
+    "YouTube": 279,
+    "Instagram": 67,
+    "TikTok": 61
+   },
+   "observed": 407,
+   "listedViews": 458868941,
+   "likes": 29083101,
+   "knownLikes": 369,
+   "knownViews": 389,
+   "siteByPlatform": {
+    "YouTube": 2715,
+    "Instagram": 7528,
+    "TikTok": 42277
+   },
+   "byViews": {
+    "YouTube": 164884606,
+    "Instagram": 149167393,
+    "TikTok": 144816942
+   },
+   "byLikes": {
+    "YouTube": 1229241,
+    "Instagram": 9479890,
+    "TikTok": 18373970
+   },
+   "broadPosts": 52520,
+   "broadViews": 458868941,
+   "postDetails": {
+    "YouTube": 2715,
+    "Instagram": 7528,
+    "TikTok": 42277
+   },
+   "viewDetails": {
+    "YouTube": 164884606,
+    "Instagram": 149167393,
+    "TikTok": 144816942
+   },
+   "sources": []
+  },
+  "38": {
+   "rank": 38,
+   "name": "거북이 챌린지",
+   "before": 410,
+   "platformTotal": 4817,
+   "siteViews": 305569606,
+   "siteLikes": 7659812,
+   "counts": {
+    "YouTube": 303,
+    "Instagram": 89,
+    "TikTok": 19
+   },
+   "observed": 411,
+   "listedViews": 316736523,
+   "likes": 7718333,
+   "knownLikes": 393,
+   "knownViews": 400,
+   "siteByPlatform": {
+    "YouTube": 297,
+    "Instagram": 3739,
+    "TikTok": 781
+   },
+   "byViews": {
+    "YouTube": 290795436,
+    "Instagram": 24244148,
+    "TikTok": 1696939
+   },
+   "byLikes": {
+    "YouTube": 2123655,
+    "Instagram": 5535124,
+    "TikTok": 59554
+   },
+   "broadPosts": 4823,
+   "broadViews": 316736523,
+   "postDetails": {
+    "YouTube": 303,
+    "Instagram": 3739,
+    "TikTok": 781
+   },
+   "viewDetails": {
+    "YouTube": 290795436,
+    "Instagram": 24244148,
+    "TikTok": 1696939
+   },
+   "sources": []
+  },
+  "39": {
+   "rank": 39,
+   "name": "영원은 그렇듯",
+   "before": 496,
+   "platformTotal": 8385,
+   "siteViews": 41351703,
+   "siteLikes": 2422098,
+   "counts": {
+    "YouTube": 405,
+    "Instagram": 71,
+    "TikTok": 21
+   },
+   "observed": 497,
+   "listedViews": 42122749,
+   "likes": 2491775,
+   "knownLikes": 477,
+   "knownViews": 485,
+   "siteByPlatform": {
+    "YouTube": 6578,
+    "Instagram": 1123,
+    "TikTok": 684
+   },
+   "byViews": {
+    "YouTube": 21294301,
+    "Instagram": 16471909,
+    "TikTok": 4356539
+   },
+   "byLikes": {
+    "YouTube": 289144,
+    "Instagram": 1887771,
+    "TikTok": 314860
+   },
+   "broadPosts": 8385,
+   "broadViews": 48966843,
+   "postDetails": {
+    "YouTube": 6578,
+    "Instagram": 1123,
+    "TikTok": 684
+   },
+   "viewDetails": {
+    "YouTube": 21294301,
+    "Instagram": 16471909,
+    "TikTok": 11200633
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#영원은그렇듯 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EC%98%81%EC%9B%90%EC%9D%80%EA%B7%B8%EB%A0%87%EB%93%AF",
+     "posts": 0,
+     "views": 11200633
+    }
+   ]
+  },
+  "40": {
+   "rank": 40,
+   "name": "Boxing Cat·복싱 고양이",
+   "before": 203,
+   "platformTotal": 125297,
+   "siteViews": 40106156,
+   "siteLikes": 3132841,
+   "counts": {
+    "YouTube": 133,
+    "Instagram": 52,
+    "TikTok": 18
+   },
+   "observed": 203,
+   "listedViews": 40985165,
+   "likes": 3146023,
+   "knownLikes": 199,
+   "knownViews": 193,
+   "siteByPlatform": {
+    "YouTube": 2798,
+    "Instagram": 120023,
+    "TikTok": 2476
+   },
+   "byViews": {
+    "YouTube": 19807363,
+    "Instagram": 16020181,
+    "TikTok": 5157621
+   },
+   "byLikes": {
+    "YouTube": 343792,
+    "Instagram": 2130549,
+    "TikTok": 671682
+   },
+   "broadPosts": 125332,
+   "broadViews": 65642882,
+   "postDetails": {
+    "YouTube": 2798,
+    "Instagram": 120023,
+    "TikTok": 2511
+   },
+   "viewDetails": {
+    "YouTube": 19807363,
+    "Instagram": 16020181,
+    "TikTok": 29815338
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#boxingcat · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=boxingcat",
+     "posts": 2511,
+     "views": 29815338
+    }
+   ]
+  },
+  "67": {
+   "rank": 67,
+   "name": "상동호수공원 어디로 가요",
+   "before": 83,
+   "platformTotal": 164,
+   "siteViews": 4903796,
+   "siteLikes": 404756,
+   "counts": {
+    "YouTube": 52,
+    "Instagram": 22,
+    "TikTok": 22
+   },
+   "observed": 96,
+   "listedViews": 5468107,
+   "likes": 433140,
+   "knownLikes": 87,
+   "knownViews": 87,
+   "siteByPlatform": {
+    "YouTube": 45,
+    "Instagram": 100,
+    "TikTok": 19
+   },
+   "byViews": {
+    "YouTube": 1580267,
+    "Instagram": 3547659,
+    "TikTok": 340181
+   },
+   "byLikes": {
+    "YouTube": 17326,
+    "Instagram": 389943,
+    "TikTok": 25871
+   },
+   "broadPosts": 174,
+   "broadViews": 5468107,
+   "postDetails": {
+    "YouTube": 52,
+    "Instagram": 100,
+    "TikTok": 22
+   },
+   "viewDetails": {
+    "YouTube": 1580267,
+    "Instagram": 3547659,
+    "TikTok": 340181
+   },
+   "sources": []
+  },
+  "41": {
+   "rank": 41,
+   "name": "존박 랩으로 주문하기",
+   "before": 350,
+   "platformTotal": 3206,
+   "siteViews": 152998171,
+   "siteLikes": 3141623,
+   "counts": {
+    "YouTube": 237,
+    "Instagram": 72,
+    "TikTok": 43
+   },
+   "observed": 352,
+   "listedViews": 161708825,
+   "likes": 3302059,
+   "knownLikes": 342,
+   "knownViews": 346,
+   "siteByPlatform": {
+    "YouTube": 1544,
+    "Instagram": 1479,
+    "TikTok": 183
+   },
+   "byViews": {
+    "YouTube": 137498110,
+    "Instagram": 20445696,
+    "TikTok": 3765019
+   },
+   "byLikes": {
+    "YouTube": 1310026,
+    "Instagram": 1883743,
+    "TikTok": 108290
+   },
+   "broadPosts": 3206,
+   "broadViews": 161708825,
+   "postDetails": {
+    "YouTube": 1544,
+    "Instagram": 1479,
+    "TikTok": 183
+   },
+   "viewDetails": {
+    "YouTube": 137498110,
+    "Instagram": 20445696,
+    "TikTok": 3765019
+   },
+   "sources": []
+  },
+  "42": {
+   "rank": 42,
+   "name": "줴줴이야",
+   "before": 309,
+   "platformTotal": 17668,
+   "siteViews": 92045965,
+   "siteLikes": 2910720,
+   "counts": {
+    "YouTube": 223,
+    "Instagram": 53,
+    "TikTok": 36
+   },
+   "observed": 312,
+   "listedViews": 96169190,
+   "likes": 3145227,
+   "knownLikes": 297,
+   "knownViews": 298,
+   "siteByPlatform": {
+    "YouTube": 4100,
+    "Instagram": 1111,
+    "TikTok": 12457
+   },
+   "byViews": {
+    "YouTube": 51838074,
+    "Instagram": 30892510,
+    "TikTok": 13438606
+   },
+   "byLikes": {
+    "YouTube": 502018,
+    "Instagram": 2113842,
+    "TikTok": 529367
+   },
+   "broadPosts": 17668,
+   "broadViews": 108625043,
+   "postDetails": {
+    "YouTube": 4100,
+    "Instagram": 1111,
+    "TikTok": 12457
+   },
+   "viewDetails": {
+    "YouTube": 51838074,
+    "Instagram": 30892510,
+    "TikTok": 25894459
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#줴줴이야 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EC%A4%B4%EC%A4%B4%EC%9D%B4%EC%95%BC",
+     "posts": 0,
+     "views": 25894459
+    }
+   ]
+  },
+  "43": {
+   "rank": 43,
+   "name": "꿈꾸던 어른이 되었나요?",
+   "before": 430,
+   "platformTotal": 87852,
+   "siteViews": 233562949,
+   "siteLikes": 2760648,
+   "counts": {
+    "YouTube": 350,
+    "Instagram": 71,
+    "TikTok": 15
+   },
+   "observed": 436,
+   "listedViews": 306737131,
+   "likes": 3246617,
+   "knownLikes": 430,
+   "knownViews": 434,
+   "siteByPlatform": {
+    "YouTube": 42239,
+    "Instagram": 45009,
+    "TikTok": 604
+   },
+   "byViews": {
+    "YouTube": 283202888,
+    "Instagram": 19603680,
+    "TikTok": 3930563
+   },
+   "byLikes": {
+    "YouTube": 2147436,
+    "Instagram": 1015654,
+    "TikTok": 83527
+   },
+   "broadPosts": 88374,
+   "broadViews": 312710446,
+   "postDetails": {
+    "YouTube": 42239,
+    "Instagram": 45009,
+    "TikTok": 1126
+   },
+   "viewDetails": {
+    "YouTube": 283202888,
+    "Instagram": 19603680,
+    "TikTok": 9903878
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#꿈꾸던어른이되었나요 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EA%BF%88%EA%BE%B8%EB%8D%98%EC%96%B4%EB%A5%B8%EC%9D%B4%EB%90%98%EC%97%88%EB%82%98%EC%9A%94",
+     "posts": 1126,
+     "views": 9903878
+    }
+   ]
+  },
+  "45": {
+   "rank": 45,
+   "name": "한정선",
+   "before": 105,
+   "platformTotal": 29703,
+   "siteViews": 42873518,
+   "siteLikes": 823093,
+   "counts": {
+    "YouTube": 85,
+    "Instagram": 21,
+    "TikTok": 4
+   },
+   "observed": 110,
+   "listedViews": 47695865,
+   "likes": 832935,
+   "knownLikes": 107,
+   "knownViews": 107,
+   "siteByPlatform": {
+    "YouTube": 683,
+    "Instagram": 29016,
+    "TikTok": 4
+   },
+   "byViews": {
+    "YouTube": 33195707,
+    "Instagram": 11898544,
+    "TikTok": 2601614
+   },
+   "byLikes": {
+    "YouTube": 350684,
+    "Instagram": 289689,
+    "TikTok": 192562
+   },
+   "broadPosts": 33147,
+   "broadViews": 136709027,
+   "postDetails": {
+    "YouTube": 683,
+    "Instagram": 29016,
+    "TikTok": 3448
+   },
+   "viewDetails": {
+    "YouTube": 33195707,
+    "Instagram": 11898544,
+    "TikTok": 91614776
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#한정선 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%ED%95%9C%EC%A0%95%EC%84%A0",
+     "posts": 3448,
+     "views": 91614776
+    }
+   ]
+  },
+  "46": {
+   "rank": 46,
+   "name": "치이카와",
+   "before": 3858,
+   "platformTotal": 499439,
+   "siteViews": 929041101,
+   "siteLikes": 48776118,
+   "counts": {
+    "YouTube": 1448,
+    "Instagram": 2444,
+    "TikTok": 5
+   },
+   "observed": 3897,
+   "listedViews": 957656290,
+   "likes": 50238490,
+   "knownLikes": 3811,
+   "knownViews": 2839,
+   "siteByPlatform": {
+    "YouTube": 97426,
+    "Instagram": 402008,
+    "TikTok": 5
+   },
+   "byViews": {
+    "YouTube": 663319122,
+    "Instagram": 294257544,
+    "TikTok": 79624
+   },
+   "byLikes": {
+    "YouTube": 8541017,
+    "Instagram": 41694793,
+    "TikTok": 2680
+   },
+   "broadPosts": 907376,
+   "broadViews": 11919715551,
+   "postDetails": {
+    "YouTube": 97426,
+    "Instagram": 402008,
+    "TikTok": 407942
+   },
+   "viewDetails": {
+    "YouTube": 663319122,
+    "Instagram": 294257544,
+    "TikTok": 10962138885
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#chiikawa · 전체 기간 · 한국어·일본어·중국어 태그와 겹쳐 영문 하나만 선택",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=chiikawa",
+     "posts": 407942,
+     "views": 10962138885
+    }
+   ]
+  },
+  "47": {
+   "rank": 47,
+   "name": "리듬세상",
+   "before": 33,
+   "platformTotal": 4835,
+   "siteViews": 3809636,
+   "siteLikes": 176360,
+   "counts": {
+    "YouTube": 36,
+    "Instagram": 4,
+    "TikTok": 1
+   },
+   "observed": 41,
+   "listedViews": 6510946,
+   "likes": 289173,
+   "knownLikes": 40,
+   "knownViews": 40,
+   "siteByPlatform": {
+    "YouTube": 3329,
+    "Instagram": 1505,
+    "TikTok": 1
+   },
+   "byViews": {
+    "YouTube": 3709517,
+    "Instagram": 2801429,
+    "TikTok": 0
+   },
+   "byLikes": {
+    "YouTube": 130281,
+    "Instagram": 158857,
+    "TikTok": 35
+   },
+   "broadPosts": 25314,
+   "broadViews": 979475733,
+   "postDetails": {
+    "YouTube": 3329,
+    "Instagram": 1505,
+    "TikTok": 20480
+   },
+   "viewDetails": {
+    "YouTube": 3709517,
+    "Instagram": 2801429,
+    "TikTok": 972964787
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#rhythmheaven · 전체 기간 · 게임 리듬세상 전체",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=rhythmheaven",
+     "posts": 20480,
+     "views": 972964787
+    }
+   ]
+  },
+  "65": {
+   "rank": 65,
+   "name": "라우럴·지수 Louder",
+   "before": 162,
+   "platformTotal": 814,
+   "siteViews": 45060312,
+   "siteLikes": 4684785,
+   "counts": {
+    "YouTube": 84,
+    "Instagram": 31,
+    "TikTok": 51
+   },
+   "observed": 166,
+   "listedViews": 49049317,
+   "likes": 4714679,
+   "knownLikes": 160,
+   "knownViews": 154,
+   "siteByPlatform": {
+    "YouTube": 265,
+    "Instagram": 500,
+    "TikTok": 49
+   },
+   "byViews": {
+    "YouTube": 28246669,
+    "Instagram": 16767974,
+    "TikTok": 4034674
+   },
+   "byLikes": {
+    "YouTube": 252756,
+    "Instagram": 4142452,
+    "TikTok": 319471
+   },
+   "broadPosts": 842,
+   "broadViews": 49049317,
+   "postDetails": {
+    "YouTube": 265,
+    "Instagram": 500,
+    "TikTok": 77
+   },
+   "viewDetails": {
+    "YouTube": 28246669,
+    "Instagram": 16767974,
+    "TikTok": 4034674
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "#라우럴 · 전체 기간",
+     "url": "https://www.tiktok.com/api/challenge/detail/?challengeName=%EB%9D%BC%EC%9A%B0%EB%9F%B4",
+     "posts": 77,
+     "views": 0
+    }
+   ]
+  },
+  "68": {
+   "rank": 68,
+   "name": "체포하겠어·아일릿",
+   "before": 289,
+   "platformTotal": 284400,
+   "siteViews": 622627060,
+   "siteLikes": 63220066,
+   "counts": {
+    "YouTube": 214,
+    "Instagram": 24,
+    "TikTok": 78
+   },
+   "observed": 316,
+   "listedViews": 694428638,
+   "likes": 65623136,
+   "knownLikes": 312,
+   "knownViews": 315,
+   "siteByPlatform": {
+    "YouTube": 12000,
+    "Instagram": 103600,
+    "TikTok": 168800
+   },
+   "byViews": {
+    "YouTube": 399177030,
+    "Instagram": 8101397,
+    "TikTok": 287150211
+   },
+   "byLikes": {
+    "YouTube": 7373634,
+    "Instagram": 1266555,
+    "TikTok": 56982947
+   },
+   "broadPosts": 515600,
+   "broadViews": 2477897243,
+   "postDetails": {
+    "YouTube": 12000,
+    "Instagram": 103600,
+    "TikTok": 400000
+   },
+   "viewDetails": {
+    "YouTube": 399177030,
+    "Instagram": 8101397,
+    "TikTok": 2070618816
+   },
+   "sources": [
+    {
+     "p": "TikTok",
+     "title": "체포하겠어 · ChartEx 곡 전체 영상 조회수",
+     "url": "https://chartex.com/song/illit-youre-under-arrest-17164865",
+     "posts": 0,
+     "views": 2070618816
+    },
+    {
+     "p": "TikTok",
+     "title": "체포하겠어 누적 사용 · 2026-11-06 돌파선",
+     "url": "https://vibekr.com/illit-nobody-likes-me-music-bank-first-win/",
+     "posts": 400000,
+     "views": 0
+    }
+   ]
+  },
+  "44": {
+   "rank": 44,
+   "name": "AI 안경",
+   "before": 414,
+   "platformTotal": 82764,
+   "siteViews": 237789785,
+   "siteLikes": 2906786,
+   "counts": {
+    "YouTube": 368,
+    "Instagram": 50,
+    "TikTok": 1
+   },
+   "observed": 419,
+   "listedViews": 254711478,
+   "likes": 2974362,
+   "knownLikes": 412,
+   "knownViews": 410,
+   "siteByPlatform": {
+    "YouTube": 25757,
+    "Instagram": 57007,
+    "TikTok": 0
+   },
+   "byViews": {
+    "YouTube": 214033659,
+    "Instagram": 40677819,
+    "TikTok": 0
+   },
+   "byLikes": {
+    "YouTube": 1632339,
+    "Instagram": 1342023,
+    "TikTok": 0
+   },
+   "broadPosts": 82765,
+   "broadViews": 254711478,
+   "postDetails": {
+    "YouTube": 25757,
+    "Instagram": 57007,
+    "TikTok": 1
+   },
+   "viewDetails": {
+    "YouTube": 214033659,
+    "Instagram": 40677819,
+    "TikTok": 0
+   },
+   "sources": []
+  },
+  "48": {
+   "rank": 48,
+   "name": "나는 이런선택을 해버려",
+   "before": 89,
+   "platformTotal": 86,
+   "siteViews": 9100398,
+   "siteLikes": 153756,
+   "counts": {
+    "YouTube": 86,
+    "Instagram": 5,
+    "TikTok": 16
+   },
+   "observed": 107,
+   "listedViews": 22408594,
+   "likes": 321614,
+   "knownLikes": 106,
+   "knownViews": 104,
+   "siteByPlatform": {
+    "YouTube": 68,
+    "Instagram": 2,
+    "TikTok": 16
+   },
+   "byViews": {
+    "YouTube": 21870132,
+    "Instagram": 11653,
+    "TikTok": 526809
+   },
+   "byLikes": {
+    "YouTube": 234495,
+    "Instagram": 60698,
+    "TikTok": 26421
+   },
+   "broadPosts": 107,
+   "broadViews": 22408594,
+   "postDetails": {
+    "YouTube": 86,
+    "Instagram": 5,
+    "TikTok": 16
+   },
+   "viewDetails": {
+    "YouTube": 21870132,
+    "Instagram": 11653,
+    "TikTok": 526809
+   },
+   "sources": []
+  },
+  "50": {
+   "rank": 50,
+   "name": "이삭토스트",
+   "before": 461,
+   "platformTotal": 1628,
+   "siteViews": 61025216,
+   "siteLikes": 608448,
+   "counts": {
+    "YouTube": 275,
+    "Instagram": 86,
+    "TikTok": 122
+   },
+   "observed": 483,
+   "listedViews": 71431636,
+   "likes": 718506,
+   "knownLikes": 474,
+   "knownViews": 429,
+   "siteByPlatform": {
+    "YouTube": 920,
+    "Instagram": 586,
+    "TikTok": 122
+   },
+   "byViews": {
+    "YouTube": 67310817,
+    "Instagram": 2554620,
+    "TikTok": 1566199
+   },
+   "byLikes": {
+    "YouTube": 547828,
+    "Instagram": 144159,
+    "TikTok": 26519
+   },
+   "broadPosts": 1628,
+   "broadViews": 71431636,
+   "postDetails": {
+    "YouTube": 920,
+    "Instagram": 586,
+    "TikTok": 122
+   },
+   "viewDetails": {
+    "YouTube": 67310817,
+    "Instagram": 2554620,
+    "TikTok": 1566199
+   },
+   "sources": []
+  },
+  "57": {
+   "rank": 57,
+   "name": "레드레드·REDRED",
+   "before": 291,
+   "platformTotal": 59765,
+   "siteViews": 1003441139,
+   "siteLikes": 54095543,
+   "counts": {
+    "YouTube": 198,
+    "Instagram": 45,
+    "TikTok": 65
+   },
+   "observed": 308,
+   "listedViews": 1046913763,
+   "likes": 55717149,
+   "knownLikes": 292,
+   "knownViews": 304,
+   "siteByPlatform": {
+    "YouTube": 45700,
+    "Instagram": 14000,
+    "TikTok": 65
+   },
+   "byViews": {
+    "YouTube": 775915485,
+    "Instagram": 25541660,
+    "TikTok": 245456618
+   },
+   "byLikes": {
+    "YouTube": 14939865,
+    "Instagram": 7349667,
+    "TikTok": 33427617
+   },
+   "broadPosts": 59765,
+   "broadViews": 1046913763,
+   "postDetails": {
+    "YouTube": 45700,
+    "Instagram": 14000,
+    "TikTok": 65
+   },
+   "viewDetails": {
+    "YouTube": 775915485,
+    "Instagram": 25541660,
+    "TikTok": 245456618
+   },
+   "sources": []
+  }
+ }
+}
