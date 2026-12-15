@@ -53,13 +53,11 @@ const PLATFORM_COUNTS = {
     51: {tags: ['배우도전1일차', '연기도전1일차', '배우도전', '배우도전2일차', '연기챌린지', '배우챌린지'], loose: ['배우도전', '연기챌린지', '배우챌린지'], tag_counts: {}, sound_counts: {}},
     // 52번 이후: 2026-12-11 유튜브 해시태그 페이지 표시값. 인스타그램·틱톡은 미확인.
     52: {tags: ['윤정아챌린지'], loose: [], tag_counts: {YouTube: {'윤정아챌린지': {posts: 140, checked: '2026-12-11'}}}, sound_counts: {}},
-    53: {tags: ['버터떡', '상하이버터떡'], loose: [], tag_counts: {YouTube: {'버터떡': {posts: 7100, checked: '2026-12-11'}}}, sound_counts: {}},
     54: {tags: ['앙탈챌린지'], loose: [], tag_counts: {YouTube: {'앙탈챌린지': {posts: 5000, checked: '2026-12-11'}}}, sound_counts: {}},
     55: {tags: ['캐치캐치'], loose: [], tag_counts: {YouTube: {'캐치캐치': {posts: 21000, checked: '2026-12-11'}}}, sound_counts: {}},
     57: {tags: ['레드레드', 'redred'], loose: [], tag_counts: {YouTube: {'레드레드': {posts: 2700, checked: '2026-12-11'}, 'redred': {posts: 43000, checked: '2026-12-11'}}}, sound_counts: {}},
     58: {tags: ['잇츠미'], loose: [], tag_counts: {YouTube: {'잇츠미': {posts: 6000, checked: '2026-12-11'}}}, sound_counts: {}},
     62: {tags: ['식스세븐'], loose: [], tag_counts: {YouTube: {'식스세븐': {posts: 827, checked: '2026-12-11'}}}, sound_counts: {}},
-    65: {tags: ['라우럴'], loose: [], tag_counts: {YouTube: {'라우럴': {posts: 265, checked: '2026-12-11'}}}, sound_counts: {}},
     // 67번: #상동호수공원은 공원 산책·행사 게시물, #감스트는 다른 방송 게시물이 섞여 합계에서 뺍니다.
     67: {tags: ['상동호수공원', '감스트밈', '상동호수공원어디로가요', '감스트'], loose: ['상동호수공원', '감스트'], tag_counts: {YouTube: {'상동호수공원': {posts: 1000, checked: '2026-12-11'}, '감스트': {posts: 19000, checked: '2026-12-11'}}}, sound_counts: {}}
   }
@@ -134,13 +132,11 @@ const IG_COUNTS_20261211 = {
   50: {'이순채': {posts: 500}},
   51: {'배우도전1일차': {posts: 100}, '배우도전': {posts: 500}, '배우도전2일차': {posts: null, label: '100 미만'}},
   52: {'윤정아챌린지': {posts: 100}},
-  53: {'버터떡': {posts: 69000}},
   54: {'앙탈챌린지': {posts: 10000}},
   55: {'캐치캐치': {posts: 19000}},
   57: {'레드레드': {posts: 14000}, 'redred': {posts: 129000}},
   58: {'잇츠미': {posts: 18000}},
   62: {'식스세븐': {posts: 100}},
-  65: {'라우럴': {posts: 500}},
   67: {'상동호수공원': {posts: 54000}, '감스트밈': {posts: 100}, '상동호수공원어디로가요': {posts: null, label: '100 미만'}, '감스트': {posts: 25000}}
 };
 for (const [rank, tags] of Object.entries(IG_COUNTS_20261211)) {
@@ -166,4 +162,4 @@ const SOCIAL_SOUNDS_20261211 = [{"rank":68,"label":"체포하겠어 / ILLIT","po
 for(const [rank,tags]of Object.entries(SOCIAL_TAGS_20261211)){const pc=PLATFORM_COUNTS.memes[rank];pc.tag_counts.Instagram={...(pc.tag_counts.Instagram||{}),...tags};for(const tag of Object.keys(tags))if(!pc.tags.includes(tag))pc.tags.push(tag);}
 PLATFORM_COUNTS.memes[52].looseBy={...(PLATFORM_COUNTS.memes[52].looseBy||{}),Instagram:['윤정아']};
 for(const s of SOCIAL_SOUNDS_20261211){const pc=PLATFORM_COUNTS.memes[s.rank];pc.sound_counts[s.platform]||={};pc.sound_counts[s.platform][s.label]=s.posts;}
-for (const rank of [59,60,61,63,64,66]) PLATFORM_COUNTS.memes[rank] ??= {tags:[],loose:[],tag_counts:{},sound_counts:{}};
+PLATFORM_COUNTS.memes[60] ??= {tags:[],loose:[],tag_counts:{},sound_counts:{}};
