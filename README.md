@@ -14,13 +14,13 @@
 - source/: 조사 근거
 - docs/: GitHub Pages 배포 파일
 
-### 2026-12-15 원곡 및 인기 영상
+### 2026-12-16 원곡과 인기 영상
 
-- [66개 주제의 출처와 인기 영상](https://ppadaovo.github.io/meme-research-2026/videos.html)과 [전체 영상 조회수순](https://ppadaovo.github.io/meme-research-2026/videos.html#all)을 제공합니다.
-- dist/video-picks.js에는 키워드 번호별 출처 134건과 관련 영상 198건을 저장합니다. dist/videos.js와 dist/videos.css는 개별 주제와 모아보기 페이지에서 함께 사용합니다.
-- 제목·태그·음원·게시자를 대조해 선별한 영상 중 조회수 상위 3건을 정리했습니다. 원본과 중복 게시는 제외하고 원문을 확인하기 어려운 경우 유래 자료 등을 따로 표시했습니다. 69번의 인기 순위는 2026년 패러디 기준입니다. 수집 시점은 영상별로 다르며 플랫폼 반올림값에는 ‘약’을 붙입니다.
-- source/video-picks-20261215.json에서 영상별 원래 제목과 ID, 확인 경로를 대조할 수 있습니다. 원본 게시물 목록이나 집계 수치는 변경하지 않습니다.
-- 갱신 후 index.html과 videos.html의 파일 버전을 함께 변경하고 node sync-pages.cjs 다음 node video-checks.cjs로 검사합니다.
+- [66개 주제의 출처와 인기 영상](https://ppadaovo.github.io/meme-research-2026/videos.html), [이번 추가](https://ppadaovo.github.io/meme-research-2026/videos.html#new), [새로 찾은 영상](https://ppadaovo.github.io/meme-research-2026/videos.html#fresh), [전체 조회수순](https://ppadaovo.github.io/meme-research-2026/videos.html#all)을 제공합니다.
+- 66개 주제마다 원곡·공식 영상·유래 등 출처를 1건 이상, 관련 영상을 7편씩 추가했습니다. 출처는 134개에서 246개, 영상은 198편에서 660편으로 늘었습니다.
+- 추가한 영상 중 193편은 공개 검색으로 새로 찾았고 269편은 기존 게시물에서 선별했습니다. 조회수는 수집 시점의 표시값이며 근삿값에는 ‘약’을 표시합니다. 주파수 관련곡은 제목에 구분했습니다.
+- 개별 주제와 모아보기는 dist/video-picks.js, dist/videos.js, dist/videos.css를 함께 사용합니다. 기존 게시물 집계와 독립된 목록입니다. 이번에 추가한 링크는 added로, 기존 게시물에 없던 새 영상은 fresh로 구분합니다.
+- 영상 ID, 원제와 조회수 근거는 source/video-picks-20261216.json에 있습니다. 파일 버전을 index.html과 videos.html에서 함께 바꾸고 node sync-pages.cjs와 node video-checks.cjs를 실행합니다.
 
 ### 2026-12-15 관련 검색어 확장
 

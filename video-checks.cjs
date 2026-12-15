@@ -7,7 +7,7 @@ for (const f of ['video-picks.js','videos.js','videos.css']) {
   const v = crypto.createHash('sha256').update(dist(f)).digest('hex').slice(0,10);
   for (const html of ['index.html','videos.html']) assert(dist(html).includes(f+'?v='+v),html+' cache key for '+f);
 }
-const audit = JSON.parse(read('source/video-picks-20261215.json'));
+const audit = JSON.parse(read('source/video-picks-20261216.json'));
 const rows = JSON.parse(vm.runInNewContext(dist('video-picks.js')+';JSON.stringify(VIDEO_PICKS)'));
 const sources=new Set(), urls=new Set(), ids=new Set(), topics = new Map(audit.topics.map(m=>[m.rank,m]));
 const platforms={};
@@ -22,7 +22,9 @@ for (const r of rows) {
     assert(l.label && l.title && !sources.has(l.url));
     sources.add(l.url);
   }
-  assert.equal(r.top.length,3);
+  assert.equal(r.top.length,10);
+  assert.equal(r.top.filter(p=>p.added).length,7);
+  assert(r.links.some(l=>l.added) && r.top.some(p=>p.fresh));
   for(const [i,p] of r.top.entries()){
     const record=original.videos[i];
     const u=new URL(p.url);
@@ -30,6 +32,7 @@ for (const r of rows) {
     assert.equal(u.hostname, {YouTube:'www.youtube.com',TikTok:'www.tiktok.com',Instagram:'www.instagram.com'}[p.platform]);
     const id=u.searchParams.get('v')||u.pathname.split('/').filter(Boolean).at(-1);
     assert.equal(record.id,id);
+    assert.equal(!!record.newSearch,!!p.fresh);
     assert.ok(!ids.has(id) && !urls.has(p.url) && !u.pathname.includes('/@/video/'));
     ids.add(id);urls.add(p.url);
     assert.equal(p.views,record.views);
