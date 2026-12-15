@@ -60,7 +60,7 @@ const VERIFIED_MONTHS = {
 for (const m of VERIFIED_METRICS) Object.assign(m, VERIFIED_MONTHS[m.rank] || {});
 
 function renderVerifiedMetrics(m,platform='all') {
-  const number=n=>n==null?'미확인':n.toLocaleString('ko-KR');
+  const number=n=>n==null?'미확인':fmt(n);
   const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const hasYouTube=m.posts.some(x=>x.platform==='YouTube');
   const platforms=(platform==='all'?['YouTube','Instagram','TikTok']:[platform]).filter(p=>p!=='YouTube'||hasYouTube);
@@ -68,7 +68,7 @@ function renderVerifiedMetrics(m,platform='all') {
     const posts=m.posts.filter(x=>x.platform===p),views=posts.filter(x=>x.views!=null),likes=posts.filter(x=>x.likes!=null);
     const sum=(a,k)=>a.length?a.reduce((s,x)=>s+x[k],0):null;
     const volume=p==='Instagram'?m.instagramVolume:null;
-    return `<tr data-platform="${p}"><th>${{YouTube:'유튜브',Instagram:'인스타그램',TikTok:'틱톡'}[p]}</th><td>${volume==null?'미확인':`약 ${number(volume)}개<br><small>주제 페이지 릴스 표시량</small>`}</td><td>${views.length?'약 ':''}${number(sum(views,'views'))}${views.length?'회':''}<br><small>수치 확인 ${views.length}개 영상</small></td><td>${likes.length?'약 ':''}${number(sum(likes,'likes'))}${likes.length?'개':''}<br><small>수치 확인 ${likes.length}개 영상</small></td><td>${posts.length?`${posts.length}개`:'수집 미완료'}</td></tr>`;
+    return `<tr data-platform="${p}"><th>${{YouTube:'유튜브',Instagram:'인스타그램',TikTok:'틱톡'}[p]}</th><td>${volume==null?'미확인':`${number(volume)}개<br><small>주제 페이지 릴스 표시량</small>`}</td><td>${number(sum(views,'views'))}${views.length?'회':''}<br><small>수치 확인 ${views.length}개 영상</small></td><td>${number(sum(likes,'likes'))}${likes.length?'개':''}<br><small>수치 확인 ${likes.length}개 영상</small></td><td>${posts.length?`${posts.length}개`:'수집 미완료'}</td></tr>`;
   }).join('');
   return `<div class="verified-summary"><p><strong>${m.checked} 확인 · 일부 수집</strong><br>조회수·좋아요는 아래 확인 영상의 수치이며 <strong>주제 전체 합계가 아님</strong>. 미확인은 0이 아닙니다. 게시물 수는 2026년만의 집계가 아닙니다.</p>${rows?`<div class="verified-scroll"><table><thead><tr><th>플랫폼</th><th>주제 게시물 수</th><th>조회수 (확인 영상)</th><th>좋아요 (확인 영상)</th><th>목록 게시물</th></tr></thead><tbody>${rows}</tbody></table></div>`:'<p>유튜브는 이번 조사 대상이 아닙니다.</p>'}<p>${safe(m.instagramVolumeNote)}${m.instagramVolumeSource?` <a href="${safe(m.instagramVolumeSource)}" target="_blank" rel="noopener noreferrer">게시물 수 출처</a>`:''}<br>틱톡 전체 게시물 수·조회수는 미확인입니다. ${safe(m.socialResearchNote || "")}</p></div>`;
 }

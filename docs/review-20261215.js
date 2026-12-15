@@ -55,7 +55,7 @@ function expandReview(m) {
 }
 function reviewPanel(m) {
   const t=m.expandedTotal;
-  const num=n=>n.toLocaleString('ko-KR');
+  const num=fmt;
   const parts=values=>Object.entries(values).filter(([,n])=>n).map(([p,n])=>(P[p]?.[1]||'더우인')+' '+num(n)).join(' · ');
   const fresh=m.posts.filter(p=>p.round2);
   const ig=fresh.filter(p=>p.platform==='Instagram').length;
