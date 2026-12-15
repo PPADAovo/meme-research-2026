@@ -1,0 +1,1461 @@
+{
+  "date": "2026-12-15",
+  "method": "기존 목록에서 공백·대소문자를 정리해 제목, 해시태그, 음원, 작성자 및 수집 정보에 있는 표현을 대조했습니다. 별도 검색으로 확인한 다른 언어의 제목과 패러디 표현은 영상 ID로 연결했습니다. 푸바오의 댓글은 반응의 근거로만 사용하며 별도 게시물로 세지 않습니다. 영상 게시일은 댓글 날짜와 다릅니다.",
+  "phrases": {
+    "1": [
+      "골든 리트리버",
+      "찹츄",
+      "챱츄",
+      "Qiu Qiu",
+      "회춘단",
+      "Young Drug"
+    ],
+    "2": [
+      "카다이프",
+      "피스타치오",
+      "두바이 초콜릿",
+      "두쫀쿠 만들기",
+      "두쫀쿠 ASMR",
+      "편의점 두쫀쿠"
+    ],
+    "3": [
+      "숲속의 작은 레스토랑",
+      "테시마 아오이",
+      "또 먹고 싶은",
+      "일본어 더빙",
+      "Aoi Teshima"
+    ],
+    "4": [
+      "네르지 마세요",
+      "트릭컬 리바이브",
+      "スピッキー",
+      "Trickcal"
+    ],
+    "5": [
+      "행복한피자빵",
+      "킹받송",
+      "니가 킹받으면 좋겠어",
+      "HappyPizzaBread"
+    ],
+    "6": [
+      "컬러 믹스",
+      "Color Mixing",
+      "마제타라",
+      "どこでもジャンボリー",
+      "Masetala",
+      "Mazetara"
+    ],
+    "7": [
+      "비트 게임",
+      "단어 말하기",
+      "Beat Challenge",
+      "หมูหมากาไก่",
+      "Say It On Beat"
+    ],
+    "8": [
+      "매미킴TV",
+      "스트레스 많이 받을 거야",
+      "김동현 밈",
+      "대화가 된다",
+      "자기 전에 생각날 거야",
+      "스트롱 스트롱"
+    ],
+    "9": [
+      "ODG",
+      "아빠는 그냥 시민",
+      "엄마는 블랙핑크",
+      "양홍원의 육아일기",
+      "아빠도 블랙핑크"
+    ],
+    "10": [
+      "그대 춤을 추는 나무 같아요",
+      "AIMERS",
+      "Car the Garden",
+      "춤을 추는 나무"
+    ],
+    "11": [
+      "렉 걸린 곰",
+      "BATIDÃO",
+      "Rezcaze"
+    ],
+    "12": [
+      "말왕",
+      "마인크래프트",
+      "옛날 사람들은",
+      "멘탈이 완전히 나가버렸습니다",
+      "옛날 사람",
+      "게임"
+    ],
+    "13": [
+      "라라의 알바",
+      "Geometry Dash",
+      "리듬게임",
+      "Rhythm Challenge",
+      "LalaLiveliness"
+    ],
+    "14": [
+      "얼른 타",
+      "어서 타",
+      "이재용 밈",
+      "삼성전자",
+      "주식"
+    ],
+    "15": [
+      "쌰갈",
+      "신조어",
+      "샤갈 밈",
+      "야르"
+    ],
+    "16": [
+      "어디야 넌 어디야",
+      "집이야 난 택시야",
+      "Mirror Duet",
+      "사랑이 잘 커버",
+      "Can't Love You Anymore"
+    ],
+    "17": [
+      "봄동 겉절이",
+      "봄동무침",
+      "봄동 요리",
+      "1박 2일",
+      "봄동비빔밥 먹방"
+    ],
+    "18": [
+      "펜 워킹",
+      "젓가락 런웨이",
+      "East of Eden",
+      "젓가락 모델"
+    ],
+    "19": [
+      "엄미새",
+      "허언홈쇼핑",
+      "엄마 동결건조기",
+      "엄마 리즈 시절"
+    ],
+    "20": [
+      "코 때리기 챌린지",
+      "춤추는 곰돌",
+      "스쿠버 챌린지",
+      "IT STANKKK",
+      "Scuba Challenge"
+    ],
+    "21": [
+      "사사네",
+      "Sasane",
+      "もしもし",
+      "덴파덴파",
+      "키코에테루",
+      "전파 챌린지"
+    ],
+    "22": [
+      "우마무스메",
+      "하치미 스퀴시",
+      "말랑이",
+      "ウマ娘",
+      "ハチミマンボ",
+      "Uma Musume"
+    ],
+    "23": [
+      "Agnes Tachyon",
+      "Low Cortisol Dance",
+      "Cukak Remix",
+      "우마무스메",
+      "Uma Musume"
+    ],
+    "24": [
+      "주술회전",
+      "Jujutsu Kaisen",
+      "Food Jutsu Tutorial",
+      "Delirious",
+      "음식 소환술"
+    ],
+    "25": [
+      "미나미",
+      "리센느 원이",
+      "갸루",
+      "RESCENE",
+      "거제시 홍보대사"
+    ],
+    "26": [
+      "야르 알람",
+      "알라미",
+      "야르송 챌린지",
+      "야르송",
+      "야르 알람송"
+    ],
+    "27": [
+      "늙크크 말투",
+      "영크크 늙크크",
+      "코르티스 성현",
+      "코르티스 주훈"
+    ],
+    "28": [
+      "谁敢想",
+      "쒜이칸샹",
+      "알고리즘 점령",
+      "춤추는 곰돌"
+    ],
+    "29": [
+      "공주님 조심히 들어가요",
+      "공주님의 안전귀가",
+      "늑구",
+      "감옥에서 누가 돌아왔게 리믹스",
+      "하츠투하츠"
+    ],
+    "30": [
+      "Terranova",
+      "Janina",
+      "Pandera Airplay Edit",
+      "테라노바",
+      "땁이도사",
+      "고양이 밈"
+    ],
+    "31": [
+      "메챠 카멜레온",
+      "숨바꼭질",
+      "めっちゃカメレオン",
+      "카멜레온 게임",
+      "Meccha Cameleon"
+    ],
+    "32": [
+      "100% Polyester",
+      "SpiderMan Edit",
+      "Marvel",
+      "Polyester SpiderMan",
+      "스파이더맨"
+    ],
+    "33": [
+      "아닙니다",
+      "진행하겠습니다",
+      "죄송합니다 포기하겠습니다",
+      "면접 문자"
+    ],
+    "34": [
+      "권루트 합성대회",
+      "로블록스 라이벌",
+      "Take the L",
+      "권루트 챌린지",
+      "엘을 가져가"
+    ],
+    "35": [
+      "STORM 2",
+      "VMAs",
+      "Higgsfield",
+      "스톰 챌린지"
+    ],
+    "36": [
+      "Let's Groove Tonight",
+      "Earth Wind & Fire",
+      "Groove Animation",
+      "Animation Meme"
+    ],
+    "37": [
+      "검은 고양이",
+      "Black Cat Clap",
+      "Clapping Cat Edit",
+      "Black Kitten"
+    ],
+    "38": [
+      "이해리",
+      "강민경"
+    ],
+    "39": [
+      "스물다섯 스물하나",
+      "이등대",
+      "나 왜 이 순간이",
+      "Forever Has Always Been"
+    ],
+    "40": [
+      "냥냥펀치",
+      "Duduzinho",
+      "복싱하는 고양이",
+      "고양이 복싱"
+    ],
+    "41": [
+      "로꼬",
+      "존이냐 박이냐",
+      "곽진언",
+      "빅아치",
+      "Hi-Rez",
+      "맥도날드 랩"
+    ],
+    "42": [
+      "예엄줴줴이야",
+      "한국남자 챌린지",
+      "한국 남성 챌린지",
+      "다인",
+      "한남 말투"
+    ],
+    "43": [
+      "The Adult I Dreamed Of",
+      "AI 보컬",
+      "MEOMURU",
+      "노래방"
+    ],
+    "44": [
+      "스마트 글래스",
+      "Even G2",
+      "Even Realities",
+      "스마트 안경",
+      "Ray-Ban Meta"
+    ],
+    "45": [
+      "과일 모찌",
+      "요거트 찹쌀떡",
+      "딸기 찹쌀떡",
+      "한정선 먹방",
+      "GS25"
+    ],
+    "46": [
+      "하치와레",
+      "우사기",
+      "모몽가",
+      "쿠리만쥬",
+      "인어섬의 비밀",
+      "치이카와 굿즈"
+    ],
+    "47": [
+      "리듬 천국",
+      "닌텐도 DS",
+      "リズム天国",
+      "Rhythm Heaven",
+      "Packing Pests",
+      "미라클 스타즈"
+    ],
+    "48": [
+      "예능의 기원",
+      "이런 리뷰를 해버려",
+      "710house"
+    ],
+    "49": [
+      "세타웨이브",
+      "얼음 공부법",
+      "공부 자극",
+      "Study With Me"
+    ],
+    "50": [
+      "1인칭 알바생 시점",
+      "꿈꾸던 순채가 되었나요",
+      "토스트 타이쿤",
+      "이삭토스트 알바생"
+    ],
+    "51": [
+      "배우 도전 2일차",
+      "연기 도전 1일차",
+      "방준성 릴스",
+      "배우 지망생",
+      "연기 연습"
+    ],
+    "52": [
+      "정이랑",
+      "윤정아 윤정아",
+      "죄송해요 쌤",
+      "쇼팽피아노학원",
+      "왜요 쌤"
+    ],
+    "54": [
+      "오버드라이브",
+      "앙탈 부리기",
+      "OVERDRIVE Challenge",
+      "도훈",
+      "영재",
+      "혜리"
+    ],
+    "55": [
+      "LOVE CATCHER",
+      "Choi Yena",
+      "예나 캐치캐치 챌린지"
+    ],
+    "56": [
+      "에이티즈 산",
+      "GOLDENHOUR_PART5"
+    ],
+    "57": [
+      "레드레드 챌린지",
+      "제임스",
+      "건호",
+      "마틴",
+      "성현",
+      "주훈"
+    ],
+    "58": [
+      "원희",
+      "이로하",
+      "ILLIT Wonhee",
+      "잇츠미 챌린지"
+    ],
+    "60": [
+      "Bring Back 2016",
+      "Back to 2016",
+      "2016 감성",
+      "Let Me Love You"
+    ],
+    "62": [
+      "Hello Girl",
+      "헬로걸",
+      "67 밈",
+      "Six Seven Meme",
+      "식스세븐 챌린지"
+    ],
+    "67": [
+      "인직카와",
+      "어머니 상동호수공원",
+      "상동호수공원 더빙",
+      "오케이 감사드리고",
+      "상동호수공원 풀버전"
+    ],
+    "68": [
+      "체포하겠어 챌린지",
+      "You_re_Under_Arrest",
+      "아일릿 원희",
+      "원희",
+      "이로하"
+    ],
+    "69": [
+      "도덕 수행평가"
+    ],
+    "70": [
+      "홍명보 연설",
+      "땡보스쿨"
+    ],
+    "71": [
+      "시부키",
+      "Calculator Cover"
+    ],
+    "72": [
+      "만능 박현준",
+      "박현준 매드무비"
+    ],
+    "73": [
+      "한국어 발음",
+      "아카펠라"
+    ]
+  },
+  "topics": {
+    "56": {
+      "sources": [
+        "https://www.onmeme.com/choisan-bad",
+        "https://www.koreajoongangdaily.com/entertainment/one-move-was-enough-ateezs-san-has-the-algorithm-in-a-chokehold/12771086"
+      ],
+      "matches": {
+        "최산 그 파트": [
+          "1_DqeDrNfsc",
+          "9MD8Ea7WPdk",
+          "RIi_bA-Vnfk",
+          "KuY5vd1HMAc",
+          "C_rBK64Y3sE",
+          "25q4rhBqrqo",
+          "yPZhK5gqNSo",
+          "43gSlVdbGpk",
+          "ruPXJ5UZubQ",
+          "kJ6rRmlGKDE"
+        ],
+        "다 죽자": [
+          "9MD8Ea7WPdk",
+          "JNQGHAal-Mw",
+          "qTMdCuqmXF0",
+          "BHHawGiTl8w",
+          "0-MeWIHuoHU",
+          "5Ic8ozfEyVQ",
+          "RymowqAb7DI",
+          "n9v5wyym4oI",
+          "86-rgUEQNTo",
+          "25q4rhBqrqo",
+          "rum7t05zEL4",
+          "X8dAZFbZAdo",
+          "SSGcvYywwGU",
+          "agsxNL7VyCQ",
+          "z3MiaWZSQt8",
+          "A34ANleadkQ",
+          "_0siKr0uHQo",
+          "ThKxoWXrDFo",
+          "A8IyrbxBlg4",
+          "tlwj5NBzvxg",
+          "xwTlPDTrSjk",
+          "G72bGwHLRDM",
+          "GwMf5MzatX8",
+          "IJ-WLSDDj-I",
+          "d0ymQt5c3dA",
+          "KQDPI14-5A4",
+          "YNjJwsZHWjI",
+          "tEbPf8U9PDk",
+          "g1AOQkm3DWk",
+          "pHvy7uUmC9k",
+          "3o0al4U3LKs",
+          "c2gY5xs7f58",
+          "k2FVCAPmrGg"
+        ],
+        "킬링파트": [
+          "0Vo0rwxYvqs",
+          "eDgpCzRMmMI",
+          "nIdrWJOrLRk",
+          "2y7gcIUDiVQ",
+          "Q0G4xjNXJHc",
+          "SLi_OSYSSI0",
+          "37cxQKU0Ij4",
+          "nhiTAOq6KTo",
+          "2q-qUJ20bwc",
+          "3SZF992OGZc",
+          "p7Tq9KQ0TLg",
+          "zuuHXZku6Ls",
+          "2C0TpjfcyyY"
+        ],
+        "북부대공": [
+          "WoarPuLmsXs",
+          "n2SZVo4lJic",
+          "zNlXvqVGHA0",
+          "k2FVCAPmrGg",
+          "enMS98bSmY8",
+          "n-kzSoFrxqU",
+          "4z_SX2xbXwI",
+          "-kxBynnljko",
+          "RCpYJZPkGTM",
+          "KnERHI9cmDE",
+          "45XckiYYPMo",
+          "RjbgNLH08MA"
+        ],
+        "남부대공": [
+          "k2FVCAPmrGg",
+          "45XckiYYPMo"
+        ],
+        "직캠": [
+          "XNrEecaFhNg",
+          "pT5YNlLWyk4",
+          "Y7Sm3kXPWTM",
+          "lF1OIV5l-rA",
+          "u70bVRTuSeg",
+          "5PKFN0oGXOw",
+          "k1d9WWHnS3o",
+          "kjLCv6HL7H4",
+          "w19iTj5ygEY",
+          "f5aTR1KXqzI",
+          "Wnn9lPBXchs",
+          "7YDHVkRmW7Q",
+          "jtwi4yRfKlQ",
+          "-1YGDd6xA1c",
+          "m0f3b5Rpx3g",
+          "xwTlPDTrSjk",
+          "nIdrWJOrLRk",
+          "enMS98bSmY8",
+          "oCB7kaZ3Mn8",
+          "bjdeUkA_hjc",
+          "sFQlm_IxtMQ"
+        ],
+        "리정": [
+          "Vn3OL5OMtM4",
+          "W7ZMt_bDDyo",
+          "-kxBynnljko",
+          "6PfBHbXHtIY",
+          "qmIuj4cz86o",
+          "uRpdJf6mecg",
+          "iFuxc-El5NU",
+          "Jnsu0tZuOm4",
+          "EYogo5z6VCs",
+          "t-BoAPUalwQ",
+          "06vZMopQryY",
+          "lYb63VgkSWA",
+          "NGLJ9Cuq0JQ",
+          "WrUHDUnh8wk"
+        ],
+        "허남준": [
+          "WoarPuLmsXs",
+          "-SGGvp-mpvs",
+          "4z_SX2xbXwI",
+          "sFQlm_IxtMQ"
+        ],
+        "거울모드": [
+          "0MZsbRcrmrQ",
+          "qvtVHS5CDqs",
+          "3ZO5F5wUmBg",
+          "80QbXsJ1Yis",
+          "MK-BU2qk0Aw",
+          "J6HOh6TGtBU",
+          "OV0fFuuLxco"
+        ],
+        "안무가·데모": [
+          "6PfBHbXHtIY",
+          "Jnsu0tZuOm4",
+          "1kqm3n-heZA",
+          "rckTVOOEYu0"
+        ],
+        "BAD 챌린지": [
+          "Vn3OL5OMtM4",
+          "nPRb2DxQS-U",
+          "WoarPuLmsXs",
+          "P23OxQ6NX3w",
+          "fIQWFcM4J2U",
+          "SeiXF7g-rgE",
+          "8ZCp7-gwUlc",
+          "XuKRAJZvThU",
+          "-SGGvp-mpvs",
+          "Xuw0DEEQ6L8",
+          "44oTVu4CSkE",
+          "dFVgBDYcWBo",
+          "9zkBFBmEA2Y",
+          "Af_ZGW0falg",
+          "I-HBpOy8Bp8",
+          "f8c7zu_Gbgs",
+          "BDMYR-cHX3U",
+          "JiyNl8FJ8f4",
+          "wGcGUHIxwCU",
+          "UAr_RsM1t_k",
+          "kEDjTKFO7i8",
+          "iPyhypWq9gw",
+          "QvFj93Y6m1U",
+          "Z-M2UFZZbXQ",
+          "w7PbsK3sJaU",
+          "WumtpeTUsu8",
+          "eYsF7j9avJ8",
+          "EJVqukmhVqE",
+          "zGMmfUG9-bk",
+          "mf22vv6tJU8",
+          "Y7Sm3kXPWTM",
+          "OvifzEymrvg",
+          "69XBMFee4mM",
+          "f5aTR1KXqzI",
+          "aRYjif5PTIY",
+          "JXnouHBFkvQ",
+          "Rnmt0y8PHso",
+          "8cKejMXqzMU",
+          "SaF8k6ixYwE",
+          "W7ZMt_bDDyo",
+          "JoWyqBjDeMo",
+          "-kxBynnljko",
+          "p7Tq9KQ0TLg",
+          "qmIuj4cz86o",
+          "uRpdJf6mecg",
+          "iFuxc-El5NU",
+          "EYogo5z6VCs",
+          "06vZMopQryY",
+          "lYb63VgkSWA",
+          "kBjo9moMklo",
+          "gjDTfODuu_k",
+          "sFQlm_IxtMQ"
+        ],
+        "Choi San": [
+          "XNrEecaFhNg",
+          "44oTVu4CSkE",
+          "bPtuBjcpqQU",
+          "u70bVRTuSeg",
+          "w19iTj5ygEY",
+          "7YDHVkRmW7Q",
+          "A34ANleadkQ",
+          "k2FVCAPmrGg",
+          "oCB7kaZ3Mn8",
+          "kBjo9moMklo",
+          "gjDTfODuu_k"
+        ],
+        "무반주": [
+          "UAr_RsM1t_k",
+          "tEbPf8U9PDk"
+        ]
+      },
+      "additionalVideos": [
+        "https://www.youtube.com/watch?v=yPZhK5gqNSo",
+        "https://www.youtube.com/watch?v=43gSlVdbGpk",
+        "https://www.youtube.com/watch?v=d0ymQt5c3dA",
+        "https://www.youtube.com/watch?v=KQDPI14-5A4",
+        "https://www.youtube.com/watch?v=YNjJwsZHWjI",
+        "https://www.youtube.com/watch?v=tEbPf8U9PDk",
+        "https://www.youtube.com/watch?v=g1AOQkm3DWk",
+        "https://www.youtube.com/watch?v=pHvy7uUmC9k",
+        "https://www.youtube.com/watch?v=3o0al4U3LKs",
+        "https://www.youtube.com/watch?v=c2gY5xs7f58",
+        "https://www.youtube.com/watch?v=k2FVCAPmrGg",
+        "https://www.youtube.com/watch?v=enMS98bSmY8",
+        "https://www.youtube.com/watch?v=n-kzSoFrxqU",
+        "https://www.youtube.com/watch?v=4z_SX2xbXwI",
+        "https://www.youtube.com/watch?v=-kxBynnljko",
+        "https://www.youtube.com/watch?v=RCpYJZPkGTM",
+        "https://www.youtube.com/watch?v=KnERHI9cmDE",
+        "https://www.youtube.com/watch?v=45XckiYYPMo",
+        "https://www.youtube.com/watch?v=oCB7kaZ3Mn8",
+        "https://www.youtube.com/watch?v=RjbgNLH08MA",
+        "https://www.youtube.com/watch?v=2y7gcIUDiVQ",
+        "https://www.youtube.com/watch?v=Q0G4xjNXJHc",
+        "https://www.youtube.com/watch?v=ruPXJ5UZubQ",
+        "https://www.youtube.com/watch?v=SLi_OSYSSI0",
+        "https://www.youtube.com/watch?v=37cxQKU0Ij4",
+        "https://www.youtube.com/watch?v=nhiTAOq6KTo",
+        "https://www.youtube.com/watch?v=2q-qUJ20bwc",
+        "https://www.youtube.com/watch?v=3SZF992OGZc",
+        "https://www.youtube.com/watch?v=p7Tq9KQ0TLg",
+        "https://www.youtube.com/watch?v=zuuHXZku6Ls",
+        "https://www.youtube.com/watch?v=2C0TpjfcyyY",
+        "https://www.youtube.com/watch?v=kJ6rRmlGKDE",
+        "https://www.youtube.com/watch?v=bjdeUkA_hjc",
+        "https://www.youtube.com/watch?v=6PfBHbXHtIY",
+        "https://www.youtube.com/watch?v=qmIuj4cz86o",
+        "https://www.youtube.com/watch?v=uRpdJf6mecg",
+        "https://www.youtube.com/watch?v=iFuxc-El5NU",
+        "https://www.youtube.com/watch?v=Jnsu0tZuOm4",
+        "https://www.youtube.com/watch?v=EYogo5z6VCs",
+        "https://www.youtube.com/watch?v=1kqm3n-heZA",
+        "https://www.youtube.com/watch?v=t-BoAPUalwQ",
+        "https://www.youtube.com/watch?v=06vZMopQryY",
+        "https://www.youtube.com/watch?v=lYb63VgkSWA",
+        "https://www.youtube.com/watch?v=NGLJ9Cuq0JQ",
+        "https://www.youtube.com/watch?v=WrUHDUnh8wk",
+        "https://www.youtube.com/watch?v=rckTVOOEYu0",
+        "https://www.youtube.com/watch?v=kBjo9moMklo",
+        "https://www.youtube.com/watch?v=gjDTfODuu_k",
+        "https://www.youtube.com/watch?v=sFQlm_IxtMQ"
+      ]
+    },
+    "69": {
+      "sources": [
+        "https://www.kmeme.co.kr/meme/푸바오-돌아오는-주파수",
+        "https://namu.moe/w/푸바오%20돌아오는%20주파수"
+      ],
+      "matches": {
+        "말함부로하지마세요": [
+          "K7OXBwwLeGA",
+          "gGfejXB2WUo",
+          "pNy8gJbUYIE",
+          "7BNJvYo6KLs"
+        ],
+        "시험 합격 주파수": [
+          "gGfejXB2WUo",
+          "pNy8gJbUYIE",
+          "7BNJvYo6KLs"
+        ],
+        "효과가 없었나 봐요": [
+          "K7OXBwwLeGA",
+          "gGfejXB2WUo",
+          "pNy8gJbUYIE",
+          "7BNJvYo6KLs"
+        ],
+        "주파수는 없나요": [
+          "gGfejXB2WUo"
+        ],
+        "푸바오 주파수 582Hz": [
+          "gGfejXB2WUo"
+        ],
+        "주파수좌 패러디": [
+          "pNy8gJbUYIE",
+          "gGfejXB2WUo",
+          "7BNJvYo6KLs"
+        ],
+        "늑구와 세로": [
+          "nIVBYcz_PRI",
+          "8VuUgvsdwb4"
+        ],
+        "안 돌아오는 주파수": [
+          "7BNJvYo6KLs"
+        ],
+        "주파수 효과": [
+          "zsNsvP679YM",
+          "JtB_z1Xt9yA"
+        ]
+      },
+      "additionalVideos": [
+        "https://www.youtube.com/watch?v=gGfejXB2WUo",
+        "https://www.youtube.com/watch?v=pNy8gJbUYIE",
+        "https://www.youtube.com/watch?v=7BNJvYo6KLs"
+      ],
+      "commentLinks": {
+        "K7OXBwwLeGA": {
+          "말함부로하지마세요": "https://www.youtube.com/watch?v=K7OXBwwLeGA&lc=UgwYtsgQsG-K37tA8y14AaABAg.A__OtsO8bM6A_lkwIQmjiX",
+          "효과가 없었나 봐요": "https://www.youtube.com/watch?v=K7OXBwwLeGA&lc=UgwYtsgQsG-K37tA8y14AaABAg.A__OtsO8bM6A_ljFRTf55d"
+        },
+        "gGfejXB2WUo": {
+          "말함부로하지마세요": "https://www.youtube.com/watch?v=gGfejXB2WUo&lc=UgwXc6Y5K5PKyfSby7N4AaABAg.ATYy78nxfsyATfgXmwiFjv",
+          "주파수좌 패러디": "https://www.youtube.com/watch?v=gGfejXB2WUo&lc=UgwXc6Y5K5PKyfSby7N4AaABAg.ATYy78nxfsyATfgXmwiFjv",
+          "시험 합격 주파수": "https://www.youtube.com/watch?v=gGfejXB2WUo&lc=UgyMug_j5NgvevRgiWR4AaABAg.ATURzb4JMKrAVx4vJRT3KB",
+          "효과가 없었나 봐요": "https://www.youtube.com/watch?v=gGfejXB2WUo&lc=UgwXc6Y5K5PKyfSby7N4AaABAg",
+          "주파수는 없나요": "https://www.youtube.com/watch?v=gGfejXB2WUo&lc=UgyMug_j5NgvevRgiWR4AaABAg.ATURzb4JMKrAYJ1_I-HtIX"
+        },
+        "pNy8gJbUYIE": {
+          "말함부로하지마세요": "https://www.youtube.com/watch?v=pNy8gJbUYIE&lc=Ugx_4P92fZs4NF7pKQd4AaABAg.AWtKfU4UxRrAZnc1VcUb5h",
+          "주파수좌 패러디": "https://www.youtube.com/watch?v=pNy8gJbUYIE&lc=Ugx_4P92fZs4NF7pKQd4AaABAg.AWtKfU4UxRrAZnc1VcUb5h",
+          "시험 합격 주파수": "https://www.youtube.com/watch?v=pNy8gJbUYIE&lc=Ugx_4P92fZs4NF7pKQd4AaABAg",
+          "효과가 없었나 봐요": "https://www.youtube.com/watch?v=pNy8gJbUYIE&lc=Ugx_4P92fZs4NF7pKQd4AaABAg.AWtKfU4UxRrAZdJIsRkNDG"
+        },
+        "7BNJvYo6KLs": {
+          "말함부로하지마세요": "https://www.youtube.com/watch?v=7BNJvYo6KLs&lc=UgxDe9tmbzcNFVaXcaV4AaABAg.AO868G-6dzTAO8O0jwmecm",
+          "주파수좌 패러디": "https://www.youtube.com/watch?v=7BNJvYo6KLs&lc=UgxDe9tmbzcNFVaXcaV4AaABAg.AO868G-6dzTAO8O0jwmecm",
+          "시험 합격 주파수": "https://www.youtube.com/watch?v=7BNJvYo6KLs&lc=UgziNECrWb29_Gewa3p4AaABAg",
+          "효과가 없었나 봐요": "https://www.youtube.com/watch?v=7BNJvYo6KLs&lc=UgxDe9tmbzcNFVaXcaV4AaABAg",
+          "안 돌아오는 주파수": "https://www.youtube.com/watch?v=7BNJvYo6KLs&lc=Ugy2CKO8hIdLKhmV4ql4AaABAg"
+        },
+        "zsNsvP679YM": {
+          "주파수 효과": "https://www.youtube.com/watch?v=zsNsvP679YM&lc=Ugx_UsXAd4lGMoNPYFV4AaABAg"
+        },
+        "JtB_z1Xt9yA": {
+          "주파수 효과": "https://www.youtube.com/watch?v=JtB_z1Xt9yA&lc=Ugxkn06hGWl3XaWDRKJ4AaABAg"
+        }
+      }
+    },
+    "70": {
+      "sources": [
+        "https://www.ytn.co.kr/_ln/0545_202606301820014495",
+        "https://img.seoul.co.kr/news/sport/worldcup2026/2026/06/30/20260630500118",
+        "https://v.daum.net/v/20260713154049408",
+        "https://www.youtube.com/watch?v=acvMmYUPjZA",
+        "https://www.youtube.com/watch?v=LnFXq7thWKA",
+        "https://www.youtube.com/watch?v=TQ03y7ZnFXQ",
+        "https://www.youtube.com/watch?v=rcmgnr59qdo"
+      ],
+      "matches": {
+        "단어 알지": [
+          "49-9GkHHOio",
+          "4p28b2OBOm8",
+          "APb-E5uTff4",
+          "MfhzRh94dDg",
+          "PL7WV0XIhD0",
+          "SXU9R6L2qOg",
+          "TQ03y7ZnFXQ",
+          "YfiXd1ErhfE",
+          "ZM3g39F-_2w",
+          "ahJxPRN4QR8",
+          "dpbUC3LI284",
+          "ij1q8rGccTE",
+          "lGCQPJJzzYE",
+          "n9EbKdeotAI",
+          "qavMU-Q4_vg",
+          "s15arzpJFDU",
+          "zZWWMkETHCE"
+        ],
+        "홍명보 싸워": [
+          "-BL3JjR9qMc",
+          "3UyTgBceqq4",
+          "49-9GkHHOio",
+          "5zmeAfTnFpk",
+          "6yCN6-IVDYA",
+          "6zZ_u_9Y6YY",
+          "Gv3On9LlEpQ",
+          "J2TKfEHR5_c",
+          "LnFXq7thWKA",
+          "MKWtdxula5w",
+          "MYNQFoTD3nY",
+          "T91R37h9YQw",
+          "TOSp0xtdvWA",
+          "WFm_eb2x_94",
+          "YfiXd1ErhfE",
+          "acvMmYUPjZA",
+          "ahJxPRN4QR8",
+          "dpbUC3LI284",
+          "gMze0vA00rI",
+          "ij1q8rGccTE",
+          "immNEIVlNpo",
+          "kNgwnyQKb7A",
+          "n9EbKdeotAI",
+          "pyw0yn7isPs",
+          "qavMU-Q4_vg",
+          "rcmgnr59qdo",
+          "tKSOCeKDz68",
+          "xY9gEcwDUeA",
+          "zT7NDCYqFCM",
+          "zZWWMkETHCE"
+        ],
+        "FIGHT": [
+          "49-9GkHHOio",
+          "4OuygJfbxJ0",
+          "6zZ_u_9Y6YY",
+          "TQ03y7ZnFXQ",
+          "_vfv1DvFsOY",
+          "acvMmYUPjZA",
+          "dpbUC3LI284",
+          "n9EbKdeotAI",
+          "qavMU-Q4_vg",
+          "s15arzpJFDU",
+          "tKSOCeKDz68"
+        ],
+        "패러디": [
+          "3UyTgBceqq4",
+          "49-9GkHHOio",
+          "4OuygJfbxJ0",
+          "6zZ_u_9Y6YY",
+          "APb-E5uTff4",
+          "Gv3On9LlEpQ",
+          "LnFXq7thWKA",
+          "MYNQFoTD3nY",
+          "MfhzRh94dDg",
+          "TOSp0xtdvWA",
+          "WFm_eb2x_94",
+          "YfiXd1ErhfE",
+          "_vfv1DvFsOY",
+          "ahJxPRN4QR8",
+          "dpbUC3LI284",
+          "gMze0vA00rI",
+          "rcmgnr59qdo",
+          "s15arzpJFDU",
+          "xY9gEcwDUeA",
+          "zZWWMkETHCE"
+        ],
+        "그냥 싸워": [
+          "6zZ_u_9Y6YY",
+          "lGCQPJJzzYE"
+        ],
+        "경기장 나가서 싸워": [
+          "MKWtdxula5w"
+        ],
+        "나 오늘 그거 볼 거야": [
+          "4p28b2OBOm8",
+          "5zmeAfTnFpk",
+          "APb-E5uTff4",
+          "MfhzRh94dDg",
+          "TQ03y7ZnFXQ",
+          "ahJxPRN4QR8"
+        ],
+        "국대 로드 투 노스 아메리카": [
+          "49-9GkHHOio",
+          "J2TKfEHR5_c",
+          "T91R37h9YQw",
+          "acvMmYUPjZA",
+          "dpbUC3LI284",
+          "pyw0yn7isPs",
+          "rcmgnr59qdo"
+        ],
+        "홍명보 라커룸": [
+          "5zmeAfTnFpk",
+          "6yCN6-IVDYA",
+          "kNgwnyQKb7A"
+        ],
+        "선수들 표정": [
+          "acvMmYUPjZA",
+          "zT7NDCYqFCM"
+        ],
+        "산림청 불이랑 싸워": [
+          "LnFXq7thWKA"
+        ],
+        "의정부고 졸업사진": [
+          "rcmgnr59qdo"
+        ],
+        "개그콘서트": [
+          "MfhzRh94dDg",
+          "s15arzpJFDU"
+        ],
+        "명보팝": [
+          "immNEIVlNpo"
+        ],
+        "홍드래곤": [
+          "gMze0vA00rI"
+        ]
+      },
+      "additionalVideos": [
+        "https://www.youtube.com/watch?v=zT7NDCYqFCM",
+        "https://www.youtube.com/watch?v=kNgwnyQKb7A",
+        "https://www.youtube.com/watch?v=LnFXq7thWKA",
+        "https://www.youtube.com/watch?v=6yCN6-IVDYA",
+        "https://www.youtube.com/watch?v=pyw0yn7isPs",
+        "https://www.youtube.com/watch?v=xY9gEcwDUeA",
+        "https://www.youtube.com/watch?v=5zmeAfTnFpk",
+        "https://www.youtube.com/watch?v=T91R37h9YQw",
+        "https://www.youtube.com/watch?v=MKWtdxula5w",
+        "https://www.youtube.com/watch?v=s15arzpJFDU",
+        "https://www.youtube.com/watch?v=SXU9R6L2qOg",
+        "https://www.youtube.com/watch?v=_vfv1DvFsOY",
+        "https://www.youtube.com/watch?v=PL7WV0XIhD0",
+        "https://www.youtube.com/watch?v=YfiXd1ErhfE",
+        "https://www.youtube.com/watch?v=lGCQPJJzzYE",
+        "https://www.youtube.com/watch?v=ahJxPRN4QR8",
+        "https://www.youtube.com/watch?v=TQ03y7ZnFXQ",
+        "https://www.youtube.com/watch?v=3UyTgBceqq4",
+        "https://www.youtube.com/watch?v=APb-E5uTff4",
+        "https://www.youtube.com/watch?v=Gv3On9LlEpQ",
+        "https://www.youtube.com/watch?v=MYNQFoTD3nY",
+        "https://www.youtube.com/watch?v=WFm_eb2x_94",
+        "https://www.youtube.com/watch?v=J2TKfEHR5_c",
+        "https://www.youtube.com/watch?v=TOSp0xtdvWA",
+        "https://www.youtube.com/watch?v=zZWWMkETHCE"
+      ]
+    },
+    "71": {
+      "sources": [
+        "https://www.youtube.com/watch?v=siNFnlqtd8M",
+        "https://www.youtube.com/watch?v=7ZDpfpWxPjE",
+        "https://www.youtube.com/watch?v=UZiHJcF_wgE",
+        "https://www.youtube.com/watch?v=O_tWg-56evA",
+        "https://www.youtube.com/watch?v=Jcod6dNzRpk",
+        "https://www.youtube.com/watch?v=UJsMSQ3XQvI",
+        "https://www.youtube.com/watch?v=OevPCK4vfLo"
+      ],
+      "matches": {
+        "라라라 피피피": [
+          "7ZDpfpWxPjE",
+          "UZiHJcF_wgE",
+          "PZ2oYPkocvI",
+          "dDugT6_-28E",
+          "0ynKKIAgno8",
+          "mNq5IR0Ffl4",
+          "BXU3HfYvY8o",
+          "oGt1T0qhoKw",
+          "N7Jf2nEOeIs",
+          "_opmb_vuoGU",
+          "UKRnfZ0xfTg",
+          "OgAmfNP8k9M",
+          "O3ZD5az8CNE",
+          "VOvQpHgCGgY",
+          "UJsMSQ3XQvI",
+          "QPxwH9T4HRs",
+          "LRLUsMMaunA",
+          "BHAlKy4WkJQ",
+          "LrlhecdwpjY",
+          "OevPCK4vfLo",
+          "ll9KIxC2ejs",
+          "5bR-eCVo3_8"
+        ],
+        "라라라라 삐삐삐삐": [
+          "7ZDpfpWxPjE",
+          "PZ2oYPkocvI",
+          "dDugT6_-28E",
+          "0ynKKIAgno8",
+          "BXU3HfYvY8o",
+          "oGt1T0qhoKw",
+          "N7Jf2nEOeIs",
+          "_opmb_vuoGU",
+          "UKRnfZ0xfTg",
+          "VOvQpHgCGgY",
+          "LRLUsMMaunA",
+          "5bR-eCVo3_8"
+        ],
+        "마타사부로": [
+          "LHGSUt0SB10",
+          "7ZDpfpWxPjE",
+          "UZiHJcF_wgE",
+          "qny1u-n8PKA",
+          "BXU3HfYvY8o",
+          "oGt1T0qhoKw",
+          "LtFt8qqNUhA",
+          "e_OfrUBwRs0",
+          "sPJH3d-B6zs",
+          "F1jFsI9DYf0",
+          "O3ZD5az8CNE",
+          "ZgBWBX5fw-U",
+          "BHAlKy4WkJQ",
+          "O_tWg-56evA",
+          "Jcod6dNzRpk",
+          "O1b22HBtNYE",
+          "LrlhecdwpjY",
+          "0ERZc53tzbI",
+          "UJsMSQ3XQvI"
+        ],
+        "요루시카": [
+          "7ZDpfpWxPjE",
+          "UZiHJcF_wgE",
+          "qny1u-n8PKA",
+          "BXU3HfYvY8o",
+          "LtFt8qqNUhA",
+          "sPJH3d-B6zs",
+          "F1jFsI9DYf0",
+          "O3ZD5az8CNE",
+          "O1b22HBtNYE",
+          "LrlhecdwpjY",
+          "UJsMSQ3XQvI"
+        ],
+        "에이메스": [
+          "LHGSUt0SB10",
+          "UZiHJcF_wgE",
+          "dDugT6_-28E",
+          "qny1u-n8PKA",
+          "mNq5IR0Ffl4",
+          "ZgBWBX5fw-U",
+          "UJsMSQ3XQvI",
+          "QPxwH9T4HRs",
+          "LRLUsMMaunA",
+          "BHAlKy4WkJQ",
+          "5bR-eCVo3_8"
+        ],
+        "명조 워더링 웨이브": [
+          "LHGSUt0SB10",
+          "UZiHJcF_wgE",
+          "dDugT6_-28E",
+          "qny1u-n8PKA",
+          "mNq5IR0Ffl4",
+          "ZgBWBX5fw-U",
+          "UJsMSQ3XQvI",
+          "QPxwH9T4HRs",
+          "LRLUsMMaunA",
+          "BHAlKy4WkJQ",
+          "5bR-eCVo3_8",
+          "LtFt8qqNUhA",
+          "VOvQpHgCGgY",
+          "Jcod6dNzRpk"
+        ],
+        "미나토 유키나": [
+          "O_tWg-56evA",
+          "O1b22HBtNYE",
+          "LrlhecdwpjY"
+        ],
+        "아카펠라": [
+          "Jcod6dNzRpk",
+          "0ERZc53tzbI",
+          "O_tWg-56evA"
+        ],
+        "악기 커버": [
+          "0ynKKIAgno8",
+          "UKRnfZ0xfTg",
+          "F1jFsI9DYf0",
+          "O3ZD5az8CNE",
+          "LrlhecdwpjY"
+        ],
+        "DJ RIO FUNK": [
+          "OevPCK4vfLo"
+        ],
+        "더우인 리믹스": [
+          "ll9KIxC2ejs"
+        ],
+        "밈 해설": [
+          "PZ2oYPkocvI",
+          "UJsMSQ3XQvI"
+        ]
+      },
+      "additionalVideos": [
+        "https://www.youtube.com/watch?v=BXU3HfYvY8o",
+        "https://www.youtube.com/watch?v=oGt1T0qhoKw",
+        "https://www.youtube.com/watch?v=N7Jf2nEOeIs",
+        "https://www.youtube.com/watch?v=LtFt8qqNUhA",
+        "https://www.youtube.com/watch?v=e_OfrUBwRs0",
+        "https://www.youtube.com/watch?v=sPJH3d-B6zs",
+        "https://www.youtube.com/watch?v=_opmb_vuoGU",
+        "https://www.youtube.com/watch?v=UKRnfZ0xfTg",
+        "https://www.youtube.com/watch?v=OgAmfNP8k9M",
+        "https://www.youtube.com/watch?v=F1jFsI9DYf0",
+        "https://www.youtube.com/watch?v=O3ZD5az8CNE",
+        "https://www.youtube.com/watch?v=ZgBWBX5fw-U",
+        "https://www.youtube.com/watch?v=VOvQpHgCGgY",
+        "https://www.youtube.com/watch?v=UJsMSQ3XQvI",
+        "https://www.youtube.com/watch?v=QPxwH9T4HRs",
+        "https://www.youtube.com/watch?v=LRLUsMMaunA",
+        "https://www.youtube.com/watch?v=BHAlKy4WkJQ",
+        "https://www.youtube.com/watch?v=O_tWg-56evA",
+        "https://www.youtube.com/watch?v=Jcod6dNzRpk",
+        "https://www.youtube.com/watch?v=O1b22HBtNYE",
+        "https://www.youtube.com/watch?v=LrlhecdwpjY",
+        "https://www.youtube.com/watch?v=0ERZc53tzbI",
+        "https://www.youtube.com/watch?v=OevPCK4vfLo",
+        "https://www.youtube.com/watch?v=ll9KIxC2ejs",
+        "https://www.youtube.com/watch?v=5bR-eCVo3_8"
+      ]
+    },
+    "72": {
+      "sources": [
+        "https://www.youtube.com/watch?v=skiJe5TB468",
+        "https://www.youtube.com/watch?v=_G00uSW9WZA",
+        "https://www.youtube.com/watch?v=Ol32rBeYX5o",
+        "https://www.youtube.com/watch?v=AylF8AMYVjo",
+        "https://www.youtube.com/watch?v=1hfg5voEha4",
+        "https://www.youtube.com/watch?v=UvMasnLvQIw",
+        "https://www.youtube.com/watch?v=SWuPNcYyy08"
+      ],
+      "matches": {
+        "박현준 이병": [
+          "AylF8AMYVjo",
+          "DsorcP_mSKM",
+          "HO0pWeSIHz0",
+          "KMwKOIHXL5o",
+          "PntzeDpld1c",
+          "UvMasnLvQIw",
+          "XO-0xVqkqyQ",
+          "aWxxRjarabg",
+          "adHaQCd7MnM",
+          "bNhcfpJXg5c",
+          "b_Dj79ZzCio",
+          "euvNNW0z7eE",
+          "j2mx7SkPbu8",
+          "r5buk_4GUWA",
+          "r7SOi1niXvo",
+          "sGbGL-4vy-c"
+        ],
+        "모던워페어4": [
+          "1hfg5voEha4",
+          "3O-JFIaYTyM",
+          "AySTmrcCiUU",
+          "AylF8AMYVjo",
+          "IcioOChIdyU",
+          "K1E3jTo-ZlU",
+          "KMwKOIHXL5o",
+          "LEhVXswfn_0",
+          "PntzeDpld1c",
+          "SWuPNcYyy08",
+          "TL2toatCzPg",
+          "UvMasnLvQIw",
+          "XO-0xVqkqyQ",
+          "adHaQCd7MnM",
+          "b_Dj79ZzCio",
+          "bjVS4PMFC3E",
+          "ejomTZXwE4Q",
+          "iRAIUI4rJT0",
+          "jPxHYscETVo",
+          "kdbVWZ5Rk9M",
+          "koNqM8yq8b0",
+          "r5buk_4GUWA",
+          "r7SOi1niXvo",
+          "uYSPJfd7Ah0"
+        ],
+        "콜 오브 듀티": [
+          "1hfg5voEha4",
+          "3O-JFIaYTyM",
+          "AySTmrcCiUU",
+          "AylF8AMYVjo",
+          "K1E3jTo-ZlU",
+          "KMwKOIHXL5o",
+          "LEhVXswfn_0",
+          "PntzeDpld1c",
+          "UvMasnLvQIw",
+          "_G00uSW9WZA",
+          "adHaQCd7MnM",
+          "ejomTZXwE4Q",
+          "j2mx7SkPbu8",
+          "jPxHYscETVo",
+          "r5buk_4GUWA",
+          "r7SOi1niXvo",
+          "uYSPJfd7Ah0"
+        ],
+        "박현준 해줘": [
+          "AySTmrcCiUU",
+          "_G00uSW9WZA",
+          "koNqM8yq8b0",
+          "skiJe5TB468"
+        ],
+        "뭐든지 다해주는 박현준": [
+          "DsorcP_mSKM",
+          "_G00uSW9WZA",
+          "aWxxRjarabg",
+          "r7SOi1niXvo"
+        ],
+        "박현준 정상화 해": [
+          "skiJe5TB468"
+        ],
+        "박현준 통일시켜줘": [
+          "Ol32rBeYX5o"
+        ],
+        "캡틴 코리아": [
+          "1hfg5voEha4",
+          "3O-JFIaYTyM"
+        ],
+        "슈퍼솔져 박현준": [
+          "UvMasnLvQIw"
+        ],
+        "무적해병": [
+          "AySTmrcCiUU",
+          "AylF8AMYVjo"
+        ],
+        "전쟁영웅 박현준": [
+          "P5KBUKBdGoU",
+          "X8pVFcW1kmg",
+          "bNhcfpJXg5c"
+        ],
+        "특전사 박현준": [
+          "adHaQCd7MnM",
+          "j2mx7SkPbu8",
+          "r5buk_4GUWA"
+        ],
+        "박현준 자대 복귀": [
+          "K1E3jTo-ZlU",
+          "P5KBUKBdGoU"
+        ],
+        "Private Park": [
+          "AylF8AMYVjo",
+          "SWuPNcYyy08",
+          "TL2toatCzPg"
+        ],
+        "MW4": [
+          "SWuPNcYyy08",
+          "TL2toatCzPg",
+          "ejomTZXwE4Q",
+          "koNqM8yq8b0"
+        ],
+        "다른 게임 패러디": [
+          "DP058WucRgY",
+          "sGbGL-4vy-c"
+        ],
+        "신병 휴가": [
+          "iUDhNuASFFA"
+        ]
+      },
+      "additionalVideos": [
+        "https://www.youtube.com/watch?v=r7SOi1niXvo",
+        "https://www.youtube.com/watch?v=PntzeDpld1c",
+        "https://www.youtube.com/watch?v=HO0pWeSIHz0",
+        "https://www.youtube.com/watch?v=b_Dj79ZzCio",
+        "https://www.youtube.com/watch?v=K1E3jTo-ZlU",
+        "https://www.youtube.com/watch?v=1hfg5voEha4",
+        "https://www.youtube.com/watch?v=KMwKOIHXL5o",
+        "https://www.youtube.com/watch?v=kdbVWZ5Rk9M",
+        "https://www.youtube.com/watch?v=X8pVFcW1kmg",
+        "https://www.youtube.com/watch?v=koNqM8yq8b0",
+        "https://www.youtube.com/watch?v=uYSPJfd7Ah0",
+        "https://www.youtube.com/watch?v=DP058WucRgY",
+        "https://www.youtube.com/watch?v=DsorcP_mSKM",
+        "https://www.youtube.com/watch?v=Ol32rBeYX5o",
+        "https://www.youtube.com/watch?v=sGbGL-4vy-c",
+        "https://www.youtube.com/watch?v=skiJe5TB468",
+        "https://www.youtube.com/watch?v=AySTmrcCiUU",
+        "https://www.youtube.com/watch?v=iUDhNuASFFA",
+        "https://www.youtube.com/watch?v=adHaQCd7MnM",
+        "https://www.youtube.com/watch?v=aWxxRjarabg",
+        "https://www.youtube.com/watch?v=j2mx7SkPbu8",
+        "https://www.youtube.com/watch?v=jPxHYscETVo",
+        "https://www.youtube.com/watch?v=SWuPNcYyy08",
+        "https://www.youtube.com/watch?v=TL2toatCzPg",
+        "https://www.youtube.com/watch?v=bNhcfpJXg5c"
+      ]
+    },
+    "73": {
+      "sources": [
+        "https://music.amazon.com.br/tracks/B0GC15RFGK",
+        "https://www.youtube.com/watch?v=DoM3DiFnXxM",
+        "https://www.youtube.com/watch?v=4SHgbM4LY48",
+        "https://www.youtube.com/watch?v=GxGRIbZzoYE",
+        "https://www.youtube.com/watch?v=RFajHbi9f3E",
+        "https://www.youtube.com/watch?v=mIYg0I0ZzSQ",
+        "https://www.youtube.com/watch?v=AKyfFiyi3cs",
+        "https://www.youtube.com/watch?v=L9I5TZZd5tU"
+      ],
+      "matches": {
+        "몽타젬 미아우": [
+          "4SHgbM4LY48",
+          "DoM3DiFnXxM",
+          "4PSNNk0C5JY",
+          "75F1CUURuFU",
+          "aiTDO50CsZA",
+          "9OL9LX0pr0o",
+          "yrrtKIS5MaM",
+          "DA1UZITZ6yA",
+          "nVngTV4xLu4",
+          "IIO8ACuy6ZE",
+          "rS0ITnyj17s",
+          "mMJLREUNUeY",
+          "QadRavYOSKs",
+          "pnG2CzlaBlw",
+          "3L0N6AT00pk",
+          "0q2CKEATJAI",
+          "mJenjnPH3gM",
+          "-p7aWaKS_k0",
+          "E7G9TtjmVrg",
+          "bGumwuH9_Xc",
+          "fA1atMJfhPg",
+          "k-9n9WlvdyE",
+          "5rpBU5HDIOc",
+          "AKyfFiyi3cs",
+          "RFajHbi9f3E",
+          "zIuG3S5b2BI",
+          "K986jWARTsI",
+          "mIYg0I0ZzSQ",
+          "12WqlAch_Uo",
+          "CLkuJTIYBwk",
+          "La2QwYtefSo",
+          "IzTFJg58SIQ",
+          "GxGRIbZzoYE",
+          "74dNwejFE3c",
+          "THUhSxioGn4",
+          "L9I5TZZd5tU",
+          "dXhld6-wtBo",
+          "45cxET54Rto"
+        ],
+        "미야오 미야오": [
+          "4SHgbM4LY48",
+          "75F1CUURuFU",
+          "aiTDO50CsZA",
+          "nVngTV4xLu4",
+          "mJenjnPH3gM",
+          "RFajHbi9f3E",
+          "zIuG3S5b2BI"
+        ],
+        "아이 미 가티토": [
+          "4SHgbM4LY48",
+          "75F1CUURuFU",
+          "aiTDO50CsZA",
+          "nVngTV4xLu4",
+          "rS0ITnyj17s",
+          "k-9n9WlvdyE"
+        ],
+        "Lenar": [
+          "DoM3DiFnXxM",
+          "4PSNNk0C5JY",
+          "9OL9LX0pr0o",
+          "yrrtKIS5MaM",
+          "mMJLREUNUeY",
+          "pnG2CzlaBlw",
+          "E7G9TtjmVrg",
+          "fA1atMJfhPg",
+          "GxGRIbZzoYE",
+          "74dNwejFE3c",
+          "L9I5TZZd5tU",
+          "dXhld6-wtBo"
+        ],
+        "Leonardo P": [
+          "E7G9TtjmVrg",
+          "fA1atMJfhPg",
+          "GxGRIbZzoYE"
+        ],
+        "고양이 퐁크": [
+          "mMJLREUNUeY",
+          "3L0N6AT00pk",
+          "0q2CKEATJAI",
+          "mJenjnPH3gM",
+          "-p7aWaKS_k0",
+          "La2QwYtefSo",
+          "IzTFJg58SIQ",
+          "GxGRIbZzoYE"
+        ],
+        "한국어 가사 해석": [
+          "mMJLREUNUeY",
+          "0q2CKEATJAI",
+          "mJenjnPH3gM",
+          "bGumwuH9_Xc",
+          "CLkuJTIYBwk",
+          "GxGRIbZzoYE"
+        ],
+        "점프스타일": [
+          "yrrtKIS5MaM",
+          "mMJLREUNUeY",
+          "74dNwejFE3c",
+          "L9I5TZZd5tU"
+        ],
+        "댄스 챌린지": [
+          "5rpBU5HDIOc",
+          "AKyfFiyi3cs",
+          "RFajHbi9f3E",
+          "12WqlAch_Uo"
+        ],
+        "고양이 에딧": [
+          "75F1CUURuFU",
+          "La2QwYtefSo",
+          "IzTFJg58SIQ"
+        ],
+        "Slowed": [
+          "4PSNNk0C5JY",
+          "IzTFJg58SIQ",
+          "L9I5TZZd5tU",
+          "dXhld6-wtBo"
+        ],
+        "다국어 버전": [
+          "DA1UZITZ6yA",
+          "E7G9TtjmVrg",
+          "fA1atMJfhPg",
+          "THUhSxioGn4"
+        ]
+      },
+      "additionalVideos": [
+        "https://www.youtube.com/watch?v=pnG2CzlaBlw",
+        "https://www.youtube.com/watch?v=3L0N6AT00pk",
+        "https://www.youtube.com/watch?v=0q2CKEATJAI",
+        "https://www.youtube.com/watch?v=mJenjnPH3gM",
+        "https://www.youtube.com/watch?v=-p7aWaKS_k0",
+        "https://www.youtube.com/watch?v=E7G9TtjmVrg",
+        "https://www.youtube.com/watch?v=bGumwuH9_Xc",
+        "https://www.youtube.com/watch?v=fA1atMJfhPg",
+        "https://www.youtube.com/watch?v=k-9n9WlvdyE",
+        "https://www.youtube.com/watch?v=5rpBU5HDIOc",
+        "https://www.youtube.com/watch?v=AKyfFiyi3cs",
+        "https://www.youtube.com/watch?v=RFajHbi9f3E",
+        "https://www.youtube.com/watch?v=zIuG3S5b2BI",
+        "https://www.youtube.com/watch?v=K986jWARTsI",
+        "https://www.youtube.com/watch?v=mIYg0I0ZzSQ",
+        "https://www.youtube.com/watch?v=12WqlAch_Uo",
+        "https://www.youtube.com/watch?v=CLkuJTIYBwk",
+        "https://www.youtube.com/watch?v=La2QwYtefSo",
+        "https://www.youtube.com/watch?v=IzTFJg58SIQ",
+        "https://www.youtube.com/watch?v=GxGRIbZzoYE",
+        "https://www.youtube.com/watch?v=74dNwejFE3c",
+        "https://www.youtube.com/watch?v=THUhSxioGn4",
+        "https://www.youtube.com/watch?v=L9I5TZZd5tU",
+        "https://www.youtube.com/watch?v=dXhld6-wtBo",
+        "https://www.youtube.com/watch?v=45cxET54Rto"
+      ]
+    }
+  }
+}

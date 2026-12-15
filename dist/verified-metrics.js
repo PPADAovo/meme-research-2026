@@ -409,6 +409,7 @@ for (const keyword of KEYWORDS_20261215) {
   VERIFIED_METRICS.push({
     ...keyword, listedOnly: true, verified: true, newlyListed: true, checked: '2026-12-15',
     tags: [], loose: [], tag_counts: {}, sound_counts: {}, totals: {}, excluded: {},
-    socialResearchNote: '2026-12-15에 유튜브 원문 ' + keyword.posts.length + '건의 게시일·조회수·좋아요를 확인했습니다. 인스타그램과 틱톡은 아직 집계하지 않았습니다.'
+    socialResearchNote: '2026-12-15에 등록 영상의 게시일·조회수·좋아요를 유튜브 원문에서 확인했습니다. 인스타그램과 틱톡은 아직 집계하지 않았습니다.' +
+      (keyword.rank === 69 ? ' 2024년에 올라온 영상 3건은 관련 댓글을 확인해 포함했습니다. ‘주파수좌 패러디’는 문답 형식을 뜻합니다. 댓글 작성일은 미확인입니다.' : '')
   });
 }
