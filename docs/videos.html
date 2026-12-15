@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 밈 66개 · 원곡과 인기 영상</title>
+<link rel="stylesheet" href="videos.css?v=1fd8feb565">
+</head>
+<body class="mv-page">
+<header class="mv-mast">
+ <div class="mv-wrap">
+  <a href="https://ppadaovo.github.io/meme-research-2026/">← 2026 밈 게시물 모음</a>
+  <h1>밈 66개, 원곡과 인기 영상</h1>
+  <p>원곡·원본·참고 링크 134개와 관련 영상 198개를 모았습니다. 기본 순서는 각 주제의 1위 영상 조회수 기준입니다.</p>
+  <details><summary>선정 기준과 출처 안내 · 2026-12-15</summary>
+   <p>사이트에 등록된 영상 중 제목, 해시태그, 연결 음원, 게시자 등으로 관련성을 살펴보고 조회수가 공개된 영상을 주제마다 세 편씩 골랐습니다. 원곡·원본으로 소개한 링크와 확인된 중복 게시물은 순위에서 제외했습니다. 조회수가 같으면 키워드 번호순으로 표시합니다. 제목은 내용을 알아보기 쉽게 줄이거나 번역했습니다.</p>
+   <p>유튜브·틱톡·인스타그램의 조회수는 수집 시점과 집계 방식이 다릅니다. ‘약’은 반올림한 수치이며, 이 목록은 선별한 영상 안에서의 순위입니다. 최초 게시물이 불분명하면 공식 영상, 초기 사례, 유래 자료 등을 구분해 표시했습니다. 일부 링크는 로그인이나 이용권이 필요할 수 있습니다.</p>
+  </details>
+ </div>
+</header>
+<main class="mv-wrap">
+ <div class="mv-toolbar">
+  <input type="search" id="mv-search" placeholder="밈·관련 단어·가수·채널 검색" aria-label="밈, 관련 단어, 가수 또는 채널로 키워드 검색">
+  <div class="mv-tabs" role="group" aria-label="정렬과 보기 방식">
+   <button type="button" data-view="top" aria-pressed="true">주제별 인기순</button>
+   <button type="button" data-view="number" aria-pressed="false">번호순</button>
+   <button type="button" data-view="all" aria-pressed="false">전체 조회수순</button>
+  </div>
+  <output id="mv-count" aria-live="polite"></output>
+ </div>
+ <div id="mv-index"></div>
+</main>
+<script src="video-picks.js?v=955abc6172"></script>
+<script src="videos.js?v=a1db1f6ce5"></script>
+<script>MemeVideos.index();</script>
+</body>
+</html>
