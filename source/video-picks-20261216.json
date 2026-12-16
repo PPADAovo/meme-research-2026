@@ -1,9 +1,9 @@
 {
   "date": "2026-12-16",
-  "basis": "키워드별로 기존 3편을 유지하고 7편을 추가한 뒤 공개 조회수가 높은 순으로 정렬했습니다. 링크와 제목, 태그, 음원, 게시자 등의 공개 정보를 대조했습니다. 원본·관련 출처는 별도 목록으로 관리합니다. 74번은 새로 확인한 공개 게시물 중 상위 10편입니다.",
+  "basis": "41번과 71번은 재검토한 등록 영상에서 출처 링크를 제외하고 조회수 상위 10편을 골랐습니다. 74번은 새로 확인한 공개 게시물 중 상위 10편입니다. 나머지 주제는 기존 3편을 유지하고 7편을 추가한 뒤 공개 조회수 순으로 정렬했습니다. 새로 찾은 영상은 2026-12-16 갱신 전 등록 목록에 없던 영상입니다.",
   "links": 247,
   "top": 670,
-  "fresh": 204,
+  "fresh": 212,
   "addedLinks": 113,
   "platforms": {
     "YouTube": 573,
@@ -4253,104 +4253,114 @@
       "keyword": "존박 랩으로 주문하기",
       "videos": [
         {
+          "id": "rhkSX3kYuLk",
+          "url": "https://www.youtube.com/watch?v=rhkSX3kYuLk",
+          "originalTitle": "존박&곽진언 랩에 푹 빠진 로꼬 #shorts",
+          "views": 12307812,
+          "approx": false,
+          "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": true,
+          "added": true
+        },
+        {
           "id": "XgkZijYOXMA",
           "url": "https://www.youtube.com/watch?v=XgkZijYOXMA",
           "originalTitle": "ㅈㄴ 찰진 존박 맥날 랩",
-          "views": 10631914,
+          "views": 10676589,
           "approx": false,
-          "checked": "2026-12-15",
-          "metadata": "YouTube oEmbed"
+          "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": false,
+          "added": false
+        },
+        {
+          "id": "ZDoTui5d-Nc",
+          "url": "https://www.youtube.com/watch?v=ZDoTui5d-Nc",
+          "originalTitle": "발라드 그만두고 힙합 하라고 난리 난 존박.",
+          "views": 7907674,
+          "approx": false,
+          "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": true,
+          "added": true
         },
         {
           "id": "hW6O2pGkAGk",
           "url": "https://www.youtube.com/watch?v=hW6O2pGkAGk",
           "originalTitle": "존박 맥도날드 사태 긴급 회의(2026.10.29.)",
-          "views": 7686684,
+          "views": 7694920,
           "approx": false,
-          "checked": "2026-12-15",
-          "metadata": "YouTube oEmbed"
+          "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": false,
+          "added": false
         },
         {
-          "id": "bj9BvgJYES4",
-          "url": "https://www.youtube.com/shorts/bj9BvgJYES4",
-          "originalTitle": "맥도날드 랩형 존박, 윗플래시도 랩으로 만들어버린 미친 음색 🎤",
-          "views": 5599730,
+          "id": "MXCGe79J3CM",
+          "url": "https://www.youtube.com/watch?v=MXCGe79J3CM",
+          "originalTitle": "⭐️600만⭐️실시간 맥날 연관검색어 1위 존박의 랩실력",
+          "views": 6072164,
           "approx": false,
-          "checked": "2026-12-15",
-          "metadata": "YouTube oEmbed"
+          "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": true,
+          "added": true
+        },
+        {
+          "id": "CDsj3e1VoFs",
+          "url": "https://www.youtube.com/watch?v=CDsj3e1VoFs",
+          "originalTitle": "이렇게 비교하니까 존박이 이겼다는 맥도날드 랩 비교🔥 #존박 #김하온 #성시경 #맥도날드 #맥도날드랩 #더시즌즈 #존이냐박이냐",
+          "views": 6025840,
+          "approx": false,
+          "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": true,
+          "added": true
         },
         {
           "id": "5jaIV-xq3j0",
           "url": "https://www.youtube.com/watch?v=5jaIV-xq3j0",
           "originalTitle": "존박 맥날 랩에 춤으로 샤라웃한 제이블랙.",
-          "views": 5289948,
-          "checked": "2026-12-15",
+          "views": 5291312,
           "approx": false,
-          "source": "YouTube 원문",
-          "newSearch": false
-        },
-        {
-          "id": "x0VzaW3okUg",
-          "url": "https://www.youtube.com/shorts/x0VzaW3okUg",
-          "originalTitle": "존박 맥도날드 비트에 랩하는 김하온",
-          "views": 4140145,
-          "checked": "2026-12-15",
-          "approx": false,
-          "source": "YouTube 원문",
-          "newSearch": false
-        },
-        {
-          "id": "21Qy2mi8m8w",
-          "url": "https://www.youtube.com/watch?v=21Qy2mi8m8w",
-          "originalTitle": "랩으로 주문하기",
-          "views": 4037479,
-          "checked": "2026-12-15",
-          "approx": false,
-          "source": "YouTube 원문",
-          "newSearch": false
-        },
-        {
-          "id": "8LmTDWHBzzQ",
-          "url": "https://www.youtube.com/shorts/8LmTDWHBzzQ",
-          "originalTitle": "존박 맥도날드 주문 랩 로꼬 직캠 ver.",
-          "views": 3984775,
-          "checked": "2026-12-15",
-          "approx": false,
-          "source": "YouTube 원문",
-          "newSearch": false
-        },
-        {
-          "id": "a92HP5lyqww",
-          "url": "https://www.youtube.com/watch?v=a92HP5lyqww",
-          "originalTitle": "맥도날드 주문 랩으로 분위기 뒤집어버린 존박 그루브 ㄷㄷ",
-          "views": 2344304,
           "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": false,
+          "added": true
+        },
+        {
+          "id": "dCDmM0vz_Us",
+          "url": "https://www.youtube.com/watch?v=dCDmM0vz_Us",
+          "originalTitle": "발라드나 하라던 존박 근황ㅋㅋ",
+          "views": 5230419,
           "approx": false,
+          "checked": "2026-12-16",
           "source": "YouTube 공개 원문",
           "newSearch": true,
-          "query": "랩으로 주문하기 챌린지 존박"
+          "added": true
         },
         {
-          "id": "uNkEtj_1Hbg",
-          "url": "https://www.youtube.com/watch?v=uNkEtj_1Hbg",
-          "originalTitle": "[♬] 존박X곽진언 - 맥도날드 주문 랩, 90s Soul Cover [Eng Ver]",
-          "views": 502881,
-          "checked": "2026-12-16",
+          "id": "JKk95FoHyUA",
+          "url": "https://www.youtube.com/watch?v=JKk95FoHyUA",
+          "originalTitle": "미미 김하온 이어 들은 뒤 존박 나오면 생기는 일 ㄷㄷ",
+          "views": 4815656,
           "approx": false,
+          "checked": "2026-12-16",
           "source": "YouTube 공개 원문",
           "newSearch": true,
-          "query": "랩으로 주문하기 챌린지 존박"
+          "added": true
         },
         {
-          "id": "2iPw7eIC1RI",
-          "url": "https://www.youtube.com/watch?v=2iPw7eIC1RI",
-          "originalTitle": "[더빙신안윤상] 존박 맥도날드 랩 cover 2탄. 트럼프버전   #존박 #맥도날드",
-          "views": 42610,
-          "checked": "2026-12-16",
+          "id": "P155LYory5g",
+          "url": "https://www.youtube.com/watch?v=P155LYory5g",
+          "originalTitle": "맥도날드에서 메소로 주문하는 쌀숭이 (Feat. 신창섭) (맥도날드에서 랩으로 주문하는 존박 Remix)",
+          "views": 4142521,
           "approx": false,
+          "checked": "2026-12-16",
           "source": "YouTube 공개 원문",
-          "newSearch": true,
-          "query": "존박 맥도날드 주문 랩 패러디"
+          "newSearch": false,
+          "added": true
         }
       ]
     },
@@ -6686,104 +6696,114 @@
       "keyword": "라라라삐삐삐",
       "videos": [
         {
+          "id": "ohyO8vXPV7I",
+          "url": "https://www.youtube.com/watch?v=ohyO8vXPV7I",
+          "originalTitle": "つい押したくなっちゃうボタン #鳴潮 #エイメス #WutheringWaves #Aemeath #shorts",
+          "views": 4260358,
+          "approx": false,
+          "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": true,
+          "added": true
+        },
+        {
+          "id": "rA6oXYv-SwQ",
+          "url": "https://www.youtube.com/watch?v=rA6oXYv-SwQ",
+          "originalTitle": "La la la Pi Pi Pi 🥩",
+          "views": 1273138,
+          "approx": false,
+          "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": true,
+          "added": true
+        },
+        {
           "id": "LHGSUt0SB10",
           "url": "https://www.youtube.com/watch?v=LHGSUt0SB10",
           "originalTitle": "matasaburo meme aemeath",
-          "views": 771179,
+          "views": 772355,
           "approx": false,
           "checked": "2026-12-16",
-          "metadata": "YouTube oEmbed"
+          "source": "YouTube 공개 원문",
+          "newSearch": false,
+          "added": false
+        },
+        {
+          "id": "nGDKYRwzpsk",
+          "url": "https://www.youtube.com/watch?v=nGDKYRwzpsk",
+          "originalTitle": "Lalala Pipipi With More Characters | Miku Teto Neru Gumi | Geometry Dash 2.2 #shorts",
+          "views": 744557,
+          "approx": false,
+          "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": true,
+          "added": true
         },
         {
           "id": "QaJ_GRcRsww",
           "url": "https://www.youtube.com/watch?v=QaJ_GRcRsww",
           "originalTitle": "OCTA BAKAS! (Lalala Pipipi Meme) | Blue Bouncing Square",
-          "views": 697552,
-          "checked": "2026-12-16",
+          "views": 703062,
           "approx": false,
+          "checked": "2026-12-16",
           "source": "YouTube 공개 원문",
           "newSearch": true,
-          "query": "lalala pipipi meme aemeath edit"
+          "added": true
         },
         {
           "id": "cu4dSnWuF9A",
           "url": "https://www.youtube.com/watch?v=cu4dSnWuF9A",
           "originalTitle": "Enough with the \"lalala pipipi\"!  #honkaistarrail #hsrcreators #aha",
-          "views": 606442,
-          "checked": "2026-12-16",
+          "views": 607033,
           "approx": false,
+          "checked": "2026-12-16",
           "source": "YouTube 공개 원문",
           "newSearch": true,
-          "query": "lalala pipipi meme aemeath edit"
+          "added": true
+        },
+        {
+          "id": "jjs4_OUBa-Y",
+          "url": "https://www.youtube.com/watch?v=jjs4_OUBa-Y",
+          "originalTitle": "lalalala pipipipi (Bocchi the Rock style)",
+          "views": 606776,
+          "approx": false,
+          "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": true,
+          "added": true
+        },
+        {
+          "id": "Suem5wpA8Gs",
+          "url": "https://www.youtube.com/watch?v=Suem5wpA8Gs",
+          "originalTitle": "La La La Pi Pi Pi Adachi Rei 🤖 #vocaloid",
+          "views": 562784,
+          "approx": false,
+          "checked": "2026-12-16",
+          "source": "YouTube 공개 원문",
+          "newSearch": true,
+          "added": true
         },
         {
           "id": "7ZDpfpWxPjE",
           "url": "https://www.youtube.com/watch?v=7ZDpfpWxPjE",
           "originalTitle": "ヨルシカ - 又三郎  LALALALA PIPIPIPI 밈 원곡",
-          "views": 560443,
+          "views": 561697,
           "approx": false,
           "checked": "2026-12-16",
-          "metadata": "YouTube oEmbed"
+          "source": "YouTube 공개 원문",
+          "newSearch": false,
+          "added": false
         },
         {
-          "id": "OevPCK4vfLo",
-          "url": "https://www.youtube.com/watch?v=OevPCK4vfLo",
-          "originalTitle": "LALALA PIPIPI FUNK (Original Speed Ver.)",
-          "views": 316815,
+          "id": "uRV5z0wBVFM",
+          "url": "https://www.youtube.com/watch?v=uRV5z0wBVFM",
+          "originalTitle": "Shelly🐚 x LALALA PIPIPI Animation Meme (out of idea sorry) 😡😓😄 #shorts #dandysworld #animation",
+          "views": 545533,
           "approx": false,
           "checked": "2026-12-16",
-          "metadata": "YouTube oEmbed"
-        },
-        {
-          "id": "CI5RaU81mzM",
-          "url": "https://www.youtube.com/watch?v=CI5RaU81mzM",
-          "originalTitle": "Brainrot lalalalala pipipipipipi Wuthering Waves",
-          "views": 290798,
-          "checked": "2026-12-16",
-          "approx": false,
           "source": "YouTube 공개 원문",
           "newSearch": true,
-          "query": "lalala pipipi meme aemeath edit"
-        },
-        {
-          "id": "dDugT6_-28E",
-          "url": "https://www.youtube.com/watch?v=dDugT6_-28E",
-          "originalTitle": "lalalalalalalalala pipipipipipipipi aemeath",
-          "views": 233272,
-          "checked": "2026-12-16",
-          "approx": false,
-          "source": "YouTube 원문",
-          "newSearch": false
-        },
-        {
-          "id": "mNq5IR0Ffl4",
-          "url": "https://www.youtube.com/watch?v=mNq5IR0Ffl4",
-          "originalTitle": "Meme Lalala Pipipi Aemeath from wuthering waves viral original document",
-          "views": 201191,
-          "checked": "2026-12-16",
-          "approx": false,
-          "source": "YouTube 원문",
-          "newSearch": false
-        },
-        {
-          "id": "BXU3HfYvY8o",
-          "url": "https://www.youtube.com/watch?v=BXU3HfYvY8o",
-          "originalTitle": "LALALALA PIPIPIPI #ヨルシカ #又三郎 #금사향 #memes",
-          "views": 196112,
-          "checked": "2026-12-16",
-          "approx": false,
-          "source": "YouTube 원문",
-          "newSearch": false
-        },
-        {
-          "id": "5bR-eCVo3_8",
-          "url": "https://www.youtube.com/watch?v=5bR-eCVo3_8",
-          "originalTitle": "Aemeath wuwa Lalalala Pipipipi 1 hour looping",
-          "views": 86794,
-          "checked": "2026-12-16",
-          "approx": false,
-          "source": "YouTube 원문",
-          "newSearch": false
+          "added": true
         }
       ]
     },
@@ -7105,5 +7125,6 @@
         }
       ]
     }
-  ]
+  ],
+  "addedVideos": 474
 }

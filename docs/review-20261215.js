@@ -59,13 +59,14 @@ function reviewPanel(m) {
   const t=m.expandedTotal;
   const num=fmt;
   const parts=values=>Object.entries(values).filter(([,n])=>n).map(([p,n])=>(P[p]?.[1]||'더우인')+' '+num(n)).join(' · ');
-  const fresh=m.posts.filter(p=>p.round2);
+  const fresh=m.posts.filter(p=>m.recounted ? p.addedOn===m.figuresDate : p.round2);
   const ig=fresh.filter(p=>p.platform==='Instagram').length;
   const tt=fresh.filter(p=>p.platform==='TikTok').length;
   const confirmed=fresh.filter(p=>p.candidateVerified).length;
   const archive=fresh.filter(p=>p.viewsChecked && p.viewsChecked<REVIEW_20261215.date).length;
   const updated=m.posts.filter(p=>p.rechecked).length;
-  const detail=[ig?'인스타 '+num(ig)+'건':'',tt?'틱톡 '+num(tt)+'건':'',updated?'기존 수치 재확인 '+num(updated)+'건':''].filter(Boolean).join(' · ');
+  const yt=fresh.filter(p=>p.platform==='YouTube').length;
+  const detail=[yt?'유튜브 '+num(yt)+'건':'',ig?'인스타 '+num(ig)+'건':'',tt?'틱톡 '+num(tt)+'건':'',updated?'기존 수치 재확인 '+num(updated)+'건':''].filter(Boolean).join(' · ');
   const sources=[...t.sources,...(t.combined?[t.combined]:[])].map(e=>{
     const values=[e.posts?'게시물 '+num(e.posts)+'개':'',e.views?'조회수 '+num(e.views)+'회':''].filter(Boolean).join(' · ');
     return '<li><a target="_blank" rel="noopener noreferrer" href="'+esc(e.url)+'">'+esc(e.title)+'</a>　'+values+
@@ -79,7 +80,7 @@ function reviewPanel(m) {
     (t.combined?'<p><strong>세 플랫폼 합산 자료</strong>와 아래 세 플랫폼의 합을 비교해 지표마다 더 큰 값 하나만 반영합니다. 합산 자료에는 플랫폼별 세부 수치가 없습니다.</p>':'')+
     '<p><b>게시물</b>　'+parts(t.byPlatform)+'<br><b>조회수</b>　'+parts(t.viewParts)+'<br><b>공개 좋아요</b>　'+parts(Object.fromEntries(Object.keys(P).map(k=>[k,m.posts.reduce((n,p)=>n+(p.platform===k?p.likes||0:0),0)])))+'</p>'+
     correction+(sources?'<ul>'+sources+'</ul>':'')+
-    '<p>플랫폼별 게시물 수는 태그·음원 표시량, 목록 건수, 별도 공개 집계 중 큰 값을 사용합니다. 조회수는 각 플랫폼의 목록 합계와 공개 집계 중 큰 값만 반영합니다. 좋아요는 개별 게시물에서 확인된 수치만 더합니다.</p>'+
+    (m.recounted ? '<p>'+esc(m.socialResearchNote)+'</p>' : '<p>플랫폼별 게시물 수는 태그·음원 표시량, 목록 건수, 별도 공개 집계 중 큰 값을 사용합니다. 조회수는 각 플랫폼의 목록 합계와 공개 집계 중 큰 값만 반영합니다. 좋아요는 개별 게시물에서 확인된 수치만 더합니다.</p>')+
     '<p>전체 기간의 참고값으로, 기준일과 범위가 다릅니다. 원곡을 사용한 다른 영상과 태그 사이 중복, 반올림, 과거 돌파 수치를 포함할 수 있습니다. 필터는 아래 목록에만 적용됩니다.</p>'+
     '<p><b>사이트 전체 공개 목록</b>　중복 제외 '+num(siteTotals.count)+'개 · 조회수 '+num(siteTotals.views.sum)+'회 · 좋아요 '+num(siteTotals.likes.sum)+'개</p>';
 }

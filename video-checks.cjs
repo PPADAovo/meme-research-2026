@@ -23,7 +23,13 @@ for (const r of rows) {
     sources.add(l.url);
   }
   assert.equal(r.top.length,10);
-  assert.equal(r.top.filter(p=>p.added).length,r.rank===74?10:7);
+  const reviewed=r.rank===41 || r.rank===71;
+  const expectedAdded=reviewed?original.videos.filter(p=>p.added).length:r.rank===74?10:7;
+  assert.equal(r.top.filter(p=>p.added).length,expectedAdded);
+  if (r.rank===41) {
+    assert(r.links.some(l=>l.url==='https://www.instagram.com/reel/De1Zq0Ihk1m/'));
+    assert(![...r.links,...r.top].some(x=>/Lp68ShQAI6k|bj9BvgJYES4/.test(x.url)));
+  }
   assert(r.links.some(l=>l.added) && r.top.some(p=>p.fresh));
   for(const [i,p] of r.top.entries()){
     const record=original.videos[i];
@@ -33,6 +39,14 @@ for (const r of rows) {
     const id=u.searchParams.get('v')||u.pathname.split('/').filter(Boolean).at(-1);
     assert.equal(record.id,id);
     assert.equal(!!record.newSearch,!!p.fresh);
+    if (reviewed) {
+      assert.equal(record.added,p.added);
+      assert(!p.fresh || p.added);
+      for (const link of r.links) {
+        const src=new URL(link.url);
+        assert.notEqual(src.searchParams.get('v')||src.pathname.split('/').filter(Boolean).at(-1),id);
+      }
+    }
     assert.ok(!ids.has(id) && !urls.has(p.url) && !u.pathname.includes('/@/video/'));
     ids.add(id);urls.add(p.url);
     assert.equal(p.views,record.views);
@@ -42,6 +56,12 @@ for (const r of rows) {
   }
 }
 for(const u of urls)assert(!sources.has(u));
+const allPicks=rows.flatMap(r=>r.top);
+assert.equal(allPicks.filter(p=>p.fresh).length,audit.fresh);
+assert.equal(allPicks.filter(p=>p.added).length,audit.addedVideos);
+assert.equal(rows.flatMap(r=>r.links).filter(l=>l.added).length,audit.addedLinks);
+assert(dist('videos.html').includes('출처 '+audit.addedLinks+'건과 영상 '+audit.addedVideos+'편'));
+assert(dist('videos.html').includes('전체 '+audit.fresh+'편'));
 assert.equal(sources.size,audit.links);
 assert.equal(urls.size,audit.top);
 assert.deepEqual(platforms,audit.platforms);
