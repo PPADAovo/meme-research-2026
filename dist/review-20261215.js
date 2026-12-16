@@ -39,7 +39,8 @@ function expandReview(m) {
     views[k]=items.reduce((s,p)=>s+(p.views||0),0);
   }
   if (m.soundVolume) posts.YouTube = Math.max(posts.YouTube, m.soundVolume.posts);
-  for(const e of data.sources) {
+  const sources=[...data.sources,...(m.extraSources||[])];
+  for(const e of sources) {
     if(e.posts) posts[e.p]=Math.max(posts[e.p]||0,e.posts);
     if(e.views) views[e.p]=Math.max(views[e.p]||0,e.views);
   }
@@ -51,7 +52,7 @@ function expandReview(m) {
     posts:Math.max(sum(posts),group?.posts||0),
     views:Math.max(sum(views),group?.views||0),
     likes:m.postTotals.likes.sum,byPlatform:posts,viewParts:views,
-    sources:m.soundVolume ? [...data.sources,{...m.soundVolume,title:m.soundVolume.label,asOf:m.figuresDate,notes:'유튜브 음원 사용량 · 반올림 표시값'}] : data.sources,combined:group,overlap:data.overlap
+    sources:m.soundVolume ? [...sources,{...m.soundVolume,title:m.soundVolume.label,asOf:m.figuresDate,notes:'유튜브 음원 사용량 · 반올림 표시값'}] : sources,combined:group,overlap:data.overlap
   };
 }
 function reviewPanel(m) {

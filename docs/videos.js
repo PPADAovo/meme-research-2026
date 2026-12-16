@@ -25,7 +25,7 @@ const MemeVideos = (() => {
     const links = additions ? r.links.filter(l=>l.added) : r.links;
     const picks = additions ? r.top.filter(p=>fresh?p.fresh:p.added) : r.top;
     const heading = additions ? '추가 출처' : links.some(l=>/^원곡|^원본/.test(l.label)) ? '원곡·원본' : '출처·참고 자료';
-    const more = index ? '' : `<a class="mv-more" href="videos.html" ${external}>66개 밈 모아보기 ${arrow}</a>`;
+    const more = index ? '' : `<a class="mv-more" href="videos.html" ${external}>${byRank.size}개 밈 모아보기 ${arrow}</a>`;
     const rows = picks.map((p,i)=>clip(p,i,fmt));
     const expanded = index && (additions || location.hash==='#m'+r.rank);
     const rest = rows.length > 3 ? `<details class="mv-rest"${expanded?' open':''}>

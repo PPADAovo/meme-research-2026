@@ -11,7 +11,7 @@ const audit = JSON.parse(read('source/video-picks-20261216.json'));
 const rows = JSON.parse(vm.runInNewContext(dist('video-picks.js')+';JSON.stringify(VIDEO_PICKS)'));
 const sources=new Set(), urls=new Set(), ids=new Set(), topics = new Map(audit.topics.map(m=>[m.rank,m]));
 const platforms={};
-assert.equal(rows.length,66);assert.equal(topics.size,rows.length);
+assert.equal(rows.length,67);assert.equal(topics.size,rows.length);
 assert.equal(new Set(rows.map(r=>r.rank)).size,rows.length);
 for (const r of rows) {
   const original=topics.get(r.rank);
@@ -23,7 +23,7 @@ for (const r of rows) {
     sources.add(l.url);
   }
   assert.equal(r.top.length,10);
-  assert.equal(r.top.filter(p=>p.added).length,7);
+  assert.equal(r.top.filter(p=>p.added).length,r.rank===74?10:7);
   assert(r.links.some(l=>l.added) && r.top.some(p=>p.fresh));
   for(const [i,p] of r.top.entries()){
     const record=original.videos[i];

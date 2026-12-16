@@ -1,13 +1,13 @@
 {
   "date": "2026-12-16",
-  "basis": "키워드별로 기존 3편을 유지하고 7편을 추가한 뒤 공개 조회수가 높은 순으로 정렬했습니다. 링크와 제목, 태그, 음원, 게시자 등의 공개 정보를 대조했습니다. 원본·관련 출처는 별도 목록으로 관리합니다.",
-  "links": 246,
-  "top": 660,
-  "fresh": 194,
-  "addedLinks": 112,
+  "basis": "키워드별로 기존 3편을 유지하고 7편을 추가한 뒤 공개 조회수가 높은 순으로 정렬했습니다. 링크와 제목, 태그, 음원, 게시자 등의 공개 정보를 대조했습니다. 원본·관련 출처는 별도 목록으로 관리합니다. 74번은 새로 확인한 공개 게시물 중 상위 10편입니다.",
+  "links": 247,
+  "top": 670,
+  "fresh": 204,
+  "addedLinks": 113,
   "platforms": {
-    "YouTube": 564,
-    "Instagram": 29,
+    "YouTube": 573,
+    "Instagram": 30,
     "TikTok": 67
   },
   "topics": [
@@ -6996,6 +6996,112 @@
           "approx": false,
           "source": "YouTube 원문",
           "newSearch": false
+        }
+      ]
+    },
+    {
+      "rank": 74,
+      "keyword": "산타 카리나",
+      "videos": [
+        {
+          "id": "0qGNqMTzayc",
+          "url": "https://www.youtube.com/watch?v=0qGNqMTzayc",
+          "views": 12267801,
+          "approx": false,
+          "checked": "2026-12-16",
+          "originalTitle": "261128 에스파 카리나 KISS N TELL 직캠 4K60p aespa KARINA fancam 에스파 팬미팅",
+          "newSearch": true,
+          "source": "YouTube 원문"
+        },
+        {
+          "id": "DgV3RwZzhzx",
+          "url": "https://www.instagram.com/reel/DgV3RwZzhzx/",
+          "views": 3958697,
+          "approx": false,
+          "checked": "2026-12-16",
+          "originalTitle": "🎤 화제성 부담 됐나.. 하루 만에 달라진 카리나 산타 의상 🎅 에스파 카리나가 이틀 연속 산타 의상으로 무대에 올랐습니다. 첫날 산타 의상 직캠은 X 한 곳에서만 조회수 600만 회를 넘길 만큼 화제를 모았는데요. 28·29일 서울 고려대학교 화정체육관에서 열린 데뷔 6주년 팬미팅 ‘2026 aespa FAN MEETI",
+          "newSearch": true,
+          "source": "Instagram 원문"
+        },
+        {
+          "id": "NXuS53gJAzE",
+          "url": "https://www.youtube.com/shorts/NXuS53gJAzE",
+          "views": 3515480,
+          "approx": false,
+          "checked": "2026-12-16",
+          "originalTitle": "초미녀 산타 토끼 카리나",
+          "newSearch": true,
+          "source": "YouTube 원문"
+        },
+        {
+          "id": "k7QepX0xJKo",
+          "url": "https://www.youtube.com/watch?v=k7QepX0xJKo",
+          "views": 3469787,
+          "approx": false,
+          "checked": "2026-12-16",
+          "originalTitle": "의상 보완된 이틀차 초미녀산타걸 카리나",
+          "newSearch": true,
+          "source": "YouTube 원문"
+        },
+        {
+          "id": "9Fjkrg_8LUA",
+          "url": "https://www.youtube.com/watch?v=9Fjkrg_8LUA",
+          "views": 3046059,
+          "approx": false,
+          "checked": "2026-12-16",
+          "originalTitle": "-결국 하루 만에 의상 수정된 산타 카리나",
+          "newSearch": true,
+          "source": "YouTube 원문"
+        },
+        {
+          "id": "ZBBEDDG3OCg",
+          "url": "https://www.youtube.com/shorts/ZBBEDDG3OCg",
+          "views": 2764394,
+          "approx": false,
+          "checked": "2026-12-16",
+          "originalTitle": "카리나만 산타가 아니었던 에스파",
+          "newSearch": true,
+          "source": "YouTube 원문"
+        },
+        {
+          "id": "4QtxaTsK66k",
+          "url": "https://www.youtube.com/shorts/4QtxaTsK66k",
+          "views": 2680831,
+          "approx": false,
+          "checked": "2026-12-16",
+          "originalTitle": "여론 의식했냐는 카리나 산타걸",
+          "newSearch": true,
+          "source": "YouTube 원문"
+        },
+        {
+          "id": "oKr1TaenmqQ",
+          "url": "https://www.youtube.com/watch?v=oKr1TaenmqQ",
+          "views": 2581282,
+          "approx": false,
+          "checked": "2026-12-16",
+          "originalTitle": "[4K60P] 261128 에스파 -  'KISS N TELL' 카리나 직캠 | 2026 aespa FAN MEETING “MY 보고싶다 ae가”",
+          "newSearch": true,
+          "source": "YouTube 원문"
+        },
+        {
+          "id": "zZp8iMiMG-s",
+          "url": "https://www.youtube.com/shorts/zZp8iMiMG-s",
+          "views": 2499921,
+          "approx": false,
+          "checked": "2026-12-16",
+          "originalTitle": "오빠 산타 카리나 봤어?",
+          "newSearch": true,
+          "source": "YouTube 원문"
+        },
+        {
+          "id": "GcycM79uD5M",
+          "url": "https://www.youtube.com/watch?v=GcycM79uD5M",
+          "views": 2328822,
+          "approx": false,
+          "checked": "2026-12-16",
+          "originalTitle": "에스파 산타카리나 세로직캠 \"KISS N TELL\" 팬미팅 aespa KARINA FANCAM [MY 보고싶다 ae가] 261128",
+          "newSearch": true,
+          "source": "YouTube 원문"
         }
       ]
     }
