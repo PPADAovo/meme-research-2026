@@ -1,0 +1,993 @@
+{
+  "date": "2026-12-16",
+  "method": "유튜브 개별 영상 ID를 한 번씩 집계했습니다. 음원 사용량은 등록 건수와 중복 합산하지 않았습니다. 조회수와 좋아요는 등록 영상의 공개 수치만 더했습니다.",
+  "topics": {
+    "70": {
+      "name": "싸워·홍명보",
+      "registered": 41,
+      "views": 7475853,
+      "likes": 75086,
+      "videos": [
+        {
+          "id": "n9EbKdeotAI",
+          "url": "https://www.youtube.com/watch?v=n9EbKdeotAI",
+          "views": 28489,
+          "likes": 113
+        },
+        {
+          "id": "acvMmYUPjZA",
+          "url": "https://www.youtube.com/watch?v=acvMmYUPjZA",
+          "views": 327481,
+          "likes": 1701
+        },
+        {
+          "id": "6zZ_u_9Y6YY",
+          "url": "https://www.youtube.com/watch?v=6zZ_u_9Y6YY",
+          "views": 8147,
+          "likes": 47
+        },
+        {
+          "id": "ij1q8rGccTE",
+          "url": "https://www.youtube.com/watch?v=ij1q8rGccTE",
+          "views": 2984,
+          "likes": 38
+        },
+        {
+          "id": "MfhzRh94dDg",
+          "url": "https://www.youtube.com/watch?v=MfhzRh94dDg",
+          "views": 127612,
+          "likes": 1473
+        },
+        {
+          "id": "tKSOCeKDz68",
+          "url": "https://www.youtube.com/watch?v=tKSOCeKDz68",
+          "views": 1749,
+          "likes": 10
+        },
+        {
+          "id": "gMze0vA00rI",
+          "url": "https://www.youtube.com/watch?v=gMze0vA00rI",
+          "views": 1465,
+          "likes": 25
+        },
+        {
+          "id": "immNEIVlNpo",
+          "url": "https://www.youtube.com/watch?v=immNEIVlNpo",
+          "views": 1683,
+          "likes": 14
+        },
+        {
+          "id": "4OuygJfbxJ0",
+          "url": "https://www.youtube.com/watch?v=4OuygJfbxJ0",
+          "views": 265,
+          "likes": 3
+        },
+        {
+          "id": "rcmgnr59qdo",
+          "url": "https://www.youtube.com/watch?v=rcmgnr59qdo",
+          "views": 1980,
+          "likes": 11
+        },
+        {
+          "id": "dpbUC3LI284",
+          "url": "https://www.youtube.com/watch?v=dpbUC3LI284",
+          "views": 990,
+          "likes": 15
+        },
+        {
+          "id": "49-9GkHHOio",
+          "url": "https://www.youtube.com/watch?v=49-9GkHHOio",
+          "views": 363,
+          "likes": 3
+        },
+        {
+          "id": "-BL3JjR9qMc",
+          "url": "https://www.youtube.com/watch?v=-BL3JjR9qMc",
+          "views": 176437,
+          "likes": 1987
+        },
+        {
+          "id": "ZM3g39F-_2w",
+          "url": "https://www.youtube.com/watch?v=ZM3g39F-_2w",
+          "views": 1206,
+          "likes": 9
+        },
+        {
+          "id": "qavMU-Q4_vg",
+          "url": "https://www.youtube.com/watch?v=qavMU-Q4_vg",
+          "views": 18924,
+          "likes": 182
+        },
+        {
+          "id": "4p28b2OBOm8",
+          "url": "https://www.youtube.com/watch?v=4p28b2OBOm8",
+          "views": 106811,
+          "likes": 1097
+        },
+        {
+          "id": "zT7NDCYqFCM",
+          "url": "https://www.youtube.com/watch?v=zT7NDCYqFCM",
+          "views": 1027391,
+          "likes": 8331
+        },
+        {
+          "id": "kNgwnyQKb7A",
+          "url": "https://www.youtube.com/watch?v=kNgwnyQKb7A",
+          "views": 670843,
+          "likes": 8961
+        },
+        {
+          "id": "LnFXq7thWKA",
+          "url": "https://www.youtube.com/watch?v=LnFXq7thWKA",
+          "views": 3414865,
+          "likes": 33166
+        },
+        {
+          "id": "6yCN6-IVDYA",
+          "url": "https://www.youtube.com/watch?v=6yCN6-IVDYA",
+          "views": 94964,
+          "likes": 771
+        },
+        {
+          "id": "pyw0yn7isPs",
+          "url": "https://www.youtube.com/watch?v=pyw0yn7isPs",
+          "views": 79975,
+          "likes": 391
+        },
+        {
+          "id": "xY9gEcwDUeA",
+          "url": "https://www.youtube.com/watch?v=xY9gEcwDUeA",
+          "views": 32302,
+          "likes": 231
+        },
+        {
+          "id": "5zmeAfTnFpk",
+          "url": "https://www.youtube.com/watch?v=5zmeAfTnFpk",
+          "views": 99019,
+          "likes": 819
+        },
+        {
+          "id": "T91R37h9YQw",
+          "url": "https://www.youtube.com/watch?v=T91R37h9YQw",
+          "views": 193151,
+          "likes": 1153
+        },
+        {
+          "id": "MKWtdxula5w",
+          "url": "https://www.youtube.com/watch?v=MKWtdxula5w",
+          "views": 14223,
+          "likes": 72
+        },
+        {
+          "id": "s15arzpJFDU",
+          "url": "https://www.youtube.com/watch?v=s15arzpJFDU",
+          "views": 258805,
+          "likes": 2795
+        },
+        {
+          "id": "SXU9R6L2qOg",
+          "url": "https://www.youtube.com/watch?v=SXU9R6L2qOg",
+          "views": 195147,
+          "likes": 1250
+        },
+        {
+          "id": "_vfv1DvFsOY",
+          "url": "https://www.youtube.com/watch?v=_vfv1DvFsOY",
+          "views": 27269,
+          "likes": 290
+        },
+        {
+          "id": "PL7WV0XIhD0",
+          "url": "https://www.youtube.com/watch?v=PL7WV0XIhD0",
+          "views": 66735,
+          "likes": 256
+        },
+        {
+          "id": "YfiXd1ErhfE",
+          "url": "https://www.youtube.com/watch?v=YfiXd1ErhfE",
+          "views": 894,
+          "likes": 3
+        },
+        {
+          "id": "lGCQPJJzzYE",
+          "url": "https://www.youtube.com/watch?v=lGCQPJJzzYE",
+          "views": 19865,
+          "likes": 295
+        },
+        {
+          "id": "ahJxPRN4QR8",
+          "url": "https://www.youtube.com/watch?v=ahJxPRN4QR8",
+          "views": 2653,
+          "likes": 25
+        },
+        {
+          "id": "TQ03y7ZnFXQ",
+          "url": "https://www.youtube.com/watch?v=TQ03y7ZnFXQ",
+          "views": 39565,
+          "likes": 6395
+        },
+        {
+          "id": "3UyTgBceqq4",
+          "url": "https://www.youtube.com/watch?v=3UyTgBceqq4",
+          "views": 28291,
+          "likes": 266
+        },
+        {
+          "id": "APb-E5uTff4",
+          "url": "https://www.youtube.com/watch?v=APb-E5uTff4",
+          "views": 4196,
+          "likes": 33
+        },
+        {
+          "id": "Gv3On9LlEpQ",
+          "url": "https://www.youtube.com/watch?v=Gv3On9LlEpQ",
+          "views": 21340,
+          "likes": 143
+        },
+        {
+          "id": "MYNQFoTD3nY",
+          "url": "https://www.youtube.com/watch?v=MYNQFoTD3nY",
+          "views": 29887,
+          "likes": 235
+        },
+        {
+          "id": "WFm_eb2x_94",
+          "url": "https://www.youtube.com/watch?v=WFm_eb2x_94",
+          "views": 7477,
+          "likes": 31
+        },
+        {
+          "id": "J2TKfEHR5_c",
+          "url": "https://www.youtube.com/watch?v=J2TKfEHR5_c",
+          "views": 31304,
+          "likes": 185
+        },
+        {
+          "id": "TOSp0xtdvWA",
+          "url": "https://www.youtube.com/watch?v=TOSp0xtdvWA",
+          "views": 302861,
+          "likes": 2203
+        },
+        {
+          "id": "zZWWMkETHCE",
+          "url": "https://www.youtube.com/watch?v=zZWWMkETHCE",
+          "views": 6245,
+          "likes": 58
+        }
+      ],
+      "posts": 41,
+      "scope": "등록된 유튜브 영상만 집계",
+      "evidence": {
+        "url": "https://www.youtube.com/hashtag/홍명보싸워",
+        "label": "#홍명보싸워",
+        "raw": "동영상 및 채널 100개 미만",
+        "note": "홍명보 감독의 발언을 다룬 등록 영상만 셌습니다. 일반적인 ‘싸워’ 태그는 제외했습니다."
+      }
+    },
+    "71": {
+      "name": "라라라삐삐삐",
+      "registered": 33,
+      "views": 3599602,
+      "likes": 76321,
+      "videos": [
+        {
+          "id": "LHGSUt0SB10",
+          "url": "https://www.youtube.com/watch?v=LHGSUt0SB10",
+          "views": 771179,
+          "likes": 13348
+        },
+        {
+          "id": "7ZDpfpWxPjE",
+          "url": "https://www.youtube.com/watch?v=7ZDpfpWxPjE",
+          "views": 560443,
+          "likes": 9754
+        },
+        {
+          "id": "UZiHJcF_wgE",
+          "url": "https://www.youtube.com/watch?v=UZiHJcF_wgE",
+          "views": 19120,
+          "likes": 499
+        },
+        {
+          "id": "PZ2oYPkocvI",
+          "url": "https://www.youtube.com/watch?v=PZ2oYPkocvI",
+          "views": 121339,
+          "likes": 1691
+        },
+        {
+          "id": "dDugT6_-28E",
+          "url": "https://www.youtube.com/watch?v=dDugT6_-28E",
+          "views": 233272,
+          "likes": 3246
+        },
+        {
+          "id": "0ynKKIAgno8",
+          "url": "https://www.youtube.com/watch?v=0ynKKIAgno8",
+          "views": 87903,
+          "likes": 1678
+        },
+        {
+          "id": "qny1u-n8PKA",
+          "url": "https://www.youtube.com/watch?v=qny1u-n8PKA",
+          "views": 6333,
+          "likes": 177
+        },
+        {
+          "id": "mNq5IR0Ffl4",
+          "url": "https://www.youtube.com/watch?v=mNq5IR0Ffl4",
+          "views": 201191,
+          "likes": 4379
+        },
+        {
+          "id": "BXU3HfYvY8o",
+          "url": "https://www.youtube.com/watch?v=BXU3HfYvY8o",
+          "views": 196112,
+          "likes": 8825
+        },
+        {
+          "id": "oGt1T0qhoKw",
+          "url": "https://www.youtube.com/watch?v=oGt1T0qhoKw",
+          "views": 2141,
+          "likes": 54
+        },
+        {
+          "id": "N7Jf2nEOeIs",
+          "url": "https://www.youtube.com/watch?v=N7Jf2nEOeIs",
+          "views": 1695,
+          "likes": 14
+        },
+        {
+          "id": "LtFt8qqNUhA",
+          "url": "https://www.youtube.com/watch?v=LtFt8qqNUhA",
+          "views": 1385,
+          "likes": 26
+        },
+        {
+          "id": "e_OfrUBwRs0",
+          "url": "https://www.youtube.com/watch?v=e_OfrUBwRs0",
+          "views": 1860,
+          "likes": 31
+        },
+        {
+          "id": "sPJH3d-B6zs",
+          "url": "https://www.youtube.com/watch?v=sPJH3d-B6zs",
+          "views": 4722,
+          "likes": 43
+        },
+        {
+          "id": "_opmb_vuoGU",
+          "url": "https://www.youtube.com/watch?v=_opmb_vuoGU",
+          "views": 1133,
+          "likes": 19
+        },
+        {
+          "id": "UKRnfZ0xfTg",
+          "url": "https://www.youtube.com/watch?v=UKRnfZ0xfTg",
+          "views": 58238,
+          "likes": 886
+        },
+        {
+          "id": "OgAmfNP8k9M",
+          "url": "https://www.youtube.com/watch?v=OgAmfNP8k9M",
+          "views": 86,
+          "likes": 4
+        },
+        {
+          "id": "F1jFsI9DYf0",
+          "url": "https://www.youtube.com/watch?v=F1jFsI9DYf0",
+          "views": 3489,
+          "likes": 68
+        },
+        {
+          "id": "O3ZD5az8CNE",
+          "url": "https://www.youtube.com/watch?v=O3ZD5az8CNE",
+          "views": 3488,
+          "likes": 25
+        },
+        {
+          "id": "ZgBWBX5fw-U",
+          "url": "https://www.youtube.com/watch?v=ZgBWBX5fw-U",
+          "views": 2576,
+          "likes": 57
+        },
+        {
+          "id": "VOvQpHgCGgY",
+          "url": "https://www.youtube.com/watch?v=VOvQpHgCGgY",
+          "views": 10421,
+          "likes": 208
+        },
+        {
+          "id": "UJsMSQ3XQvI",
+          "url": "https://www.youtube.com/watch?v=UJsMSQ3XQvI",
+          "views": 3687,
+          "likes": 91
+        },
+        {
+          "id": "QPxwH9T4HRs",
+          "url": "https://www.youtube.com/watch?v=QPxwH9T4HRs",
+          "views": 814,
+          "likes": 17
+        },
+        {
+          "id": "LRLUsMMaunA",
+          "url": "https://www.youtube.com/watch?v=LRLUsMMaunA",
+          "views": 2885,
+          "likes": 84
+        },
+        {
+          "id": "BHAlKy4WkJQ",
+          "url": "https://www.youtube.com/watch?v=BHAlKy4WkJQ",
+          "views": 693,
+          "likes": 10
+        },
+        {
+          "id": "O_tWg-56evA",
+          "url": "https://www.youtube.com/watch?v=O_tWg-56evA",
+          "views": 510078,
+          "likes": 12856
+        },
+        {
+          "id": "Jcod6dNzRpk",
+          "url": "https://www.youtube.com/watch?v=Jcod6dNzRpk",
+          "views": 22354,
+          "likes": 621
+        },
+        {
+          "id": "O1b22HBtNYE",
+          "url": "https://www.youtube.com/watch?v=O1b22HBtNYE",
+          "views": 16131,
+          "likes": 376
+        },
+        {
+          "id": "LrlhecdwpjY",
+          "url": "https://www.youtube.com/watch?v=LrlhecdwpjY",
+          "views": 643,
+          "likes": 10
+        },
+        {
+          "id": "0ERZc53tzbI",
+          "url": "https://www.youtube.com/watch?v=0ERZc53tzbI",
+          "views": 10866,
+          "likes": 269
+        },
+        {
+          "id": "OevPCK4vfLo",
+          "url": "https://www.youtube.com/watch?v=OevPCK4vfLo",
+          "views": 316815,
+          "likes": 7550
+        },
+        {
+          "id": "ll9KIxC2ejs",
+          "url": "https://www.youtube.com/watch?v=ll9KIxC2ejs",
+          "views": 339716,
+          "likes": 7878
+        },
+        {
+          "id": "5bR-eCVo3_8",
+          "url": "https://www.youtube.com/watch?v=5bR-eCVo3_8",
+          "views": 86794,
+          "likes": 1527
+        }
+      ],
+      "posts": 2100,
+      "scope": "단일 음원 사용 쇼츠 · 약 2,100개",
+      "evidence": {
+        "url": "https://www.youtube.com/source/sDpV93_BQWU/shorts?hl=en",
+        "label": "又三郎 (阿卡贝拉版)",
+        "raw": "2.1K Shorts",
+        "approximate": true
+      }
+    },
+    "72": {
+      "name": "모던워페어4·박현준",
+      "registered": 38,
+      "views": 11018383,
+      "likes": 152222,
+      "videos": [
+        {
+          "id": "_G00uSW9WZA",
+          "url": "https://www.youtube.com/watch?v=_G00uSW9WZA",
+          "views": 432622,
+          "likes": 12665
+        },
+        {
+          "id": "r5buk_4GUWA",
+          "url": "https://www.youtube.com/watch?v=r5buk_4GUWA",
+          "views": 1598271,
+          "likes": 15550
+        },
+        {
+          "id": "IcioOChIdyU",
+          "url": "https://www.youtube.com/watch?v=IcioOChIdyU",
+          "views": 361476,
+          "likes": 6540
+        },
+        {
+          "id": "iRAIUI4rJT0",
+          "url": "https://www.youtube.com/watch?v=iRAIUI4rJT0",
+          "views": 495690,
+          "likes": 5104
+        },
+        {
+          "id": "bjVS4PMFC3E",
+          "url": "https://www.youtube.com/watch?v=bjVS4PMFC3E",
+          "views": 260473,
+          "likes": 1232
+        },
+        {
+          "id": "XO-0xVqkqyQ",
+          "url": "https://www.youtube.com/watch?v=XO-0xVqkqyQ",
+          "views": 138726,
+          "likes": 568
+        },
+        {
+          "id": "ejomTZXwE4Q",
+          "url": "https://www.youtube.com/watch?v=ejomTZXwE4Q",
+          "views": 1339,
+          "likes": 32
+        },
+        {
+          "id": "P5KBUKBdGoU",
+          "url": "https://www.youtube.com/watch?v=P5KBUKBdGoU",
+          "views": 170376,
+          "likes": 975
+        },
+        {
+          "id": "AylF8AMYVjo",
+          "url": "https://www.youtube.com/watch?v=AylF8AMYVjo",
+          "views": 56301,
+          "likes": 259
+        },
+        {
+          "id": "UvMasnLvQIw",
+          "url": "https://www.youtube.com/watch?v=UvMasnLvQIw",
+          "views": 15491,
+          "likes": 58
+        },
+        {
+          "id": "3O-JFIaYTyM",
+          "url": "https://www.youtube.com/watch?v=3O-JFIaYTyM",
+          "views": 532,
+          "likes": 4
+        },
+        {
+          "id": "euvNNW0z7eE",
+          "url": "https://www.youtube.com/watch?v=euvNNW0z7eE",
+          "views": 305,
+          "likes": 3
+        },
+        {
+          "id": "LEhVXswfn_0",
+          "url": "https://www.youtube.com/watch?v=LEhVXswfn_0",
+          "views": 107692,
+          "likes": 539
+        },
+        {
+          "id": "r7SOi1niXvo",
+          "url": "https://www.youtube.com/watch?v=r7SOi1niXvo",
+          "views": 17158,
+          "likes": 302
+        },
+        {
+          "id": "PntzeDpld1c",
+          "url": "https://www.youtube.com/watch?v=PntzeDpld1c",
+          "views": 17249,
+          "likes": 148
+        },
+        {
+          "id": "HO0pWeSIHz0",
+          "url": "https://www.youtube.com/watch?v=HO0pWeSIHz0",
+          "views": 2058893,
+          "likes": 31715
+        },
+        {
+          "id": "b_Dj79ZzCio",
+          "url": "https://www.youtube.com/watch?v=b_Dj79ZzCio",
+          "views": 93229,
+          "likes": 706
+        },
+        {
+          "id": "K1E3jTo-ZlU",
+          "url": "https://www.youtube.com/watch?v=K1E3jTo-ZlU",
+          "views": 3505301,
+          "likes": 44034
+        },
+        {
+          "id": "1hfg5voEha4",
+          "url": "https://www.youtube.com/watch?v=1hfg5voEha4",
+          "views": 976,
+          "likes": 8
+        },
+        {
+          "id": "KMwKOIHXL5o",
+          "url": "https://www.youtube.com/watch?v=KMwKOIHXL5o",
+          "views": 735,
+          "likes": 1
+        },
+        {
+          "id": "kdbVWZ5Rk9M",
+          "url": "https://www.youtube.com/watch?v=kdbVWZ5Rk9M",
+          "views": 19077,
+          "likes": 133
+        },
+        {
+          "id": "X8pVFcW1kmg",
+          "url": "https://www.youtube.com/watch?v=X8pVFcW1kmg",
+          "views": 423578,
+          "likes": 2271
+        },
+        {
+          "id": "koNqM8yq8b0",
+          "url": "https://www.youtube.com/watch?v=koNqM8yq8b0",
+          "views": 35,
+          "likes": 0
+        },
+        {
+          "id": "uYSPJfd7Ah0",
+          "url": "https://www.youtube.com/watch?v=uYSPJfd7Ah0",
+          "views": 242528,
+          "likes": 5445
+        },
+        {
+          "id": "DP058WucRgY",
+          "url": "https://www.youtube.com/watch?v=DP058WucRgY",
+          "views": 71199,
+          "likes": 1682
+        },
+        {
+          "id": "DsorcP_mSKM",
+          "url": "https://www.youtube.com/watch?v=DsorcP_mSKM",
+          "views": 25008,
+          "likes": 468
+        },
+        {
+          "id": "Ol32rBeYX5o",
+          "url": "https://www.youtube.com/watch?v=Ol32rBeYX5o",
+          "views": 86976,
+          "likes": 970
+        },
+        {
+          "id": "sGbGL-4vy-c",
+          "url": "https://www.youtube.com/watch?v=sGbGL-4vy-c",
+          "views": 58899,
+          "likes": 1222
+        },
+        {
+          "id": "skiJe5TB468",
+          "url": "https://www.youtube.com/watch?v=skiJe5TB468",
+          "views": 6049,
+          "likes": 37
+        },
+        {
+          "id": "AySTmrcCiUU",
+          "url": "https://www.youtube.com/watch?v=AySTmrcCiUU",
+          "views": 2230,
+          "likes": 15
+        },
+        {
+          "id": "iUDhNuASFFA",
+          "url": "https://www.youtube.com/watch?v=iUDhNuASFFA",
+          "views": 625117,
+          "likes": 18148
+        },
+        {
+          "id": "adHaQCd7MnM",
+          "url": "https://www.youtube.com/watch?v=adHaQCd7MnM",
+          "views": 9551,
+          "likes": 54
+        },
+        {
+          "id": "aWxxRjarabg",
+          "url": "https://www.youtube.com/watch?v=aWxxRjarabg",
+          "views": 28457,
+          "likes": 147
+        },
+        {
+          "id": "j2mx7SkPbu8",
+          "url": "https://www.youtube.com/watch?v=j2mx7SkPbu8",
+          "views": 67086,
+          "likes": 926
+        },
+        {
+          "id": "jPxHYscETVo",
+          "url": "https://www.youtube.com/watch?v=jPxHYscETVo",
+          "views": 13123,
+          "likes": 153
+        },
+        {
+          "id": "SWuPNcYyy08",
+          "url": "https://www.youtube.com/watch?v=SWuPNcYyy08",
+          "views": 2555,
+          "likes": 47
+        },
+        {
+          "id": "TL2toatCzPg",
+          "url": "https://www.youtube.com/watch?v=TL2toatCzPg",
+          "views": 1340,
+          "likes": 27
+        },
+        {
+          "id": "bNhcfpJXg5c",
+          "url": "https://www.youtube.com/watch?v=bNhcfpJXg5c",
+          "views": 2740,
+          "likes": 34
+        }
+      ],
+      "posts": 38,
+      "scope": "등록된 유튜브 영상만 집계",
+      "evidence": {
+        "url": "https://www.youtube.com/hashtag/박현준이병",
+        "label": "#박현준이병",
+        "raw": "동영상 및 채널 100개 미만",
+        "note": "게임 속 박현준 캐릭터가 주제인 등록 영상만 셌습니다. 게임 전체와 동명이인 게시물은 제외했습니다."
+      }
+    },
+    "73": {
+      "name": "Montagem Miau",
+      "registered": 38,
+      "views": 289509206,
+      "likes": 2188649,
+      "videos": [
+        {
+          "id": "4SHgbM4LY48",
+          "url": "https://www.youtube.com/watch?v=4SHgbM4LY48",
+          "views": 33669820,
+          "likes": 250437
+        },
+        {
+          "id": "DoM3DiFnXxM",
+          "url": "https://www.youtube.com/watch?v=DoM3DiFnXxM",
+          "views": 14609678,
+          "likes": 145682
+        },
+        {
+          "id": "4PSNNk0C5JY",
+          "url": "https://www.youtube.com/watch?v=4PSNNk0C5JY",
+          "views": 56902454,
+          "likes": 499301
+        },
+        {
+          "id": "75F1CUURuFU",
+          "url": "https://www.youtube.com/watch?v=75F1CUURuFU",
+          "views": 1646236,
+          "likes": 9089
+        },
+        {
+          "id": "aiTDO50CsZA",
+          "url": "https://www.youtube.com/watch?v=aiTDO50CsZA",
+          "views": 6427077,
+          "likes": 31412
+        },
+        {
+          "id": "9OL9LX0pr0o",
+          "url": "https://www.youtube.com/watch?v=9OL9LX0pr0o",
+          "views": 14805568,
+          "likes": 202267
+        },
+        {
+          "id": "yrrtKIS5MaM",
+          "url": "https://www.youtube.com/watch?v=yrrtKIS5MaM",
+          "views": 2016213,
+          "likes": 21062
+        },
+        {
+          "id": "DA1UZITZ6yA",
+          "url": "https://www.youtube.com/watch?v=DA1UZITZ6yA",
+          "views": 7186217,
+          "likes": 32235
+        },
+        {
+          "id": "nVngTV4xLu4",
+          "url": "https://www.youtube.com/watch?v=nVngTV4xLu4",
+          "views": 298746,
+          "likes": 1072
+        },
+        {
+          "id": "IIO8ACuy6ZE",
+          "url": "https://www.youtube.com/watch?v=IIO8ACuy6ZE",
+          "views": 673564,
+          "likes": 5807
+        },
+        {
+          "id": "rS0ITnyj17s",
+          "url": "https://www.youtube.com/watch?v=rS0ITnyj17s",
+          "views": 60908,
+          "likes": 1108
+        },
+        {
+          "id": "mMJLREUNUeY",
+          "url": "https://www.youtube.com/watch?v=mMJLREUNUeY",
+          "views": 26320,
+          "likes": 236
+        },
+        {
+          "id": "QadRavYOSKs",
+          "url": "https://www.youtube.com/watch?v=QadRavYOSKs",
+          "views": 591041,
+          "likes": 7939
+        },
+        {
+          "id": "pnG2CzlaBlw",
+          "url": "https://www.youtube.com/watch?v=pnG2CzlaBlw",
+          "views": 9214,
+          "likes": 105
+        },
+        {
+          "id": "3L0N6AT00pk",
+          "url": "https://www.youtube.com/watch?v=3L0N6AT00pk",
+          "views": 154706,
+          "likes": 2261
+        },
+        {
+          "id": "0q2CKEATJAI",
+          "url": "https://www.youtube.com/watch?v=0q2CKEATJAI",
+          "views": 2551,
+          "likes": 14
+        },
+        {
+          "id": "mJenjnPH3gM",
+          "url": "https://www.youtube.com/watch?v=mJenjnPH3gM",
+          "views": 4839,
+          "likes": 21
+        },
+        {
+          "id": "-p7aWaKS_k0",
+          "url": "https://www.youtube.com/watch?v=-p7aWaKS_k0",
+          "views": 25190,
+          "likes": 620
+        },
+        {
+          "id": "E7G9TtjmVrg",
+          "url": "https://www.youtube.com/watch?v=E7G9TtjmVrg",
+          "views": 9300917,
+          "likes": 67231
+        },
+        {
+          "id": "bGumwuH9_Xc",
+          "url": "https://www.youtube.com/watch?v=bGumwuH9_Xc",
+          "views": 3196,
+          "likes": 34
+        },
+        {
+          "id": "fA1atMJfhPg",
+          "url": "https://www.youtube.com/watch?v=fA1atMJfhPg",
+          "views": 1566,
+          "likes": 15
+        },
+        {
+          "id": "k-9n9WlvdyE",
+          "url": "https://www.youtube.com/watch?v=k-9n9WlvdyE",
+          "views": 23441100,
+          "likes": 278201
+        },
+        {
+          "id": "5rpBU5HDIOc",
+          "url": "https://www.youtube.com/watch?v=5rpBU5HDIOc",
+          "views": 318471,
+          "likes": 2148
+        },
+        {
+          "id": "AKyfFiyi3cs",
+          "url": "https://www.youtube.com/watch?v=AKyfFiyi3cs",
+          "views": 1641380,
+          "likes": 12778
+        },
+        {
+          "id": "RFajHbi9f3E",
+          "url": "https://www.youtube.com/watch?v=RFajHbi9f3E",
+          "views": 1931,
+          "likes": 42
+        },
+        {
+          "id": "zIuG3S5b2BI",
+          "url": "https://www.youtube.com/watch?v=zIuG3S5b2BI",
+          "views": 7774,
+          "likes": 81
+        },
+        {
+          "id": "K986jWARTsI",
+          "url": "https://www.youtube.com/watch?v=K986jWARTsI",
+          "views": 109036,
+          "likes": 770
+        },
+        {
+          "id": "mIYg0I0ZzSQ",
+          "url": "https://www.youtube.com/watch?v=mIYg0I0ZzSQ",
+          "views": 1064,
+          "likes": 9
+        },
+        {
+          "id": "12WqlAch_Uo",
+          "url": "https://www.youtube.com/watch?v=12WqlAch_Uo",
+          "views": 91326194,
+          "likes": 363072
+        },
+        {
+          "id": "CLkuJTIYBwk",
+          "url": "https://www.youtube.com/watch?v=CLkuJTIYBwk",
+          "views": 1682,
+          "likes": 13
+        },
+        {
+          "id": "La2QwYtefSo",
+          "url": "https://www.youtube.com/watch?v=La2QwYtefSo",
+          "views": 4743,
+          "likes": 132
+        },
+        {
+          "id": "IzTFJg58SIQ",
+          "url": "https://www.youtube.com/watch?v=IzTFJg58SIQ",
+          "views": 967,
+          "likes": 16
+        },
+        {
+          "id": "GxGRIbZzoYE",
+          "url": "https://www.youtube.com/watch?v=GxGRIbZzoYE",
+          "views": 1098184,
+          "likes": 7207
+        },
+        {
+          "id": "74dNwejFE3c",
+          "url": "https://www.youtube.com/watch?v=74dNwejFE3c",
+          "views": 17384809,
+          "likes": 181419
+        },
+        {
+          "id": "THUhSxioGn4",
+          "url": "https://www.youtube.com/watch?v=THUhSxioGn4",
+          "views": 17686,
+          "likes": 88
+        },
+        {
+          "id": "L9I5TZZd5tU",
+          "url": "https://www.youtube.com/watch?v=L9I5TZZd5tU",
+          "views": 2628481,
+          "likes": 27952
+        },
+        {
+          "id": "dXhld6-wtBo",
+          "url": "https://www.youtube.com/watch?v=dXhld6-wtBo",
+          "views": 3082042,
+          "likes": 36627
+        },
+        {
+          "id": "45cxET54Rto",
+          "url": "https://www.youtube.com/watch?v=45cxET54Rto",
+          "views": 27641,
+          "likes": 146
+        }
+      ],
+      "posts": 609000,
+      "scope": "단일 음원 사용 쇼츠 · 약 609,000개",
+      "evidence": {
+        "url": "https://www.youtube.com/source/9OL9LX0pr0o/shorts?hl=en",
+        "label": "Montagem Miau",
+        "raw": "609K Shorts",
+        "approximate": true
+      }
+    }
+  },
+  "previousPicks": [
+    {
+      "id": "TgdfVXU_xSE",
+      "url": "https://www.youtube.com/watch?v=TgdfVXU_xSE",
+      "originalTitle": "수능 AI 안경을 막는 가장 현실적인 방법",
+      "views": 3424295,
+      "checked": "2026-12-16",
+      "approx": false,
+      "source": "YouTube 공개 원문",
+      "newSearch": true,
+      "query": "AI 안경 챌린지 안경 수학"
+    },
+    {
+      "id": "d0_6w9LLFBw",
+      "url": "https://www.youtube.com/watch?v=d0_6w9LLFBw",
+      "originalTitle": "[어바웃 뉴욕] 삼성·구글이 젠틀몬스터와 만든 AI 안경…뉴욕에서 써봤습니다 | 이나연 특파원",
+      "views": 3290439,
+      "checked": "2026-12-16",
+      "approx": false,
+      "source": "YouTube 원문",
+      "newSearch": false
+    }
+  ]
+}

@@ -14,11 +14,15 @@
 - source/: 조사 근거
 - docs/: GitHub Pages 배포 파일
 
+### 2026-12-16 네 주제의 수치 재확인
+
+70~73번 유튜브 영상 150편의 공개 조회수와 좋아요를 재조회했습니다. 70·72번은 등록 편수, 71·73번은 연결된 음원의 쇼츠 사용량을 게시물 수로 표기합니다. 조회수와 좋아요는 등록 영상만 합산합니다. 관측값과 근거는 `source/metrics-20261216.json`에 있습니다. AI 안경은 검토한 공개 영상을 조회수순으로 갱신했고 수능 실험 영상의 출처 구분을 수정했습니다.
+
 ### 2026-12-16 원곡과 인기 영상
 
 - [66개 주제의 출처와 인기 영상](https://ppadaovo.github.io/meme-research-2026/videos.html), [이번 추가](https://ppadaovo.github.io/meme-research-2026/videos.html#new), [새로 찾은 영상](https://ppadaovo.github.io/meme-research-2026/videos.html#fresh), [전체 조회수순](https://ppadaovo.github.io/meme-research-2026/videos.html#all)을 제공합니다.
 - 66개 주제마다 원곡·공식 영상·유래 등 출처를 1건 이상, 관련 영상을 7편씩 추가했습니다. 출처는 134개에서 246개, 영상은 198편에서 660편으로 늘었습니다.
-- 추가한 영상 중 193편은 공개 검색으로 새로 찾았고 269편은 기존 게시물에서 선별했습니다. 조회수는 수집 시점의 표시값이며 근삿값에는 ‘약’을 표시합니다. 주파수 관련곡은 제목에 구분했습니다.
+- 추가한 영상 중 194편은 공개 검색으로 새로 찾았고 268편은 기존 게시물에서 선별했습니다. 조회수는 수집 시점의 표시값이며 근삿값에는 ‘약’을 표시합니다. 주파수 관련곡은 제목에 구분했습니다.
 - 개별 주제와 모아보기는 dist/video-picks.js, dist/videos.js, dist/videos.css를 함께 사용합니다. 기존 게시물 집계와 독립된 목록입니다. 이번에 추가한 링크는 added로, 기존 게시물에 없던 새 영상은 fresh로 구분합니다.
 - 영상 ID, 원제와 조회수 근거는 source/video-picks-20261216.json에 있습니다. 파일 버전을 index.html과 videos.html에서 함께 바꾸고 node sync-pages.cjs와 node video-checks.cjs를 실행합니다.
 

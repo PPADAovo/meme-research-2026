@@ -413,3 +413,37 @@ for (const keyword of KEYWORDS_20261215) {
       (keyword.rank === 69 ? ' 2024년에 올라온 영상 3건은 관련 댓글을 확인해 포함했습니다. ‘주파수좌 패러디’는 문답 형식을 뜻합니다. 댓글 작성일은 미확인입니다.' : '')
   });
 }
+
+// 2026-12-16 public YouTube observations. For evidence see source/metrics-20261216.json.
+const KEYWORD_REFRESH = {"70":{"posts":41,"scope":"등록된 유튜브 영상만 집계","evidence":{"url":"https://www.youtube.com/hashtag/홍명보싸워","label":"#홍명보싸워","raw":"동영상 및 채널 100개 미만","note":"홍명보 감독의 발언을 다룬 등록 영상만 셌습니다. 일반적인 ‘싸워’ 태그는 제외했습니다."},"counts":{"n9EbKdeotAI":[28489,113],"acvMmYUPjZA":[327481,1701],"6zZ_u_9Y6YY":[8147,47],"ij1q8rGccTE":[2984,38],"MfhzRh94dDg":[127612,1473],"tKSOCeKDz68":[1749,10],"gMze0vA00rI":[1465,25],"immNEIVlNpo":[1683,14],"4OuygJfbxJ0":[265,3],"rcmgnr59qdo":[1980,11],"dpbUC3LI284":[990,15],"49-9GkHHOio":[363,3],"-BL3JjR9qMc":[176437,1987],"ZM3g39F-_2w":[1206,9],"qavMU-Q4_vg":[18924,182],"4p28b2OBOm8":[106811,1097],"zT7NDCYqFCM":[1027391,8331],"kNgwnyQKb7A":[670843,8961],"LnFXq7thWKA":[3414865,33166],"6yCN6-IVDYA":[94964,771],"pyw0yn7isPs":[79975,391],"xY9gEcwDUeA":[32302,231],"5zmeAfTnFpk":[99019,819],"T91R37h9YQw":[193151,1153],"MKWtdxula5w":[14223,72],"s15arzpJFDU":[258805,2795],"SXU9R6L2qOg":[195147,1250],"_vfv1DvFsOY":[27269,290],"PL7WV0XIhD0":[66735,256],"YfiXd1ErhfE":[894,3],"lGCQPJJzzYE":[19865,295],"ahJxPRN4QR8":[2653,25],"TQ03y7ZnFXQ":[39565,6395],"3UyTgBceqq4":[28291,266],"APb-E5uTff4":[4196,33],"Gv3On9LlEpQ":[21340,143],"MYNQFoTD3nY":[29887,235],"WFm_eb2x_94":[7477,31],"J2TKfEHR5_c":[31304,185],"TOSp0xtdvWA":[302861,2203],"zZWWMkETHCE":[6245,58]}},"71":{"posts":2100,"scope":"단일 음원 사용 쇼츠 · 약 2,100개","evidence":{"url":"https://www.youtube.com/source/sDpV93_BQWU/shorts?hl=en","label":"又三郎 (阿卡贝拉版)","raw":"2.1K Shorts","approximate":true},"counts":{"LHGSUt0SB10":[771179,13348],"7ZDpfpWxPjE":[560443,9754],"UZiHJcF_wgE":[19120,499],"PZ2oYPkocvI":[121339,1691],"dDugT6_-28E":[233272,3246],"0ynKKIAgno8":[87903,1678],"qny1u-n8PKA":[6333,177],"mNq5IR0Ffl4":[201191,4379],"BXU3HfYvY8o":[196112,8825],"oGt1T0qhoKw":[2141,54],"N7Jf2nEOeIs":[1695,14],"LtFt8qqNUhA":[1385,26],"e_OfrUBwRs0":[1860,31],"sPJH3d-B6zs":[4722,43],"_opmb_vuoGU":[1133,19],"UKRnfZ0xfTg":[58238,886],"OgAmfNP8k9M":[86,4],"F1jFsI9DYf0":[3489,68],"O3ZD5az8CNE":[3488,25],"ZgBWBX5fw-U":[2576,57],"VOvQpHgCGgY":[10421,208],"UJsMSQ3XQvI":[3687,91],"QPxwH9T4HRs":[814,17],"LRLUsMMaunA":[2885,84],"BHAlKy4WkJQ":[693,10],"O_tWg-56evA":[510078,12856],"Jcod6dNzRpk":[22354,621],"O1b22HBtNYE":[16131,376],"LrlhecdwpjY":[643,10],"0ERZc53tzbI":[10866,269],"OevPCK4vfLo":[316815,7550],"ll9KIxC2ejs":[339716,7878],"5bR-eCVo3_8":[86794,1527]}},"72":{"posts":38,"scope":"등록된 유튜브 영상만 집계","evidence":{"url":"https://www.youtube.com/hashtag/박현준이병","label":"#박현준이병","raw":"동영상 및 채널 100개 미만","note":"게임 속 박현준 캐릭터가 주제인 등록 영상만 셌습니다. 게임 전체와 동명이인 게시물은 제외했습니다."},"counts":{"_G00uSW9WZA":[432622,12665],"r5buk_4GUWA":[1598271,15550],"IcioOChIdyU":[361476,6540],"iRAIUI4rJT0":[495690,5104],"bjVS4PMFC3E":[260473,1232],"XO-0xVqkqyQ":[138726,568],"ejomTZXwE4Q":[1339,32],"P5KBUKBdGoU":[170376,975],"AylF8AMYVjo":[56301,259],"UvMasnLvQIw":[15491,58],"3O-JFIaYTyM":[532,4],"euvNNW0z7eE":[305,3],"LEhVXswfn_0":[107692,539],"r7SOi1niXvo":[17158,302],"PntzeDpld1c":[17249,148],"HO0pWeSIHz0":[2058893,31715],"b_Dj79ZzCio":[93229,706],"K1E3jTo-ZlU":[3505301,44034],"1hfg5voEha4":[976,8],"KMwKOIHXL5o":[735,1],"kdbVWZ5Rk9M":[19077,133],"X8pVFcW1kmg":[423578,2271],"koNqM8yq8b0":[35,0],"uYSPJfd7Ah0":[242528,5445],"DP058WucRgY":[71199,1682],"DsorcP_mSKM":[25008,468],"Ol32rBeYX5o":[86976,970],"sGbGL-4vy-c":[58899,1222],"skiJe5TB468":[6049,37],"AySTmrcCiUU":[2230,15],"iUDhNuASFFA":[625117,18148],"adHaQCd7MnM":[9551,54],"aWxxRjarabg":[28457,147],"j2mx7SkPbu8":[67086,926],"jPxHYscETVo":[13123,153],"SWuPNcYyy08":[2555,47],"TL2toatCzPg":[1340,27],"bNhcfpJXg5c":[2740,34]}},"73":{"posts":609000,"scope":"단일 음원 사용 쇼츠 · 약 609,000개","evidence":{"url":"https://www.youtube.com/source/9OL9LX0pr0o/shorts?hl=en","label":"Montagem Miau","raw":"609K Shorts","approximate":true},"counts":{"4SHgbM4LY48":[33669820,250437],"DoM3DiFnXxM":[14609678,145682],"4PSNNk0C5JY":[56902454,499301],"75F1CUURuFU":[1646236,9089],"aiTDO50CsZA":[6427077,31412],"9OL9LX0pr0o":[14805568,202267],"yrrtKIS5MaM":[2016213,21062],"DA1UZITZ6yA":[7186217,32235],"nVngTV4xLu4":[298746,1072],"IIO8ACuy6ZE":[673564,5807],"rS0ITnyj17s":[60908,1108],"mMJLREUNUeY":[26320,236],"QadRavYOSKs":[591041,7939],"pnG2CzlaBlw":[9214,105],"3L0N6AT00pk":[154706,2261],"0q2CKEATJAI":[2551,14],"mJenjnPH3gM":[4839,21],"-p7aWaKS_k0":[25190,620],"E7G9TtjmVrg":[9300917,67231],"bGumwuH9_Xc":[3196,34],"fA1atMJfhPg":[1566,15],"k-9n9WlvdyE":[23441100,278201],"5rpBU5HDIOc":[318471,2148],"AKyfFiyi3cs":[1641380,12778],"RFajHbi9f3E":[1931,42],"zIuG3S5b2BI":[7774,81],"K986jWARTsI":[109036,770],"mIYg0I0ZzSQ":[1064,9],"12WqlAch_Uo":[91326194,363072],"CLkuJTIYBwk":[1682,13],"La2QwYtefSo":[4743,132],"IzTFJg58SIQ":[967,16],"GxGRIbZzoYE":[1098184,7207],"74dNwejFE3c":[17384809,181419],"THUhSxioGn4":[17686,88],"L9I5TZZd5tU":[2628481,27952],"dXhld6-wtBo":[3082042,36627],"45cxET54Rto":[27641,146]}}};
+function updateKeywordFigures(memes) {
+  for (const m of memes) {
+    const update = KEYWORD_REFRESH[m.rank];
+    if (!update) continue;
+    const date = '2026-12-16';
+    for (const p of m.posts) {
+      const figures = update.counts[p.id];
+      if (p.platform !== 'YouTube' || !figures) continue;
+      for (const [index, field] of ['views', 'likes'].entries()) {
+        if ((p[field + 'Checked'] || p.checked || '') > date) continue;
+        p[field] = figures[index];
+        p[field + 'Checked'] = date;
+        p[field + 'Approx'] = false;
+        p[field + 'Source'] = 'YouTube 원문';
+      }
+    }
+    m.checked = m.figuresDate = date;
+    const ref = update.evidence;
+    m.postScope = update.scope;
+    m.socialResearchNote = date + ' 유튜브 등록 영상 ' + m.posts.length + '편의 조회수와 좋아요를 다시 확인했습니다. ';
+    if (ref.approximate) {
+      m.soundVolume = {platform:'YouTube', label:ref.label, posts:update.posts, approximate:true, checked:date, url:ref.url};
+      m.currentSoundMetrics = [m.soundVolume];
+      m.sound_counts.YouTube = {[ref.label]:update.posts};
+      m.socialResearchNote += '게시물 수는 연결 음원을 사용한 쇼츠의 반올림 표시값입니다. 다른 용도의 영상도 포함될 수 있습니다.';
+    } else {
+      m.sources = [...new Set([...(m.sources || []), ref.url])];
+      m.socialResearchNote += ref.note + ' ' + ref.label + ' 태그는 100개 미만으로만 표시됩니다.';
+    }
+  }
+}

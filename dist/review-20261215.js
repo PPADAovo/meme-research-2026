@@ -38,6 +38,7 @@ function expandReview(m) {
     posts[k]=Math.max(items.length, (m.countsUpdated>REVIEW_20261215.date ? m.totals[k]?.sum : data.base[k])||0);
     views[k]=items.reduce((s,p)=>s+(p.views||0),0);
   }
+  if (m.soundVolume) posts.YouTube = Math.max(posts.YouTube, m.soundVolume.posts);
   for(const e of data.sources) {
     if(e.posts) posts[e.p]=Math.max(posts[e.p]||0,e.posts);
     if(e.views) views[e.p]=Math.max(views[e.p]||0,e.views);
@@ -50,7 +51,7 @@ function expandReview(m) {
     posts:Math.max(sum(posts),group?.posts||0),
     views:Math.max(sum(views),group?.views||0),
     likes:m.postTotals.likes.sum,byPlatform:posts,viewParts:views,
-    sources:data.sources,combined:group,overlap:data.overlap
+    sources:m.soundVolume ? [...data.sources,{...m.soundVolume,title:m.soundVolume.label,asOf:m.figuresDate,notes:'유튜브 음원 사용량 · 반올림 표시값'}] : data.sources,combined:group,overlap:data.overlap
   };
 }
 function reviewPanel(m) {
@@ -70,7 +71,7 @@ function reviewPanel(m) {
       (e.asOf?'<small>'+esc(e.asOf)+' · '+esc(e.notes)+'</small>':'')+'</li>';
   }).join('');
   const correction=t.overlap?'<p>'+esc(P[t.overlap.platform][1])+'에서 같은 음원이 두 이름으로 집계되었습니다. 원문 표본 '+t.overlap.listA+'건 중 '+t.overlap.intersection+'건이 같아 '+num(t.overlap.keep)+'건만 남기고 '+num(t.overlap.remove)+'건은 합계에서 뺐습니다.</p>':'';
-  return '<summary>집계 근거와 플랫폼별 수치 · 2026-12-15'+(fresh.length?' · 이번 추가 '+num(fresh.length)+'건':'')+'</summary>'+
+  return '<summary>집계 근거와 플랫폼별 수치 · '+(m.figuresDate||REVIEW_20261215.date)+(fresh.length?' · 이번 추가 '+num(fresh.length)+'건':'')+'</summary>'+
     (detail?'<p class="audit-line"><b class="audit-title">'+detail+'</b>'+
       (confirmed?'기존 틱톡 후보 '+num(confirmed)+'건의 원문과 좋아요를 확인해 포함했습니다. ':'')+
       (archive?'추가분 중 '+num(archive)+'건은 11월에 확인한 조회수를 사용했습니다.':'')+'</p>':'')+
